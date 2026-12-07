@@ -1,1306 +1,7 @@
 {
- "generado": "2026-12-04T13:41:38+00:00",
- "fecha": "2026-12-04",
+ "generado": "2026-12-07T08:15:28+00:00",
+ "fecha": "2026-12-07",
  "licitaciones": [
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20963157",
-   "actualizado": "2026-11-19T14:08:28.499+01:00",
-   "estado": "PUB",
-   "expediente": "AJT/146266/2025",
-   "titulo": "Contracte mixt de serveis i subministrament – prevalent els primers – relatiu a la prestació dels serveis d’assistència\ntècnica d’espectacles i subministrament de material tècnic – en règim de lloguer - per a la seva realització a l’equipament\nmunicipal Auditori Barradas de l’Hospitalet de Llobregat",
-   "organo": "Ajuntament de l'Hospitalet de Llobregat",
-   "municipio": null,
-   "provincia": null,
-   "nuts": "ES511",
-   "presupuesto_sin_iva": 246000.0,
-   "presupuesto_con_iva": null,
-   "valor_estimado": 369000.0,
-   "procedimiento": "Abierto",
-   "cpv": [
-    "79952100"
-   ],
-   "lotes": [],
-   "fecha_limite": "2026-12-04",
-   "hora_limite": "00:00",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/883950da-4987-4b9d-8c18-b220ba73e91e/300943896",
-   "publicada": "2026-11-19",
-   "resultados": [],
-   "fuente": "PLACSP (plataformas autonómicas)",
-   "motivo": "CPV 79952100",
-   "primera_vez": "2026-11-20"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20836787",
-   "actualizado": "2026-11-04T10:39:20.933+01:00",
-   "estado": "PUB",
-   "expediente": "2026/155_",
-   "titulo": "Suministro, en régimen de alquiler, de w.c. portátiles y módulos aseos para el uso público en carnaval, semana santa, mercadillos y diversas fiestas de la ciudad.",
-   "organo": "Junta de Gobierno del Ayuntamiento de Cádiz",
-   "municipio": "Cádiz",
-   "provincia": "Cádiz",
-   "nuts": "ES612",
-   "presupuesto_sin_iva": 442153.2,
-   "presupuesto_con_iva": 535005.37,
-   "valor_estimado": 972737.04,
-   "procedimiento": "Abierto",
-   "cpv": [
-    "44411800"
-   ],
-   "lotes": [],
-   "fecha_limite": "2026-12-04",
-   "hora_limite": "09:00",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=OeQeF5KAdMuzz8fXU2i3eQ%3D%3D",
-   "publicada": "2026-11-04",
-   "resultados": [],
-   "fuente": "PLACSP",
-   "motivo": "palabra «carnaval»",
-   "primera_vez": "2026-11-05"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20934687",
-   "actualizado": "2026-11-19T16:17:03.088+01:00",
-   "estado": "PUB",
-   "expediente": "2026Rg800257",
-   "titulo": "Contrato de suministros de hardware de audiovisuales, registro de equipo de videoconferencia en las plataformas de los proveedores de interoperabilidad y de servicios de mantenimiento y soporte de la plataforma de audiovisuales para el Defensor del Pueblo",
-   "organo": "Junta de Coordinación del Defensor del Pueblo",
-   "municipio": "Madrid",
-   "provincia": "Madrid",
-   "nuts": "ES300",
-   "presupuesto_sin_iva": 47000.0,
-   "presupuesto_con_iva": 56870.0,
-   "valor_estimado": 51700.0,
-   "procedimiento": "Abierto simplificado",
-   "cpv": [
-    "32232000",
-    "32321200",
-    "50340000"
-   ],
-   "lotes": [],
-   "fecha_limite": "2026-12-04",
-   "hora_limite": "10:00",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=CVbwKMzpcUeExvMJXBMHHQ%3D%3D",
-   "publicada": "2026-11-17",
-   "resultados": [],
-   "fuente": "PLACSP",
-   "motivo": "CPV 32321200",
-   "primera_vez": "2026-11-18"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20899207",
-   "actualizado": "2026-11-12T18:00:38.178+01:00",
-   "estado": "PUB",
-   "expediente": "BC2026_CON27",
-   "titulo": "Desenvolupament de les identitats visuals, les seves aplicacions gràfiques i les adaptacions necessàries per als diferents suports i canals de comunicació, tant impresos com digitals.\nEl servei es divideix en els lots següents:\n• Lot 1. Disseny de la línia gràfica del festival Blues & Ritmes de Badalona.\n• Lot 2. Disseny de la línia gràfica dels tallers de teatre organitzats per Badalona Cultura, SL.",
-   "organo": "Badalona Cultura, SL",
-   "municipio": null,
-   "provincia": null,
-   "nuts": "ES511",
-   "presupuesto_sin_iva": 6500.0,
-   "presupuesto_con_iva": null,
-   "valor_estimado": 14300.0,
-   "procedimiento": "Abierto simplificado",
-   "cpv": [
-    "79933000",
-    "79822500"
-   ],
-   "lotes": [
-    {
-     "lote": "1",
-     "nombre": "Disseny de la línia gràfica del festival Blues & Ritmes de Badalona",
-     "presupuesto_sin_iva": null
-    },
-    {
-     "lote": "2",
-     "nombre": "Disseny de la línia gràfica dels tallers de teatre organitzats per Badalona Cultura, S.L.",
-     "presupuesto_sin_iva": null
-    }
-   ],
-   "fecha_limite": "2026-12-04",
-   "hora_limite": "10:00",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/30707cfe-d34b-44fe-8fd4-f941eed3882b/300937621",
-   "publicada": "2026-11-12",
-   "resultados": [],
-   "fuente": "PLACSP (plataformas autonómicas)",
-   "motivo": "palabra «festival»",
-   "primera_vez": "2026-11-13"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20734017",
-   "actualizado": "2026-10-20T06:01:07.679+02:00",
-   "estado": "PUB",
-   "expediente": "BC2026_CON26",
-   "titulo": "muntatge i desmuntatge dels actes de les Festes de Maig 2027, amb els recursos humans, escenotècnics i materials previstos al PPTP i als annexos dels tres lots",
-   "organo": "Badalona Cultura, SL",
-   "municipio": null,
-   "provincia": null,
-   "nuts": "ES511",
-   "presupuesto_sin_iva": 800725.04,
-   "presupuesto_con_iva": null,
-   "valor_estimado": 960870.05,
-   "procedimiento": "Abierto",
-   "cpv": [
-    "79953000",
-    "79954000",
-    "79952100",
-    "79952000"
-   ],
-   "lotes": [
-    {
-     "lote": "1",
-     "nombre": "Lot1",
-     "presupuesto_sin_iva": null
-    },
-    {
-     "lote": "2",
-     "nombre": "Lot 2",
-     "presupuesto_sin_iva": null
-    },
-    {
-     "lote": "3",
-     "nombre": "Lot 3",
-     "presupuesto_sin_iva": null
-    }
-   ],
-   "fecha_limite": "2026-12-04",
-   "hora_limite": "12:00",
-   "url": "https://contractaciopublica.cat/es/detall-publicacio/d0c572a1-2f17-47c4-bbdf-00daf47c826a/300911514",
-   "publicada": "2026-10-20",
-   "resultados": [],
-   "fuente": "PLACSP (plataformas autonómicas)",
-   "motivo": "CPV 79953000",
-   "primera_vez": "2026-10-21"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20963168",
-   "actualizado": "2026-11-19T14:07:48.543+01:00",
-   "estado": "PUB",
-   "expediente": "006_26002815",
-   "titulo": "L’objecte del contracte són els serveis d’auxiliars especialitzats per a la Cavalcada de Reis de 2027 organitzada per l’Institut de Cultura de Barcelona, que tindrà lloc el 5 de gener de 2027.",
-   "organo": "Institut de Cultura de Barcelona",
-   "municipio": null,
-   "provincia": null,
-   "nuts": "ES511",
-   "presupuesto_sin_iva": 59283.66,
-   "presupuesto_con_iva": null,
-   "valor_estimado": 59283.66,
-   "procedimiento": "Otros",
-   "cpv": [
-    "79952000"
-   ],
-   "lotes": [],
-   "fecha_limite": "2026-12-04",
-   "hora_limite": "12:00",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/a90c6e39-7f16-45f7-b47a-0823517914df/300942908",
-   "publicada": "2026-11-19",
-   "resultados": [],
-   "fuente": "PLACSP (plataformas autonómicas)",
-   "motivo": "CPV 79952000",
-   "primera_vez": "2026-11-20"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009389",
-   "actualizado": "2026-11-24T15:00:41.174+01:00",
-   "estado": "PUB",
-   "expediente": "24/2026",
-   "titulo": "Suministro del equipamiento audiovisual para el MUCAC Mayoristas.",
-   "organo": "Director de la Agencia Pública para la Gestión de la Casa Natal de Pablo Ruiz Picasso y otros Equipamientos Museístico y Culturales",
-   "municipio": "Málaga",
-   "provincia": "Málaga",
-   "nuts": "ES617",
-   "presupuesto_sin_iva": 59497.89,
-   "presupuesto_con_iva": 71992.45,
-   "valor_estimado": 59497.89,
-   "procedimiento": "14",
-   "cpv": [
-    "32000000",
-    "32321200"
-   ],
-   "lotes": [],
-   "fecha_limite": "2026-12-04",
-   "hora_limite": "13:00",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=6OnNrQVnQACFlFRHfEzEaw%3D%3D",
-   "publicada": "2026-11-24",
-   "resultados": [],
-   "fuente": "PLACSP",
-   "motivo": "CPV 32321200",
-   "primera_vez": "2026-12-01"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20836906",
-   "actualizado": "2026-11-04T09:36:43.836+01:00",
-   "estado": "PUB",
-   "expediente": "488/26",
-   "titulo": "Formación práctica alumnos de la Escuela de Tauromaquia, y transporte, montaje, desmontaje plazas portátiles",
-   "organo": "Patronato Provincial de la Escuela de Tauromaquia",
-   "municipio": "Badajoz",
-   "provincia": null,
-   "nuts": "ES431",
-   "presupuesto_sin_iva": 455733.63,
-   "presupuesto_con_iva": 551437.69,
-   "valor_estimado": 1093760.71,
-   "procedimiento": "Abierto",
-   "cpv": [
-    "79952100"
-   ],
-   "lotes": [
-    {
-     "lote": "1",
-     "nombre": "Lote 1.- 35 clases prácticas en plazas de toros",
-     "presupuesto_sin_iva": 365733.63
-    },
-    {
-     "lote": "2",
-     "nombre": "Lote 2.- Transporte, montaje, desmontaje plazas portátiles (15)",
-     "presupuesto_sin_iva": 90000.0
-    }
-   ],
-   "fecha_limite": "2026-12-04",
-   "hora_limite": "14:00",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=MUKFdIoVMEh6nTs9LZ9RhQ%3D%3D",
-   "publicada": "2026-11-04",
-   "resultados": [],
-   "fuente": "PLACSP",
-   "motivo": "CPV 79952100",
-   "primera_vez": "2026-11-05"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20963046",
-   "actualizado": "2026-11-19T16:41:40.889+01:00",
-   "estado": "PUB",
-   "expediente": "CONTR 2026 0000352692",
-   "titulo": "Servicios de organización de Expositor Día del Comercio 2027 Granada",
-   "organo": "Delegación Territorial de Empleo, Empresa y Trabajo Autónomo en Granada",
-   "municipio": null,
-   "provincia": null,
-   "nuts": "ES614",
-   "presupuesto_sin_iva": 8142.17,
-   "presupuesto_con_iva": null,
-   "valor_estimado": 8142.17,
-   "procedimiento": "Abierto simplificado",
-   "cpv": [
-    "79950000"
-   ],
-   "lotes": [],
-   "fecha_limite": "2026-12-04",
-   "hora_limite": "14:00",
-   "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1038717",
-   "publicada": "2026-11-19",
-   "resultados": [],
-   "fuente": "PLACSP (plataformas autonómicas)",
-   "motivo": "CPV 79950000",
-   "primera_vez": "2026-11-20"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20963078",
-   "actualizado": "2026-11-19T15:41:42.093+01:00",
-   "estado": "PUB",
-   "expediente": "CONTR 2026 0000352604",
-   "titulo": "Servicios de organización de Talleres Feria de Artesanía 2027 Granada",
-   "organo": "Delegación Territorial de Empleo, Empresa y Trabajo Autónomo en Granada",
-   "municipio": null,
-   "provincia": null,
-   "nuts": "ES614",
-   "presupuesto_sin_iva": 8259.06,
-   "presupuesto_con_iva": null,
-   "valor_estimado": 8259.06,
-   "procedimiento": "Abierto simplificado",
-   "cpv": [
-    "79950000"
-   ],
-   "lotes": [],
-   "fecha_limite": "2026-12-04",
-   "hora_limite": "14:00",
-   "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1038707",
-   "publicada": "2026-11-19",
-   "resultados": [],
-   "fuente": "PLACSP (plataformas autonómicas)",
-   "motivo": "CPV 79950000",
-   "primera_vez": "2026-11-20"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20963357",
-   "actualizado": "2026-11-18T15:11:23.892+01:00",
-   "estado": "PUB",
-   "expediente": "PcPG/2026/829620",
-   "titulo": "CUL-2027-0004: Organización de los actos que va a desarrollar la Consellería de Cultura, Lengua y Juventud en las ferias internacionales del libro del año 2027 (3 lotes):Bolonia (Italia), Buenos Aires (Argentina) y Guadalajara (México)",
-   "organo": "Consellería de Cultura, Lingua e Xuventude",
-   "municipio": null,
-   "provincia": null,
-   "nuts": "ES11",
-   "presupuesto_sin_iva": 246055.01,
-   "presupuesto_con_iva": null,
-   "valor_estimado": 203351.23,
-   "procedimiento": "Abierto",
-   "cpv": [
-    "79950000",
-    "79952100"
-   ],
-   "lotes": [
-    {
-     "lote": "1",
-     "nombre": "L1 - Feira internacional do libro en Bolonia (Italia)",
-     "presupuesto_sin_iva": null
-    },
-    {
-     "lote": "2",
-     "nombre": "L2 - Feira internacional do libro en Bos Aires (Arxentina)",
-     "presupuesto_sin_iva": null
-    },
-    {
-     "lote": "3",
-     "nombre": "L3 - Feira internacional do libro en Guadalaxara (México)",
-     "presupuesto_sin_iva": null
-    }
-   ],
-   "fecha_limite": "2026-12-04",
-   "hora_limite": "14:00",
-   "url": "https://www.contratosdegalicia.gal/licitacion?N=829620",
-   "publicada": "2026-11-18",
-   "resultados": [],
-   "fuente": "PLACSP (plataformas autonómicas)",
-   "motivo": "CPV 79950000",
-   "primera_vez": "2026-11-20"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20972094",
-   "actualizado": "2026-11-20T10:02:28.491+01:00",
-   "estado": "PUB",
-   "expediente": "2026/126 (121/2026/CONT)",
-   "titulo": "És objecte del present contracte la prestació del servei de producció d'escenotècnia (assessorament, preproducció, producció executiva i postproducció) de les festes de Reis i Carnaval 2027 organitzades pel servei d'Acció Cultural de l'Ajuntament de Granollers",
-   "organo": "Ajuntament de Granollers",
-   "municipio": null,
-   "provincia": null,
-   "nuts": "ES511",
-   "presupuesto_sin_iva": 45025.0,
-   "presupuesto_con_iva": null,
-   "valor_estimado": 54030.0,
-   "procedimiento": "Otros",
-   "cpv": [
-    "79952100"
-   ],
-   "lotes": [],
-   "fecha_limite": "2026-12-04",
-   "hora_limite": "14:00",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/a45a2704-a31b-4c34-834a-1da53121e5d7/300943826",
-   "publicada": "2026-11-20",
-   "resultados": [],
-   "fuente": "PLACSP (plataformas autonómicas)",
-   "motivo": "CPV 79952100",
-   "primera_vez": "2026-11-23"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008535",
-   "actualizado": "2026-11-26T09:20:47.103+01:00",
-   "estado": "PUB",
-   "expediente": "384/2026",
-   "titulo": "Concesión de una autorización para la instalación y montaje de una barra de bar en el pabellón del polideportivo municipal durante las fiestas navideñas, festividad de San Antón, carnaval y Ferias y Fiestas en honor a Ntra Señora del Buen Consejo, en el Pabellón municipal de Puerto Lápice,  así como la barra a colocar en el paraje San Isidro con motivo de la Romería San Isidro 2027",
-   "organo": "Alcaldía del Ayuntamiento de Puerto Lápice",
-   "municipio": "Puerto Lápice",
-   "provincia": "Ciudad Real",
-   "nuts": "ES422",
-   "presupuesto_sin_iva": 0.0,
-   "presupuesto_con_iva": 0.0,
-   "valor_estimado": 3700.0,
-   "procedimiento": "Abierto",
-   "cpv": [
-    "98000000",
-    "55410000"
-   ],
-   "lotes": [],
-   "fecha_limite": "2026-12-04",
-   "hora_limite": "14:00",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=oBr%2FGqdSx7wtm4eBPtV6eQ%3D%3D",
-   "publicada": "2026-11-26",
-   "resultados": [],
-   "fuente": "PLACSP",
-   "motivo": "palabra «navidenas»",
-   "primera_vez": "2026-11-27"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20967577",
-   "actualizado": "2026-11-20T13:59:52.467+01:00",
-   "estado": "PUB",
-   "expediente": "12256/2026",
-   "titulo": "Contrato mixto de Servicios y Suministros para celebrar la campaña de Navidad y Reyes Magos 2026-2027 en Bujalance",
-   "organo": "Junta de Gobierno del Ayuntamiento de Bujalance",
-   "municipio": "Bujalance",
-   "provincia": "Córdoba",
-   "nuts": "ES613",
-   "presupuesto_sin_iva": 48068.8,
-   "presupuesto_con_iva": 57668.25,
-   "valor_estimado": 48068.8,
-   "procedimiento": "Abierto simplificado",
-   "cpv": [
-    "79954000",
-    "98322140",
-    "15842310",
-    "92312120",
-    "31527200",
-    "37520000",
-    "45451000",
-    "30197600",
-    "31530000",
-    "92312240",
-    "34514700",
-    "31527260",
-    "79931000",
-    "79952000"
-   ],
-   "lotes": [
-    {
-     "lote": "1",
-     "nombre": "Suministro, montaje y desmontaje del alumbrado ornamental en Bujalance.",
-     "presupuesto_sin_iva": 10935.0
-    },
-    {
-     "lote": "2",
-     "nombre": "Suministro, montaje y desmontaje de equipo de sonido",
-     "presupuesto_sin_iva": 700.0
-    },
-    {
-     "lote": "3",
-     "nombre": "Suministros de materiales no comestibles (Juguetes, complementos y bolsas de animación).",
-     "presupuesto_sin_iva": 1326.8
-    },
-    {
-     "lote": "4",
-     "nombre": "Suministro de carrozas de arrastre",
-     "presupuesto_sin_iva": 15200.0
-    },
-    {
-     "lote": "5",
-     "nombre": "Suministro de materiales comestibles (caramelos, golosinas y gusanitos)",
-     "presupuesto_sin_iva": 4500.0
-    },
-    {
-     "lote": "6",
-     "nombre": "Servicio de ambientación escenográfica con elementos colosales",
-     "presupuesto_sin_iva": 1257.0
-    },
-    {
-     "lote": "7",
-     "nombre": "Servicio de maquillaje",
-     "presupuesto_sin_iva": 600.0
-    },
-    {
-     "lote": "8",
-     "nombre": "Servicio de actuación musical de grupo de versiones",
-     "presupuesto_sin_iva": 5450.0
-    },
-    {
-     "lote": "9",
-     "nombre": "Servicio de pasacalles navideños",
-     "presupuesto_sin_iva": 8100.0
-    }
-   ],
-   "fecha_limite": "2026-12-04",
-   "hora_limite": "19:00",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=09GgwJQqz5x%2FP7lJ7Fu0SA%3D%3D",
-   "publicada": "2026-11-20",
-   "resultados": [],
-   "fuente": "PLACSP",
-   "motivo": "CPV 79954000",
-   "primera_vez": "2026-11-23"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20957495",
-   "actualizado": "2026-11-20T10:48:28.737+01:00",
-   "estado": "PUB",
-   "expediente": "CON21-2026/0371",
-   "titulo": "Contratación del diseño e impresión de las revistas \"El Bretón\", revista del festival de teatro y del resto de soportes divulgativos del Teatro Bretón para los meses de diciembre de 2026 a noviembre de 2027",
-   "organo": "Junta de Gobierno del Ayuntamiento de Logroño",
-   "municipio": "Logroño",
-   "provincia": "La Rioja",
-   "nuts": "ES230",
-   "presupuesto_sin_iva": 28000.0,
-   "presupuesto_con_iva": 33880.0,
-   "valor_estimado": 28000.0,
-   "procedimiento": "Abierto simplificado",
-   "cpv": [
-    "79800000",
-    "79822500"
-   ],
-   "lotes": [
-    {
-     "lote": "1",
-     "nombre": "Diseño de revistas y resto de soportes",
-     "presupuesto_sin_iva": 9800.0
-    },
-    {
-     "lote": "2",
-     "nombre": "Impresión revistas y resto de soportes",
-     "presupuesto_sin_iva": 18200.0
-    }
-   ],
-   "fecha_limite": "2026-12-04",
-   "hora_limite": "23:59",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=RuKpwbAkzN5LAIVZdUs8KA%3D%3D",
-   "publicada": "2026-11-19",
-   "resultados": [],
-   "fuente": "PLACSP",
-   "motivo": "palabra «festival»",
-   "primera_vez": "2026-11-20"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20823717",
-   "actualizado": "2026-11-03T09:40:12.048+01:00",
-   "estado": "PUB",
-   "expediente": "2026/9070",
-   "titulo": "Servicio de sonido, imagen e iluminación y otras necesidades para eventos organizados por el Ayuntamiento de Los Realejos",
-   "organo": "Alcaldía del Ayuntamiento de la Histórica Villa de los Realejos",
-   "municipio": "Los Realejos",
-   "provincia": "Canarias",
-   "nuts": "ES70",
-   "presupuesto_sin_iva": 410658.84,
-   "presupuesto_con_iva": 439404.96,
-   "valor_estimado": 1724767.13,
-   "procedimiento": "Abierto",
-   "cpv": [
-    "79952000",
-    "51314000",
-    "92370000",
-    "51313000",
-    "32300000",
-    "32342410",
-    "71318100",
-    "32322000"
-   ],
-   "lotes": [
-    {
-     "lote": "1",
-     "nombre": "Sonorización, iluminación e imagen para eventos Tipo I",
-     "presupuesto_sin_iva": 226748.33
-    },
-    {
-     "lote": "2",
-     "nombre": "Sonorización, iluminación e imagen para eventos Tipo II",
-     "presupuesto_sin_iva": 86429.25
-    },
-    {
-     "lote": "3",
-     "nombre": "Sonorización e iluminación para eventos Tipo III",
-     "presupuesto_sin_iva": 70981.26
-    },
-    {
-     "lote": "4",
-     "nombre": "Sonorización e iluminación para eventos Tipo IV",
-     "presupuesto_sin_iva": 26500.0
-    }
-   ],
-   "fecha_limite": "2026-12-04",
-   "hora_limite": "23:59",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=bXFOYO4DDPyP66GS%2BONYvQ%3D%3D",
-   "publicada": "2026-11-01",
-   "resultados": [],
-   "fuente": "PLACSP",
-   "motivo": "CPV 79952000",
-   "primera_vez": "2026-11-02"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20845903",
-   "actualizado": "2026-11-05T12:57:40.286+01:00",
-   "estado": "PUB",
-   "expediente": "10488/2026",
-   "titulo": "Servicio de monitores de los talleres culturales municipales de las disciplinas de música en diferentes materias instrumentales, baile flamenco y danza española, en Almonte, El Rocío y Matalascañas (Huelva)",
-   "organo": "Junta de Gobierno del Ayuntamiento de Almonte",
-   "municipio": "Almonte",
-   "provincia": "Huelva",
-   "nuts": "ES615",
-   "presupuesto_sin_iva": 92489.02,
-   "presupuesto_con_iva": 111911.71,
-   "valor_estimado": 303188.25,
-   "procedimiento": "Abierto",
-   "cpv": [
-    "92000000"
-   ],
-   "lotes": [],
-   "fecha_limite": "2026-12-04",
-   "hora_limite": "23:59",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=qU4Ebf0b0CmAAM7L03kM8A%3D%3D",
-   "publicada": "2026-11-05",
-   "resultados": [],
-   "fuente": "PLACSP",
-   "motivo": "CPV 92000000",
-   "primera_vez": "2026-11-06"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20846180",
-   "actualizado": "2026-11-05T10:03:58.184+01:00",
-   "estado": "PUB",
-   "expediente": "CON21-2026/0311",
-   "titulo": "Servicio integral de animación del centro infanto adolescente \"La Atalaya\"",
-   "organo": "Junta de Gobierno del Ayuntamiento de Logroño",
-   "municipio": "Logroño",
-   "provincia": "La Rioja",
-   "nuts": "ES230",
-   "presupuesto_sin_iva": 514044.54,
-   "presupuesto_con_iva": 565449.0,
-   "valor_estimado": 1028089.08,
-   "procedimiento": "Abierto",
-   "cpv": [
-    "92331210"
-   ],
-   "lotes": [],
-   "fecha_limite": "2026-12-04",
-   "hora_limite": "23:59",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=eiKRrN6n6Km5HQrHoP3G5A%3D%3D",
-   "publicada": "2026-11-05",
-   "resultados": [],
-   "fuente": "PLACSP",
-   "motivo": "CPV 92331210",
-   "primera_vez": "2026-11-06"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20906449",
-   "actualizado": "2026-11-13T10:36:03.577+01:00",
-   "estado": "PUB",
-   "expediente": "2026/60163003",
-   "titulo": "Procedimiento abierto simplificado para la contratación del servicio de stands para la actividad comercial de la FNMT-RCM en ferias en 2027 de ámbito comercial y cultural (CPV 79956000-0 y 39154100-7) para la FÁBRICA NACIONAL DE MONEDA Y TIMBRE-REAL CASA DE LA MONEDA.\r\nRef.: PAS/428449/2026.",
-   "organo": "Fábrica Nacional de Moneda y Timbre - Real Casa de la Moneda",
-   "municipio": "Madrid",
-   "provincia": "Madrid",
-   "nuts": "ES300",
-   "presupuesto_sin_iva": 135000.0,
-   "presupuesto_con_iva": 163350.0,
-   "valor_estimado": 135000.0,
-   "procedimiento": "Abierto simplificado",
-   "cpv": [
-    "79956000",
-    "39154000"
-   ],
-   "lotes": [],
-   "fecha_limite": "2026-12-04",
-   "hora_limite": "23:59",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=zHrL9yX7jVGcTfjQf3USOg%3D%3D",
-   "publicada": "2026-11-13",
-   "resultados": [],
-   "fuente": "PLACSP",
-   "motivo": "CPV 79956000",
-   "primera_vez": "2026-11-16"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20957154",
-   "actualizado": "2026-11-19T15:21:14.474+01:00",
-   "estado": "PUB",
-   "expediente": "2026/7290",
-   "titulo": "Organización y desarrollo Cabalgata de Reyes 2027",
-   "organo": "Junta de Gobierno Local del Ayuntamiento de Palencia",
-   "municipio": "Palencia",
-   "provincia": "Palencia",
-   "nuts": "ES414",
-   "presupuesto_sin_iva": 161242.63,
-   "presupuesto_con_iva": 194671.23,
-   "valor_estimado": 161242.63,
-   "procedimiento": "Abierto",
-   "cpv": [
-    "79952100",
-    "15842310",
-    "18130000",
-    "39298900",
-    "34114000",
-    "71356300",
-    "34223000"
-   ],
-   "lotes": [],
-   "fecha_limite": "2026-12-04",
-   "hora_limite": "23:59",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=V8HD1udqRos%2Bk2oCbDosIw%3D%3D",
-   "publicada": "2026-11-19",
-   "resultados": [],
-   "fuente": "PLACSP",
-   "motivo": "CPV 79952100",
-   "primera_vez": "2026-11-20"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20957219",
-   "actualizado": "2026-11-19T14:13:26.035+01:00",
-   "estado": "PUB",
-   "expediente": "GEX 11449/2026",
-   "titulo": "Licencia de Uso Común Especial, por procedimiento de Subasta mediante el trámite de Puja a la Llana, para la explotación de la barra de la Caseta Municipal durante las fiestas navideñas 2026/2027.",
-   "organo": "Alcaldía del Ayuntamiento de Villafranca de Córdoba",
-   "municipio": "Villafranca de Córdoba",
-   "provincia": "Córdoba",
-   "nuts": "ES613",
-   "presupuesto_sin_iva": 1000.0,
-   "presupuesto_con_iva": 1000.0,
-   "valor_estimado": 1000.0,
-   "procedimiento": "Abierto",
-   "cpv": [
-    "55410000"
-   ],
-   "lotes": [],
-   "fecha_limite": "2026-12-04",
-   "hora_limite": "23:59",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=FagLeTnQBd0kJPJS%2BPS9vg%3D%3D",
-   "publicada": "2026-11-19",
-   "resultados": [],
-   "fuente": "PLACSP",
-   "motivo": "palabra «navidenas»",
-   "primera_vez": "2026-11-20"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20957250",
-   "actualizado": "2026-11-19T23:20:12.978+01:00",
-   "estado": "PUB",
-   "expediente": "5574/2026",
-   "titulo": "Suministro e instalación juegos infantiles",
-   "organo": "Alcaldia del Ayuntamiento de Cheste",
-   "municipio": "Cheste",
-   "provincia": "Valencia/València",
-   "nuts": "ES523",
-   "presupuesto_sin_iva": 84121.0,
-   "presupuesto_con_iva": 101786.41,
-   "valor_estimado": 84121.0,
-   "procedimiento": "Abierto simplificado",
-   "cpv": [
-    "37535200",
-    "37535220",
-    "37535210"
-   ],
-   "lotes": [],
-   "fecha_limite": "2026-12-04",
-   "hora_limite": "23:59",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=lCVDL%2FRSo5l%2BF6L2uCfUWg%3D%3D",
-   "publicada": "2026-11-19",
-   "resultados": [],
-   "fuente": "PLACSP",
-   "motivo": "CPV 37535200",
-   "primera_vez": "2026-11-20"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20957302",
-   "actualizado": "2026-11-19T12:59:58.272+01:00",
-   "estado": "PUB",
-   "expediente": "229/2026",
-   "titulo": "Contratación da subministración de seis xogos completos de coxíns de elevación para o Consorcio provincial de Lugo para a Prestación do Servizo contra Incendios e Salvamento (Parques de Barreiros,  Chantada , Monforte, Sarria, Vilalba e Viveiro).",
-   "organo": "Presidencia del Consorcio Provincial de Lugo para la prestación del Servicio contra Incendios y Salvamento",
-   "municipio": "Lugo",
-   "provincia": "Lugo",
-   "nuts": "ES112",
-   "presupuesto_sin_iva": 68550.0,
-   "presupuesto_con_iva": 82945.5,
-   "valor_estimado": 68550.0,
-   "procedimiento": "Abierto simplificado",
-   "cpv": [
-    "39522510"
-   ],
-   "lotes": [],
-   "fecha_limite": "2026-12-04",
-   "hora_limite": "23:59",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=QxbB0YK%2FAY6opEMYCmrbmw%3D%3D",
-   "publicada": "2026-11-19",
-   "resultados": [],
-   "fuente": "PLACSP",
-   "motivo": "CPV 39522510",
-   "primera_vez": "2026-11-20"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20957375",
-   "actualizado": "2026-11-19T12:02:48.346+01:00",
-   "estado": "PUB",
-   "expediente": "SCT2026000369",
-   "titulo": "Construcción, suministro, mediante arrendamiento y servicios de instalación, mantenimiento y desmontaje de elementos textiles para el decorado del escenario principal del Carnaval 2027. Roma Eterna.",
-   "organo": "Presidencia de Fiestas de Santa Cruz de Tenerife Entidad Pública Empresarial Local y Medio Propio del Excmo. Ayuntamiento de Santa Cruz de Tenerife",
-   "municipio": "Santa Cruz de Tenerife",
-   "provincia": "Tenerife",
-   "nuts": "ES709",
-   "presupuesto_sin_iva": 81185.0,
-   "presupuesto_con_iva": 86867.95,
-   "valor_estimado": 81185.0,
-   "procedimiento": "Abierto simplificado",
-   "cpv": [
-    "39515000"
-   ],
-   "lotes": [],
-   "fecha_limite": "2026-12-04",
-   "hora_limite": "23:59",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=expq57bMfztxseVhcqrkhw%3D%3D",
-   "publicada": "2026-11-19",
-   "resultados": [],
-   "fuente": "PLACSP",
-   "motivo": "palabra «carnaval»",
-   "primera_vez": "2026-11-20"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20961765",
-   "actualizado": "2026-11-20T01:00:12.796+01:00",
-   "estado": "PUB",
-   "expediente": "3002_Servicios Iortia 2027",
-   "titulo": "Servicios de asistencia técnica derivados de la programación escénica y otros eventos del centro cultural Iortia",
-   "organo": "Junta de Gobierno Local",
-   "municipio": null,
-   "provincia": null,
-   "nuts": "ES220",
-   "presupuesto_sin_iva": 25020.0,
-   "presupuesto_con_iva": null,
-   "valor_estimado": 110088.0,
-   "procedimiento": "Abierto",
-   "cpv": [
-    "79952100",
-    "92320000"
-   ],
-   "lotes": [],
-   "fecha_limite": "2026-12-04",
-   "hora_limite": "23:59",
-   "url": "https://hacienda.navarra.es/sicpportal/mtoAnunciosModalidad.aspx?cod=261119130414B17C1277",
-   "publicada": "2026-11-20",
-   "resultados": [],
-   "fuente": "PLACSP (plataformas autonómicas)",
-   "motivo": "CPV 79952100",
-   "primera_vez": "2026-11-20"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20963117",
-   "actualizado": "2026-11-19T14:17:10.318+01:00",
-   "estado": "PUB",
-   "expediente": "SAB_2026000082",
-   "titulo": "L’objecte del contracte el constitueix la prestació del servei de dinamització de programes, activitats i accions per Solidaritat, Cooperació al Desenvolupament i Promoció de la Pau a Sant Adrià de Besòs des de febrer de 2027 fins al de gener de 2029.\nSerà objecte d'aquest contracte elaborar i portar a terme un projecte de dinamitzacióen el camp de la solidaritat i la cooperació que contemplil'organització d'accions solidàries i de sensibilització, com ara jornades solidàries, xerrades, tallers, formació, exposicions, i altres actes, orientats a la sensibilització, l'educació per al desenvolupament i cap a una cultura de pau,així com de cooperació internacional. Així mateix és també objecte la dinamització en aquests àmbits del Casal Dalt de la Vila, com espai municipal de referència del projecte a desenvolupar.",
-   "organo": "Ajuntament de Sant Adrià de Besòs",
-   "municipio": null,
-   "provincia": null,
-   "nuts": "ES511",
-   "presupuesto_sin_iva": 47908.4,
-   "presupuesto_con_iva": null,
-   "valor_estimado": 99610.34,
-   "procedimiento": "Abierto simplificado",
-   "cpv": [
-    "85322000",
-    "79952100"
-   ],
-   "lotes": [],
-   "fecha_limite": "2026-12-04",
-   "hora_limite": "23:59",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/47366f02-4555-4b6b-9cab-d709a4504ab9/300944353",
-   "publicada": "2026-11-19",
-   "resultados": [],
-   "fuente": "PLACSP (plataformas autonómicas)",
-   "motivo": "CPV 79952100",
-   "primera_vez": "2026-11-20"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20967446",
-   "actualizado": "2026-11-20T17:40:55.372+01:00",
-   "estado": "PUB",
-   "expediente": "137/2026",
-   "titulo": "Servicios para la organización del mercado navideño y la realización de actividades de temática navideña en el término municipal de Betancuria.",
-   "organo": "Alcaldía del Ayuntamiento de Betancuria",
-   "municipio": "Betancuria",
-   "provincia": "Gran Canaria",
-   "nuts": "ES705",
-   "presupuesto_sin_iva": 14500.0,
-   "presupuesto_con_iva": 15515.0,
-   "valor_estimado": 43500.0,
-   "procedimiento": "Abierto simplificado",
-   "cpv": [
-    "79952000"
-   ],
-   "lotes": [
-    {
-     "lote": "1",
-     "nombre": "Servicios de infraestructura, montaje, decoración y gestión logística del mercado navideño",
-     "presupuesto_sin_iva": 10150.0
-    },
-    {
-     "lote": "2",
-     "nombre": "Servicios de dinamización de actividades navideñas complementarias",
-     "presupuesto_sin_iva": 4350.0
-    }
-   ],
-   "fecha_limite": "2026-12-04",
-   "hora_limite": "23:59",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=MA2ddGZSxt2opEMYCmrbmw%3D%3D",
-   "publicada": "2026-11-20",
-   "resultados": [],
-   "fuente": "PLACSP",
-   "motivo": "CPV 79952000",
-   "primera_vez": "2026-11-23"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20967485",
-   "actualizado": "2026-11-20T15:02:27.015+01:00",
-   "estado": "PUB",
-   "expediente": "13558/2026",
-   "titulo": "Organización  y catering de la cena de fin de año,  para jubilados y pensionistas.",
-   "organo": "Alcaldía del Ayuntamiento de Xàtiva",
-   "municipio": "Xàtiva",
-   "provincia": "Valencia/València",
-   "nuts": "ES523",
-   "presupuesto_sin_iva": 27583.35,
-   "presupuesto_con_iva": 30341.68,
-   "valor_estimado": 55166.7,
-   "procedimiento": "Abierto simplificado",
-   "cpv": [
-    "55100000"
-   ],
-   "lotes": [],
-   "fecha_limite": "2026-12-04",
-   "hora_limite": "23:59",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=1VrjdnX2LchrhBlEHQFSKA%3D%3D",
-   "publicada": "2026-11-20",
-   "resultados": [],
-   "fuente": "PLACSP",
-   "motivo": "palabra «fin de ano»",
-   "primera_vez": "2026-11-23"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20967539",
-   "actualizado": "2026-11-20T14:19:36.496+01:00",
-   "estado": "PUB",
-   "expediente": "2026/14463B",
-   "titulo": "Servicio Integral para la organización, suministro y desarrollo de la Festividad de San Antón en el municipio de Burjassot.",
-   "organo": "Junta de Gobierno del Ayuntamiento de Burjassot",
-   "municipio": "Burjassot (Valencia)",
-   "provincia": "Valencia/València",
-   "nuts": "ES523",
-   "presupuesto_sin_iva": 12804.3,
-   "presupuesto_con_iva": 15493.2,
-   "valor_estimado": 34891.71,
-   "procedimiento": "Abierto simplificado",
-   "cpv": [
-    "92000000"
-   ],
-   "lotes": [],
-   "fecha_limite": "2026-12-04",
-   "hora_limite": "23:59",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=HI8H23w0kZckJPJS%2BPS9vg%3D%3D",
-   "publicada": "2026-11-20",
-   "resultados": [],
-   "fuente": "PLACSP",
-   "motivo": "CPV 92000000",
-   "primera_vez": "2026-11-23"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20967546",
-   "actualizado": "2026-11-20T14:13:04.623+01:00",
-   "estado": "PUB",
-   "expediente": "2026000307/AYTO/SERV/ABR_SP_SMPL",
-   "titulo": "Servicio de organización de la Fiesta infantil de Navidad 2026.",
-   "organo": "Concejalía Delegada de la Presidencia de la Junta Municipal del Distrito nº 10, Puerto de la Torre del Ayuntamiento de Málaga",
-   "municipio": "Málaga",
-   "provincia": "Málaga",
-   "nuts": "ES617",
-   "presupuesto_sin_iva": 30000.0,
-   "presupuesto_con_iva": 36300.0,
-   "valor_estimado": 30000.0,
-   "procedimiento": "Abierto simplificado",
-   "cpv": [
-    "79952000",
-    "79954000",
-    "92331210",
-    "37529100",
-    "79952100",
-    "37529000"
-   ],
-   "lotes": [],
-   "fecha_limite": "2026-12-04",
-   "hora_limite": "23:59",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=7UqEh6IhRIx%2FP7lJ7Fu0SA%3D%3D",
-   "publicada": "2026-11-20",
-   "resultados": [],
-   "fuente": "PLACSP",
-   "motivo": "CPV 79952000",
-   "primera_vez": "2026-11-23"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20967596",
-   "actualizado": "2026-11-20T13:53:13.012+01:00",
-   "estado": "PUB",
-   "expediente": "2458/2026",
-   "titulo": "Adquisición de tarimas modulares para escenarios destinados a actividades festivas, culturales, e institucionales",
-   "organo": "Junta de Gobierno del Ayuntamiento de Bigastro",
-   "municipio": "Bigastro (Alicante)",
-   "provincia": "Alicante/Alacant",
-   "nuts": "ES521",
-   "presupuesto_sin_iva": 22314.05,
-   "presupuesto_con_iva": 27000.0,
-   "valor_estimado": 27000.0,
-   "procedimiento": "Abierto simplificado",
-   "cpv": [
-    "39151300",
-    "45237000",
-    "30195000"
-   ],
-   "lotes": [],
-   "fecha_limite": "2026-12-04",
-   "hora_limite": "23:59",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=PGhYmfHUu0weC9GJQOEBkQ%3D%3D",
-   "publicada": "2026-11-20",
-   "resultados": [],
-   "fuente": "PLACSP",
-   "motivo": "CPV 45237000",
-   "primera_vez": "2026-11-23"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20967644",
-   "actualizado": "2026-11-20T13:34:02.314+01:00",
-   "estado": "PUB",
-   "expediente": "14426/2026",
-   "titulo": "Procedimiento abierto simplificado sumario servicio \"Iluminación artística para las Fiestas Navideñas 2026/2027 en el municipio de Mejorada del Campo (MADRID)\"",
-   "organo": "Junta de Gobierno del Ayuntamiento de Mejorada del Campo",
-   "municipio": "Mejorada del Campo (Madrid)",
-   "provincia": "Madrid",
-   "nuts": "ES300",
-   "presupuesto_sin_iva": 59900.0,
-   "presupuesto_con_iva": 72479.0,
-   "valor_estimado": 59900.0,
-   "procedimiento": "Abierto simplificado",
-   "cpv": [
-    "51100000",
-    "31527200"
-   ],
-   "lotes": [],
-   "fecha_limite": "2026-12-04",
-   "hora_limite": "23:59",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ogJFDh%2FZl61rhBlEHQFSKA%3D%3D",
-   "publicada": "2026-11-20",
-   "resultados": [],
-   "fuente": "PLACSP",
-   "motivo": "palabra «navidenas»",
-   "primera_vez": "2026-11-23"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20967741",
-   "actualizado": "2026-11-20T12:48:39.532+01:00",
-   "estado": "PUB",
-   "expediente": "75-2026 RCT",
-   "titulo": "Servicio de imprenta para la feria de educación ORIENTA-T de Ibiza 2027",
-   "organo": "Vicepresidencia del Consejo de Administración de Fires, Congressos i Esdeveniments D'Eivissa, S.A.U.",
-   "municipio": "Eivissa",
-   "provincia": null,
-   "nuts": "ES531",
-   "presupuesto_sin_iva": 20000.0,
-   "presupuesto_con_iva": 24200.0,
-   "valor_estimado": 20000.0,
-   "procedimiento": "Abierto simplificado",
-   "cpv": [
-    "79810000"
-   ],
-   "lotes": [],
-   "fecha_limite": "2026-12-04",
-   "hora_limite": "23:59",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=436Fq6ZA09pVkTabT%2FRM8A%3D%3D",
-   "publicada": "2026-11-20",
-   "resultados": [],
-   "fuente": "PLACSP",
-   "motivo": "palabra «feria de»",
-   "primera_vez": "2026-11-23"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20967815",
-   "actualizado": "2026-11-20T12:11:30.884+01:00",
-   "estado": "PUB",
-   "expediente": "PSS/2026/0000133891",
-   "titulo": "Diseño y construcción en Régimen de Alquiler, Transporte, Montaje, Desmontaje, Mantenimiento y Servicios Complementarios del Stand del SEPAD en le Feria de los Mayores 2027.",
-   "organo": "Consejería de Salud y Atención a la Dependencia",
-   "municipio": "Mérida",
-   "provincia": "Badajoz",
-   "nuts": "ES431",
-   "presupuesto_sin_iva": 35872.57,
-   "presupuesto_con_iva": 43405.81,
-   "valor_estimado": 35872.57,
-   "procedimiento": "Abierto simplificado",
-   "cpv": [
-    "79956000"
-   ],
-   "lotes": [],
-   "fecha_limite": "2026-12-04",
-   "hora_limite": "23:59",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=p8iDoABxwDl%2FP7lJ7Fu0SA%3D%3D",
-   "publicada": "2026-11-20",
-   "resultados": [],
-   "fuente": "PLACSP",
-   "motivo": "CPV 79956000",
-   "primera_vez": "2026-11-23"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20967956",
-   "actualizado": "2026-11-20T10:57:57.238+01:00",
-   "estado": "PUB",
-   "expediente": "1625874J",
-   "titulo": "Autorización demanial de ocupación temporal del \"Centro Cultural María Guerrero\" durante las Navidades, San Blas, Carnavales y Santa Mónica de cada uno de los cuatro años de vigencia para la explotación de Barra-Bar.",
-   "organo": "Alcaldía del Ayuntamiento de Balazote",
-   "municipio": "Balazote",
-   "provincia": "Albacete",
-   "nuts": "ES421",
-   "presupuesto_sin_iva": 28000.0,
-   "presupuesto_con_iva": 28000.0,
-   "valor_estimado": 28000.0,
-   "procedimiento": "Abierto",
-   "cpv": [
-    "55410000"
-   ],
-   "lotes": [],
-   "fecha_limite": "2026-12-04",
-   "hora_limite": "23:59",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=wAkN8GdJyLF4zIRvjBVCSw%3D%3D",
-   "publicada": "2026-11-20",
-   "resultados": [],
-   "fuente": "PLACSP",
-   "motivo": "palabra «carnavales»",
-   "primera_vez": "2026-11-23"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20968183",
-   "actualizado": "2026-11-20T09:03:34.768+01:00",
-   "estado": "PUB",
-   "expediente": "2469/2026",
-   "titulo": "Servicios técnicos audiovisuales y de organización de la gala del deporte de Béjar 2026",
-   "organo": "Alcaldía del Ayuntamiento de Béjar",
-   "municipio": "Béjar",
-   "provincia": "Salamanca",
-   "nuts": "ES415",
-   "presupuesto_sin_iva": 8205.2,
-   "presupuesto_con_iva": 9928.29,
-   "valor_estimado": 8205.2,
-   "procedimiento": "Abierto simplificado",
-   "cpv": [
-    "79952000"
-   ],
-   "lotes": [],
-   "fecha_limite": "2026-12-04",
-   "hora_limite": "23:59",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=asA1R4JAumc4NavIWzMcHA%3D%3D",
-   "publicada": "2026-11-20",
-   "resultados": [],
-   "fuente": "PLACSP",
-   "motivo": "CPV 79952000",
-   "primera_vez": "2026-11-23"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20971893",
-   "actualizado": "2026-11-20T16:03:02.137+01:00",
-   "estado": "PUB",
-   "expediente": "5697/2026",
-   "titulo": "Dinamització musical dels Balls sènior els caps de setmana durant tot l’any, com un espai d’envelliment actiu i saludable que promou la participació de les persones grans de Vallirana a l’hora que fan exercici, socialitzen, es diverteixen i treballen la memòria. Es una acció prevista dins del Pla d’envelliment actiu i saludable de les persones grans de Vallirana.",
-   "organo": "Ajuntament de Vallirana",
-   "municipio": null,
-   "provincia": null,
-   "nuts": "ES511",
-   "presupuesto_sin_iva": 24600.0,
-   "presupuesto_con_iva": null,
-   "valor_estimado": 49200.0,
-   "procedimiento": "Otros",
-   "cpv": [
-    "79952000"
-   ],
-   "lotes": [],
-   "fecha_limite": "2026-12-04",
-   "hora_limite": "23:59",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/e1988572-1fb3-4f8e-ae60-f4e837136348/300944217",
-   "publicada": "2026-11-20",
-   "resultados": [],
-   "fuente": "PLACSP (plataformas autonómicas)",
-   "motivo": "CPV 79952000",
-   "primera_vez": "2026-11-23"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20971966",
-   "actualizado": "2026-11-20T14:10:54.569+01:00",
-   "estado": "PUB",
-   "expediente": "2026-0002977",
-   "titulo": "Descripció de l’objecte: regular la llicència d’ús privatiu de domini públic per a l’adjudicació de la gestió de la barra de bar i del guarda roba del pavelló poliesportiu de les Festes Majors de Sant Antoni 2027 a celebrar del 14 al 19 de gener de 2027, (ambdós inclosos) i també el dissabte dia 9 de gener de 2027.",
-   "organo": "Ajuntament del Perelló",
-   "municipio": null,
-   "provincia": null,
-   "nuts": "ES514",
-   "presupuesto_sin_iva": 3000.0,
-   "presupuesto_con_iva": null,
-   "valor_estimado": 15000.0,
-   "procedimiento": "Abierto",
-   "cpv": [
-    "55410000"
-   ],
-   "lotes": [],
-   "fecha_limite": "2026-12-04",
-   "hora_limite": "23:59",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/5e884088-75a4-4781-9b1e-f88403d4b17d/300943853",
-   "publicada": "2026-11-20",
-   "resultados": [],
-   "fuente": "PLACSP (plataformas autonómicas)",
-   "motivo": "palabra «festes majors»",
-   "primera_vez": "2026-11-23"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20971970",
-   "actualizado": "2026-11-20T14:10:27.612+01:00",
-   "estado": "PUB",
-   "expediente": "2026/161-6545",
-   "titulo": "Contracte mix de subministrament i serveis que té per objecte l'adquisició d'equipament audiovisual destinat a la Sala de Premsa de la Diputació de Lleida, així com la prestació dels serveis professionals associats de replanteig, instal·lació, configuració, interconnexió, integració amb la infraestructura audiovisual existent, realització de proves, posada en funcionament i formació del personal, necessaris per garantir el correcte funcionament i la plena operativitat del conjunt de la solució audiovisual",
-   "organo": "Diputació de Lleida",
-   "municipio": null,
-   "provincia": null,
-   "nuts": "ES513",
-   "presupuesto_sin_iva": 35846.0,
-   "presupuesto_con_iva": null,
-   "valor_estimado": 35846.0,
-   "procedimiento": "Otros",
-   "cpv": [
-    "32321200"
-   ],
-   "lotes": [],
-   "fecha_limite": "2026-12-04",
-   "hora_limite": "23:59",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/5d6e4b24-f6dc-4de9-ac4e-dd6991ebd0c2/300922261",
-   "publicada": "2026-11-20",
-   "resultados": [],
-   "fuente": "PLACSP (plataformas autonómicas)",
-   "motivo": "CPV 32321200",
-   "primera_vez": "2026-11-23"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20983460",
-   "actualizado": "2026-11-22T21:53:59.870+01:00",
-   "estado": "PUB",
-   "expediente": "12353-106",
-   "titulo": "A atención á cidadanía e ás persoas visitantes durante a campaña de Nadal, ofrecendo un servizo de información accesible, próximo e profesional que contribúa á adecuada organización do evento e á proxección turística da cidade.",
-   "organo": "Junta de Gobierno del Ayuntamiento de Vigo",
-   "municipio": "Vigo",
-   "provincia": "Pontevedra",
-   "nuts": "ES114",
-   "presupuesto_sin_iva": 32092.71,
-   "presupuesto_con_iva": 38832.18,
-   "valor_estimado": 32092.71,
-   "procedimiento": "Abierto simplificado",
-   "cpv": [
-    "64216210"
-   ],
-   "lotes": [],
-   "fecha_limite": "2026-12-04",
-   "hora_limite": "23:59",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=E3N1Wj9SmH7mnwcj%2BxbdTg%3D%3D",
-   "publicada": "2026-11-22",
-   "resultados": [],
-   "fuente": "PLACSP",
-   "motivo": "palabra «nadal»",
-   "primera_vez": "2026-11-24"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20967562",
-   "actualizado": "2026-11-20T14:05:54.721+01:00",
-   "estado": "PUB",
-   "expediente": "809/2026",
-   "titulo": "Gestión del Centro Juvenil de Marines (Valencia)",
-   "organo": "Alcaldía del Ayuntamiento de Marines",
-   "municipio": "Marines",
-   "provincia": "Valencia/València",
-   "nuts": "ES523",
-   "presupuesto_sin_iva": 129806.32,
-   "presupuesto_con_iva": 157065.65,
-   "valor_estimado": 129806.32,
-   "procedimiento": "Abierto simplificado",
-   "cpv": [
-    "92331210"
-   ],
-   "lotes": [],
-   "fecha_limite": "2026-12-05",
-   "hora_limite": "23:59",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=15uZhZkR4fC8ebB%2FXTwy0A%3D%3D",
-   "publicada": "2026-11-20",
-   "resultados": [],
-   "fuente": "PLACSP",
-   "motivo": "CPV 92331210",
-   "primera_vez": "2026-11-23"
-  },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20971909",
    "actualizado": "2026-12-01T15:12:03.305+01:00",
@@ -3620,6 +2321,56 @@
   },
   {
    "fuente": "Generalitat de Catalunya",
+   "id": "cat:BC2026_CON26:Badalona Cultura, SL",
+   "expediente": "BC2026_CON26",
+   "titulo": "muntatge i desmuntatge dels actes de les Festes de Maig 2027, amb els recursos humans, escenotècnics i materials previstos al PPTP i als annexos dels tres lots",
+   "organo": "Badalona Cultura, SL",
+   "municipio": null,
+   "provincia": "Badalona",
+   "nuts": null,
+   "presupuesto_sin_iva": 396174.94,
+   "presupuesto_con_iva": 479371.68,
+   "valor_estimado": 475409.93,
+   "procedimiento": "Obert",
+   "cpv": [
+    "79952000"
+   ],
+   "lotes": [],
+   "fecha_limite": "2026-12-09",
+   "hora_limite": "23:59",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/d0c572a1-2f17-47c4-bbdf-00daf47c826a/300911514",
+   "actualizado": "2026-12-04T10:02:00.000",
+   "estado": "PUB",
+   "motivo": "CPV 79952000",
+   "primera_vez": "2026-12-07"
+  },
+  {
+   "fuente": "Generalitat de Catalunya",
+   "id": "cat:BC2026_CON27:Badalona Cultura, SL",
+   "expediente": "BC2026_CON27",
+   "titulo": "Desenvolupament de les identitats visuals, les seves aplicacions gràfiques i les adaptacions necessàries per als diferents suports i canals de comunicació, tant impresos com digitals. El servei es divideix en els lots següents:     • Lot 1. Disseny de la línia gràfica del festival Blues & Ritmes de Badalona.     • Lot 2. Disseny de la línia gràfica dels tallers de teatre organitzats per Badalona Cultura, SL.",
+   "organo": "Badalona Cultura, SL",
+   "municipio": null,
+   "provincia": "Badalona",
+   "nuts": null,
+   "presupuesto_sin_iva": 4000.0,
+   "presupuesto_con_iva": 4840.0,
+   "valor_estimado": 8800.0,
+   "procedimiento": "Obert simplificat",
+   "cpv": [
+    "79822500"
+   ],
+   "lotes": [],
+   "fecha_limite": "2026-12-09",
+   "hora_limite": "23:59",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/30707cfe-d34b-44fe-8fd4-f941eed3882b/300937621",
+   "actualizado": "2026-12-04T09:58:00.000",
+   "estado": "PUB",
+   "motivo": "palabra «festival»",
+   "primera_vez": "2026-12-07"
+  },
+  {
+   "fuente": "Generalitat de Catalunya",
    "id": "cat:COME_2026/25769:Ajuntament de Castelldefels",
    "expediente": "COME_2026/25769",
    "titulo": "L’Ajuntament de Castelldefels organitza el 3er Festival de Nadales amb l’objectiu de dinamitzar el comerç local, fomentar la participació ciutadana i mantenir la tradició cultural nadalenca. L’activitat es desenvoluparà del 18 al 23 de desembre a la Plaça de l’Església. L’esdeveniment requereix la participació de grups musicals especialitzats en repertori de nadales.",
@@ -4888,31 +3639,6 @@
    "fuente": "PLACSP",
    "motivo": "CPV 79950000",
    "primera_vez": "2026-12-01"
-  },
-  {
-   "fuente": "Generalitat de Catalunya",
-   "id": "cat:ED-2027-68:Departament d'Educació i Formació Professional",
-   "expediente": "ED-2027-68",
-   "titulo": "Els serveis a realitzar a les sales de reunions de la planta baixa són: - Assistència tècnica per a la retransmissió i realització digital d’àudio i vídeo d'actes en directe i en diferit, configuració i suport dels equips de projecció, enregistrament, microfonia, suport a l’usuari en les reunions híbrides i assistència durant els actes, conferències o reunions que es realitzen i conducció i assistència tècnica d'actes en directe i en diferit, en format presencial, virtual o híbrid. - Els serveis a realitzar a d’altres espais del Departament amb equip portable on sigui requerit: Assistència tècnica i suport als usuaris per a la instal·lació d’equip portable d’àudio i so a espais o zones exteriors de la seu central del Departament d’Educació i Formació Professional",
-   "organo": "Departament d'Educació i Formació Professional",
-   "municipio": null,
-   "provincia": "Barcelona",
-   "nuts": null,
-   "presupuesto_sin_iva": 14440.0,
-   "presupuesto_con_iva": 17472.4,
-   "valor_estimado": 14440.0,
-   "procedimiento": "Contracte menor",
-   "cpv": [
-    "51313000"
-   ],
-   "lotes": [],
-   "fecha_limite": "2026-12-11",
-   "hora_limite": "14:00",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/a60ec5f0-793e-4173-a3cc-9a73b0678ecd/300960129",
-   "actualizado": "2026-12-03T14:02:00.000",
-   "estado": "PUB",
-   "motivo": "CPV 51313000",
-   "primera_vez": "2026-12-04"
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21007966",
@@ -6363,6 +5089,31 @@
    "fuente": "PLACSP",
    "motivo": "CPV 79952100",
    "primera_vez": "2026-12-01"
+  },
+  {
+   "fuente": "Generalitat de Catalunya",
+   "id": "cat:ED-2027-81:Departament d'Educació i Formació Professional",
+   "expediente": "ED-2027-81",
+   "titulo": "Els serveis a realitzar a les sales de reunions de la planta baixa són: - Assistència tècnica per a la retransmissió i realització digital d’àudio i vídeo d'actes en directe i en diferit, configuració i suport dels equips de projecció, enregistrament, microfonia, suport a l’usuari en les reunions híbrides i assistència durant els actes, conferències o reunions que es realitzen i conducció i assistència tècnica d'actes en directe i en diferit, en format presencial, virtual o híbrid. - Els serveis a realitzar a d’altres espais del Departament amb equip portable on sigui requerit: Assistència tècnica i suport als usuaris per a la instal·lació d’equip portable d’àudio i so a espais o zones exteriors de la seu central del Departament d’Educació i Formació Professional",
+   "organo": "Departament d'Educació i Formació Professional",
+   "municipio": null,
+   "provincia": "Barcelona",
+   "nuts": null,
+   "presupuesto_sin_iva": 14440.0,
+   "presupuesto_con_iva": 17472.4,
+   "valor_estimado": 14440.0,
+   "procedimiento": "Contracte menor",
+   "cpv": [
+    "51313000"
+   ],
+   "lotes": [],
+   "fecha_limite": "2026-12-14",
+   "hora_limite": "14:00",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/f1ea6bd6-3953-43b5-8881-f4a24459fdf9/300961532",
+   "actualizado": "2026-12-04T11:30:00.000",
+   "estado": "PUB",
+   "motivo": "CPV 51313000",
+   "primera_vez": "2026-12-07"
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20934958",
@@ -9250,6 +8001,56 @@
    "primera_vez": "2026-12-04"
   },
   {
+   "fuente": "Generalitat de Catalunya",
+   "id": "cat:14527/2026:Ajuntament de Salou",
+   "expediente": "14527/2026",
+   "titulo": "Consisteix en la prestació del servei de seguretat, control d’accés i serveis auxiliars per a la celebració del Cós Blanc i de la Festa Major d’Hivern de Salou, edició 2027, en la forma, horari, condicions i amb l’abast descrits en el plec de prescripcions tècniques particulars.",
+   "organo": "Ajuntament de Salou",
+   "municipio": null,
+   "provincia": "Salou",
+   "nuts": null,
+   "presupuesto_sin_iva": 75654.59,
+   "presupuesto_con_iva": 91542.05,
+   "valor_estimado": 90785.51,
+   "procedimiento": "Obert simplificat",
+   "cpv": [
+    "79710000"
+   ],
+   "lotes": [],
+   "fecha_limite": "2026-12-21",
+   "hora_limite": "23:59",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/a7a02c34-02a6-465d-91ca-6b8f34a739e3/300961713",
+   "actualizado": "2026-12-04T12:14:00.000",
+   "estado": "PUB",
+   "motivo": "palabra «festa major»",
+   "primera_vez": "2026-12-07"
+  },
+  {
+   "fuente": "Generalitat de Catalunya",
+   "id": "cat:830/2026:Ajuntament de Badia del Vallès",
+   "expediente": "830/2026",
+   "titulo": "L'objecte del contracte és la prestació dels serveis i els subministraments necessaris per a l'organització i dinamització de les activitats infantils del Parc de Nadal que es realitzaran durant els dies 2, 3 i 4 de gener de 2027 al pavelló del Complex Esportiu de Badia del Vallès, situat al carrer de la Via de la Plata, s/n.",
+   "organo": "Ajuntament de Badia del Vallès",
+   "municipio": null,
+   "provincia": "Badia del Vallès",
+   "nuts": null,
+   "presupuesto_sin_iva": 11774.43,
+   "presupuesto_con_iva": 14247.06,
+   "valor_estimado": 23548.86,
+   "procedimiento": "Obert simplificat abreujat",
+   "cpv": [
+    "79952100"
+   ],
+   "lotes": [],
+   "fecha_limite": "2026-12-22",
+   "hora_limite": "12:00",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/5db5aacb-41b5-471e-9220-cc68534ba7ac/300961126",
+   "actualizado": "2026-12-04T11:02:00.000",
+   "estado": "PUB",
+   "motivo": "CPV 79952100",
+   "primera_vez": "2026-12-07"
+  },
+  {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20957888",
    "actualizado": "2026-11-18T13:52:46.591+01:00",
    "estado": "PUB",
@@ -9302,6 +8103,31 @@
    "fuente": "PLACSP (plataformas autonómicas)",
    "motivo": "CPV 79950000",
    "primera_vez": "2026-11-23"
+  },
+  {
+   "fuente": "Generalitat de Catalunya",
+   "id": "cat:LIC 48/2026:Ajuntament del Masnou",
+   "expediente": "LIC 48/2026",
+   "titulo": "Serveis de gestió i programació de l’Espai escènic Iago Pericot de Ca n’Humet del Masnou",
+   "organo": "Ajuntament del Masnou",
+   "municipio": null,
+   "provincia": "Masnou, el",
+   "nuts": null,
+   "presupuesto_sin_iva": 232006.5,
+   "presupuesto_con_iva": 280727.86,
+   "valor_estimado": 556815.6,
+   "procedimiento": "Obert",
+   "cpv": [
+    "92320000"
+   ],
+   "lotes": [],
+   "fecha_limite": "2026-12-23",
+   "hora_limite": "14:00",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/2d8d9d47-6682-4c01-895b-c35c25e6123f/300961115",
+   "actualizado": "2026-12-04T15:02:00.000",
+   "estado": "PUB",
+   "motivo": "CPV 92320000",
+   "primera_vez": "2026-12-07"
   },
   {
    "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997810",
@@ -9906,9 +8732,9 @@
    "municipio": null,
    "provincia": "Barcelona",
    "nuts": null,
-   "presupuesto_sin_iva": 70000.0,
-   "presupuesto_con_iva": 84700.0,
-   "valor_estimado": 154000.0,
+   "presupuesto_sin_iva": 589238.4,
+   "presupuesto_con_iva": 712978.46,
+   "valor_estimado": 1296324.48,
    "procedimiento": "Obert",
    "cpv": [
     "79342000"
@@ -11223,6 +10049,76 @@
    "fuente": "PLACSP",
    "motivo": "CPV 79952000",
    "primera_vez": "2026-12-01"
+  },
+  {
+   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20621432",
+   "actualizado": "2026-10-16T09:24:01.036+02:00",
+   "estado": "PUB",
+   "expediente": "SDA0022026",
+   "titulo": "Sistema Dinámico de Adquisición de material de oficina, impresión, mobiliario, señalética, equipamiento tecnológico, infraestructura TIC, audiovisual y servicios asociados para la Universidad de Alicante.",
+   "organo": "Rectorado de la Universidad de Alicante",
+   "municipio": "San Vicente Raspeig (Alicante)",
+   "provincia": "Alicante/Alacant",
+   "nuts": "ES521",
+   "presupuesto_sin_iva": 0.0,
+   "presupuesto_con_iva": 0.0,
+   "valor_estimado": 84000000.0,
+   "procedimiento": "Restringido",
+   "cpv": [
+    "30190000",
+    "34928471",
+    "30200000",
+    "79810000",
+    "32321200",
+    "30199000",
+    "32500000",
+    "39000000"
+   ],
+   "lotes": [
+    {
+     "lote": "1",
+     "nombre": "32500000-Equipo y material para telecomunicaciones.",
+     "presupuesto_sin_iva": 0.0
+    },
+    {
+     "lote": "2",
+     "nombre": "32321200-Equipo audiovisual.",
+     "presupuesto_sin_iva": 0.0
+    },
+    {
+     "lote": "3",
+     "nombre": "34928471-Materiales de señalización.",
+     "presupuesto_sin_iva": 0.0
+    },
+    {
+     "lote": "4",
+     "nombre": "79810000-Servicios de impresión.",
+     "presupuesto_sin_iva": 0.0
+    },
+    {
+     "lote": "5",
+     "nombre": "30199000-Artículos de papelería y otros artículos.",
+     "presupuesto_sin_iva": 0.0
+    },
+    {
+     "lote": "6",
+     "nombre": "30200000-Equipo y material informático.",
+     "presupuesto_sin_iva": 0.0
+    },
+    {
+     "lote": "7",
+     "nombre": "39000000-Mobiliario (incluido el de oficina), complementos de mobiliario, aparatos electrodomésticos (excluida la iluminación) y productos de limpieza.",
+     "presupuesto_sin_iva": 0.0
+    }
+   ],
+   "fecha_limite": "2036-12-31",
+   "hora_limite": "23:59",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2BYh30vyxFZCqb7rCcv76BA%3D%3D",
+   "publicada": "2026-10-04",
+   "resultados": [],
+   "fuente": "PLACSP",
+   "motivo": "CPV 32321200",
+   "primera_vez": "2026-12-07"
   }
  ],
  "ayudas": [
@@ -11379,6 +10275,31 @@
    "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/935196",
    "boletin": null,
    "primera_vez": "2026-10-15"
+  },
+  {
+   "fuente": "BDNS",
+   "codigo": "947027",
+   "titulo": "CAMPAÑA COMERCIAL FIESTAS DE NAVIDAD 2026-2027",
+   "organo": "BEGUES / AYUNTAMIENTO DE BEGUES",
+   "ambito": "LOCAL",
+   "regiones": [
+    "ES511 - Barcelona"
+   ],
+   "beneficiarios": [
+    "GRAN EMPRESA",
+    "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+    "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+    "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+   ],
+   "presupuesto": 10000,
+   "inicio": "2026-12-05",
+   "fin": "2027-01-05",
+   "texto_inicio": null,
+   "texto_fin": null,
+   "abierta_ahora": false,
+   "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/947027",
+   "boletin": null,
+   "primera_vez": "2026-12-07"
   },
   {
    "fuente": "BDNS",
@@ -11550,1205 +10471,43 @@
  "informe": {
   "placsp": {
    "PLACSP": {
-    "ficheros": 21,
-    "entradas": 10164,
-    "desde": "2026-10-21T13:07",
+    "ficheros": 44,
+    "entradas": 21625,
+    "desde": "2026-10-13T12:19",
     "hasta": "2026-11-30T20:07",
-    "siguiente": "https://contrataciondelestado.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3_20261021_203238_1.atom",
+    "siguiente": "https://contrataciondelestado.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3_20261013_201641_2.atom",
     "objetivo": "2026-09-30T00:00",
     "relleno_pendiente": true,
     "parada": "tiempo agotado",
-    "segundos": 1359
+    "segundos": 1336
    },
    "PLACSP (plataformas autonómicas)": {
-    "ficheros": 6,
-    "entradas": 2530,
+    "ficheros": 4,
+    "entradas": 1614,
     "desde": "2026-09-21T10:41",
     "hasta": "2026-12-03T18:41",
     "siguiente": "https://contrataciondelestado.es/sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores_20260927_030102_3.atom",
     "objetivo": "2026-09-30T00:00",
     "relleno_pendiente": false,
     "parada": "límite alcanzado",
-    "segundos": 131
+    "segundos": 41
    },
-   "seleccionadas": 49
+   "seleccionadas": 43
   },
   "catalunya": {
-   "filas": 2504,
-   "seleccionadas": 58
+   "filas": 2538,
+   "seleccionadas": 55
   },
   "bdns": {
    "candidatas": 38,
    "evaluadas": 38,
-   "seleccionadas": 0
+   "seleccionadas": 1
   },
   "boe": {
-   "dias_revisados": 3,
+   "dias_revisados": 2,
    "seleccionadas": 0
   }
  },
  "errores": [],
- "adjudicaciones_nuevas": [
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21045264",
-   "actualizado": "2026-12-03T18:01:25.846+01:00",
-   "estado": "ADJ",
-   "expediente": "MNAC-2026-252",
-   "titulo": "Adquisició d'una obra de Magda Bolumar i de l'obra \"Muntatges\" de Moisès Villèlia",
-   "organo": "Consorci Museu Nacional d'Art de Catalunya",
-   "municipio": null,
-   "provincia": null,
-   "nuts": "ES511",
-   "presupuesto_sin_iva": 115000.0,
-   "presupuesto_con_iva": null,
-   "valor_estimado": 115000.0,
-   "procedimiento": "Negociado sin publicidad",
-   "cpv": [
-    "92311000"
-   ],
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/15ddb956-6e8c-412c-8f19-98d7f17d0cf8/300960846",
-   "publicada": "2026-12-03",
-   "resultados": [
-    {
-     "resultado": "adjudicado",
-     "fecha": null,
-     "ofertas": 1,
-     "oferta_minima": null,
-     "oferta_maxima": null,
-     "pyme": false,
-     "ganador": "persona física",
-     "ganador_empresa": false,
-     "lote": null,
-     "importe_sin_iva": 115000.0,
-     "importe_con_iva": null
-    }
-   ],
-   "fuente": "PLACSP (plataformas autonómicas)",
-   "motivo": "CPV 92311000",
-   "vista": "2026-12-04"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21045262",
-   "actualizado": "2026-12-03T18:01:29.883+01:00",
-   "estado": "ADJ",
-   "expediente": "MNAC-2026-255",
-   "titulo": "Adquisició de l'obra \"Liberty Crown Brocheta\" d’Antoni Miralda",
-   "organo": "Consorci Museu Nacional d'Art de Catalunya",
-   "municipio": null,
-   "provincia": null,
-   "nuts": "ES511",
-   "presupuesto_sin_iva": 140000.0,
-   "presupuesto_con_iva": null,
-   "valor_estimado": 140000.0,
-   "procedimiento": "Negociado sin publicidad",
-   "cpv": [
-    "92311000"
-   ],
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/9f494518-43ba-4d26-8e3a-d3d743a28bab/300960854",
-   "publicada": "2026-12-03",
-   "resultados": [
-    {
-     "resultado": "adjudicado",
-     "fecha": null,
-     "ofertas": 1,
-     "oferta_minima": null,
-     "oferta_maxima": null,
-     "pyme": false,
-     "ganador": "persona física",
-     "ganador_empresa": false,
-     "lote": null,
-     "importe_sin_iva": 140000.0,
-     "importe_con_iva": null
-    }
-   ],
-   "fuente": "PLACSP (plataformas autonómicas)",
-   "motivo": "CPV 92311000",
-   "vista": "2026-12-04"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21055278",
-   "actualizado": "2026-12-03T18:01:22.821+01:00",
-   "estado": "ADJ",
-   "expediente": "MNAC-2026-251",
-   "titulo": "Adquisició de les obres \"Cadaques, 1975\" de Bruno Murani i \"Tibidabo\" de Dieter Roth",
-   "organo": "Consorci Museu Nacional d'Art de Catalunya",
-   "municipio": null,
-   "provincia": null,
-   "nuts": "ES511",
-   "presupuesto_sin_iva": 100826.45,
-   "presupuesto_con_iva": null,
-   "valor_estimado": 100826.45,
-   "procedimiento": "Negociado sin publicidad",
-   "cpv": [
-    "92311000"
-   ],
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/81d51298-a4fa-4d6f-a1dd-154f76a674b2/300960786",
-   "publicada": "2026-12-03",
-   "resultados": [
-    {
-     "resultado": "adjudicado",
-     "fecha": null,
-     "ofertas": 1,
-     "oferta_minima": null,
-     "oferta_maxima": null,
-     "pyme": false,
-     "ganador": "persona física",
-     "ganador_empresa": false,
-     "lote": null,
-     "importe_sin_iva": 100826.45,
-     "importe_con_iva": null
-    }
-   ],
-   "fuente": "PLACSP (plataformas autonómicas)",
-   "motivo": "CPV 92311000",
-   "vista": "2026-12-04"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21055291",
-   "actualizado": "2026-12-03T16:41:25.661+01:00",
-   "estado": "ADJ",
-   "expediente": "CONTR 2026 0000402403",
-   "titulo": "Conciertos Orquesta Ciudad de Almería en Vera y en Berja Música en Adviento",
-   "organo": "Agencia Andaluza de Instituciones Culturales",
-   "municipio": null,
-   "provincia": null,
-   "nuts": "ES611",
-   "presupuesto_sin_iva": 34560.0,
-   "presupuesto_con_iva": null,
-   "valor_estimado": 34560.0,
-   "procedimiento": "Negociado sin publicidad",
-   "cpv": [
-    "92312000",
-    "92000000",
-    "92310000"
-   ],
-   "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1040390",
-   "publicada": "2026-12-03",
-   "resultados": [
-    {
-     "resultado": "adjudicado",
-     "fecha": null,
-     "ofertas": 1,
-     "oferta_minima": null,
-     "oferta_maxima": null,
-     "pyme": false,
-     "ganador": "ASOC CULT AMIGOS ORQUESTA CIUDAD ALM",
-     "ganador_empresa": true,
-     "lote": null,
-     "importe_sin_iva": 34560.0,
-     "importe_con_iva": null
-    }
-   ],
-   "fuente": "PLACSP (plataformas autonómicas)",
-   "motivo": "CPV 92312000",
-   "vista": "2026-12-04"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20132600",
-   "actualizado": "2026-12-03T12:05:04.806+01:00",
-   "estado": "ADJ",
-   "expediente": "1507/2026",
-   "titulo": "Consisteix en la prestació del servei per a l’organització i desenvolupament de l’esdeveniment eno-turístic “Salou Mediterranean Wine”, a celebrar els dies 22, 23, 24 i 25 d’octubre de 2026, en la forma, llocs, condicions i abast definits en el plec de prescripcions tècniques (en endavant, PPTP), document de caràcter contractual que complementa aquest plec de clàusules administratives particulars (en endavant, PCAP).",
-   "organo": "Ajuntament de Salou",
-   "municipio": null,
-   "provincia": null,
-   "nuts": "ES514",
-   "presupuesto_sin_iva": 50000.0,
-   "presupuesto_con_iva": null,
-   "valor_estimado": 100000.0,
-   "procedimiento": "Abierto",
-   "cpv": [
-    "79956000"
-   ],
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/865c574b-e20c-4ae7-84ac-8526939962fb/300959820",
-   "publicada": "2026-07-14",
-   "resultados": [
-    {
-     "resultado": "adjudicado",
-     "fecha": null,
-     "ofertas": 2,
-     "oferta_minima": null,
-     "oferta_maxima": null,
-     "pyme": false,
-     "ganador": "BULAT IMPROVE GOALS SL",
-     "ganador_empresa": true,
-     "lote": null,
-     "importe_sin_iva": 44002.0,
-     "importe_con_iva": null
-    }
-   ],
-   "fuente": "PLACSP (plataformas autonómicas)",
-   "motivo": "CPV 79956000",
-   "vista": "2026-12-04"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21055459",
-   "actualizado": "2026-12-03T12:03:27.478+01:00",
-   "estado": "RES",
-   "expediente": "X2026000448",
-   "titulo": "Contractació artística amb l’empresa PRODUCCIONES BLES SL per l’actuació de SALVADOR SOBRAL dins la programació estable 2026/27 el dia 27 de novembre a les 20:00h.",
-   "organo": "Fundació Auditori Palau de Congressos de Girona",
-   "municipio": null,
-   "provincia": null,
-   "nuts": "ES512",
-   "presupuesto_sin_iva": 18000.0,
-   "presupuesto_con_iva": null,
-   "valor_estimado": 18000.0,
-   "procedimiento": "Negociado sin publicidad",
-   "cpv": [
-    "92312100"
-   ],
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/458c7964-a1b3-47c7-b033-6dde92ed165e/300959614",
-   "publicada": "2026-08-31",
-   "resultados": [
-    {
-     "resultado": "formalizado",
-     "fecha": null,
-     "ofertas": 1,
-     "oferta_minima": null,
-     "oferta_maxima": null,
-     "pyme": false,
-     "ganador": "PRODUCCIONES BLES SL",
-     "ganador_empresa": true,
-     "lote": null,
-     "importe_sin_iva": 18000.0,
-     "importe_con_iva": null
-    }
-   ],
-   "fuente": "PLACSP (plataformas autonómicas)",
-   "motivo": "CPV 92312100",
-   "vista": "2026-12-04"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21045252",
-   "actualizado": "2026-12-03T18:02:22.721+01:00",
-   "estado": "ADJ",
-   "expediente": "081_26000889",
-   "titulo": "Contractació d'EL CORRAL DE L’HUMOR SLU en representació del senyor Lluís Jutglar Calves (Peyu), per a la seva actuació com a humorista en el concert “Cap d’any a la catalana” de la BMB, els dies 29 i 30 de desembre de 2026, dins la temporada 2026-2027, amb mesures de contractació pública sostenible.",
-   "organo": "Consorci de l'Auditori i l'Orquestra",
-   "municipio": null,
-   "provincia": null,
-   "nuts": "ES511",
-   "presupuesto_sin_iva": 22500.0,
-   "presupuesto_con_iva": null,
-   "valor_estimado": 22500.0,
-   "procedimiento": "Negociado sin publicidad",
-   "cpv": [
-    "92312000"
-   ],
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/7113921a-7077-42f0-a1df-9f10fa2782a6/300960938",
-   "publicada": "2026-12-03",
-   "resultados": [
-    {
-     "resultado": "adjudicado",
-     "fecha": null,
-     "ofertas": 1,
-     "oferta_minima": null,
-     "oferta_maxima": null,
-     "pyme": false,
-     "ganador": "EL CORRAL DE L'HUMOR S.L.U",
-     "ganador_empresa": true,
-     "lote": null,
-     "importe_sin_iva": 22500.0,
-     "importe_con_iva": null
-    }
-   ],
-   "fuente": "PLACSP (plataformas autonómicas)",
-   "motivo": "CPV 92312000",
-   "vista": "2026-12-04"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20580824",
-   "actualizado": "2026-12-03T12:08:27.906+01:00",
-   "estado": "RES",
-   "expediente": "4480/2026",
-   "titulo": "Explotació de la barra de bar de les festes de Nadal i Cap d'Any 2026 (Carpa Bon Repòs) i de la festa de presentació de pubilles, hereus i Quinta 2007 (pavelló poliesportiu municipal)",
-   "organo": "Ajuntament de l'Ametlla de Mar",
-   "municipio": null,
-   "provincia": null,
-   "nuts": "ES514",
-   "presupuesto_sin_iva": 500.0,
-   "presupuesto_con_iva": null,
-   "valor_estimado": 500.0,
-   "procedimiento": "Abierto simplificado",
-   "cpv": [
-    "55410000"
-   ],
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/401eb8a3-5151-4001-95c8-d7876cbaec24/300960079",
-   "publicada": "2026-09-28",
-   "resultados": [
-    {
-     "resultado": "formalizado",
-     "fecha": null,
-     "ofertas": 5,
-     "oferta_minima": null,
-     "oferta_maxima": null,
-     "pyme": false,
-     "ganador": "LAMARDEFOC SL",
-     "ganador_empresa": true,
-     "lote": null,
-     "importe_sin_iva": 500.0,
-     "importe_con_iva": null
-    }
-   ],
-   "fuente": "PLACSP (plataformas autonómicas)",
-   "motivo": "palabra «nadal»",
-   "vista": "2026-12-04"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20719392",
-   "actualizado": "2026-12-03T12:07:53.519+01:00",
-   "estado": "ADJ",
-   "expediente": "5151/2026",
-   "titulo": "Explotació de la barra de bar i guarda roba a ubicar al poliesportiu Municipal Galetet de l'Ametlla de Mar, durant les festes Majors de Candelera 2027 que constaran amb els dies 30 i 31 de gener com a preludi i de l'1 al 7 de febrer 2027",
-   "organo": "Ajuntament de l'Ametlla de Mar",
-   "municipio": null,
-   "provincia": null,
-   "nuts": "ES514",
-   "presupuesto_sin_iva": 3000.0,
-   "presupuesto_con_iva": null,
-   "valor_estimado": 3000.0,
-   "procedimiento": "Otros",
-   "cpv": [
-    "55410000"
-   ],
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/5f99718e-b5f4-4899-b931-809c6b99e231/300959998",
-   "publicada": "2026-10-19",
-   "resultados": [
-    {
-     "resultado": "adjudicado",
-     "fecha": null,
-     "ofertas": 4,
-     "oferta_minima": null,
-     "oferta_maxima": null,
-     "pyme": false,
-     "ganador": "Txe Mari l'Ametlla sl",
-     "ganador_empresa": true,
-     "lote": null,
-     "importe_sin_iva": 3000.0,
-     "importe_con_iva": null
-    }
-   ],
-   "fuente": "PLACSP (plataformas autonómicas)",
-   "motivo": "palabra «festes majors»",
-   "vista": "2026-12-04"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20801935",
-   "actualizado": "2026-12-03T16:05:07.956+01:00",
-   "estado": "ADJ",
-   "expediente": "001_26004582",
-   "titulo": "L'objecte del present contracte és la contractació del servei de coordinació, disseny i execució del pintat artístic i personalitzat de persianes comercials del districte de Sant Martí, amb mesures de contractació pública sostenible.",
-   "organo": "Ajuntament de Barcelona",
-   "municipio": null,
-   "provincia": null,
-   "nuts": "ES511",
-   "presupuesto_sin_iva": 9917.38,
-   "presupuesto_con_iva": null,
-   "valor_estimado": 19834.76,
-   "procedimiento": "Otros",
-   "cpv": [
-    "92312000"
-   ],
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/f1116d23-df6d-470e-b7b1-73bf271209c8/300960636",
-   "publicada": "2026-10-28",
-   "resultados": [
-    {
-     "resultado": "adjudicado",
-     "fecha": null,
-     "ofertas": 4,
-     "oferta_minima": null,
-     "oferta_maxima": null,
-     "pyme": false,
-     "ganador": "VIRAL BRANDS BULL, SOCIEDAD LIMITADA",
-     "ganador_empresa": true,
-     "lote": null,
-     "importe_sin_iva": 8727.29,
-     "importe_con_iva": null
-    }
-   ],
-   "fuente": "PLACSP (plataformas autonómicas)",
-   "motivo": "CPV 92312000",
-   "vista": "2026-12-04"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20709123",
-   "actualizado": "2026-12-03T14:08:18.656+01:00",
-   "estado": "ADJ",
-   "expediente": "SER_OBEA_2026_0017",
-   "titulo": "La prestació dels serveis de coordinació tècnica, producció executiva i gestió tècnica de la Mostra de Cinema D’animació de Catalunya – Animac, amb la finalitat de garantir-ne la correcta planificació, organització, desenvolupament, seguiment i execució.",
-   "organo": "Ajuntament de Lleida",
-   "municipio": null,
-   "provincia": null,
-   "nuts": "ES513",
-   "presupuesto_sin_iva": 17000.0,
-   "presupuesto_con_iva": null,
-   "valor_estimado": 56100.0,
-   "procedimiento": "Otros",
-   "cpv": [
-    "79421000",
-    "79952100"
-   ],
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/c0e3c66e-a47b-46c3-9d39-5bc908d540af/300960271",
-   "publicada": "2026-10-16",
-   "resultados": [
-    {
-     "resultado": "adjudicado",
-     "fecha": null,
-     "ofertas": 2,
-     "oferta_minima": null,
-     "oferta_maxima": null,
-     "pyme": false,
-     "ganador": "persona física",
-     "ganador_empresa": false,
-     "lote": null,
-     "importe_sin_iva": 17000.0,
-     "importe_con_iva": null
-    }
-   ],
-   "fuente": "PLACSP (plataformas autonómicas)",
-   "motivo": "CPV 79952100",
-   "vista": "2026-12-04"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20891210",
-   "actualizado": "2026-12-03T16:02:58.393+01:00",
-   "estado": "ADJ",
-   "expediente": "GCON2026000083",
-   "titulo": "La prestació integral de serveis de producció, disseny, muntatge, manteniment i desmuntatge dels elements escènics, decoratius i d’animació de la Fira de Nadal del Vendrell 2026, amb ubicació principal a la Rambla, plaça Tobies i altres espais annexos que determini l’Ajuntament.",
-   "organo": "Ajuntament del Vendrell",
-   "municipio": null,
-   "provincia": null,
-   "nuts": "ES514",
-   "presupuesto_sin_iva": 58964.5,
-   "presupuesto_con_iva": null,
-   "valor_estimado": 58964.5,
-   "procedimiento": "Otros",
-   "cpv": [
-    "79956000",
-    "79952000"
-   ],
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/3be22626-9248-4a67-ae40-da343fd6a2e3/300959819",
-   "publicada": "2026-11-11",
-   "resultados": [
-    {
-     "resultado": "adjudicado",
-     "fecha": null,
-     "ofertas": 1,
-     "oferta_minima": null,
-     "oferta_maxima": null,
-     "pyme": false,
-     "ganador": "MENEALO PRODUCTIONS S.L.",
-     "ganador_empresa": true,
-     "lote": null,
-     "importe_sin_iva": 58950.0,
-     "importe_con_iva": null
-    }
-   ],
-   "fuente": "PLACSP (plataformas autonómicas)",
-   "motivo": "CPV 79956000",
-   "vista": "2026-12-04"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20626027",
-   "actualizado": "2026-12-03T12:04:20.530+01:00",
-   "estado": "RES",
-   "expediente": "X2026002071",
-   "titulo": "L’objecte del contracte consisteix en la contractació mixta del subministrament, en règim de lloguer, d’inflables i estructures lúdiques, així com de les prestacions de serveis necessàries per al transport, muntatge,instal·lació, ancoratge, verificació de les condicions de seguretat, posada en funcionament, desmuntatge i retirada dels elements, i per a l’organització i el funcionament operatiu del Parc Infantil de Nadal (PIN) de Maçanet de la Selva",
-   "organo": "Ajuntament de Maçanet de la Selva",
-   "municipio": null,
-   "provincia": null,
-   "nuts": "ES51",
-   "presupuesto_sin_iva": 9917.36,
-   "presupuesto_con_iva": null,
-   "valor_estimado": 25774.72,
-   "procedimiento": "Abierto",
-   "cpv": [
-    "79952100",
-    "37529100"
-   ],
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/0b7c9b16-6672-44bf-8c0b-8b1f135fc0cb/300959752",
-   "publicada": "2026-10-05",
-   "resultados": [
-    {
-     "resultado": "formalizado",
-     "fecha": null,
-     "ofertas": 1,
-     "oferta_minima": null,
-     "oferta_maxima": null,
-     "pyme": false,
-     "ganador": "Oktitans SL",
-     "ganador_empresa": true,
-     "lote": null,
-     "importe_sin_iva": 8500.0,
-     "importe_con_iva": null
-    }
-   ],
-   "fuente": "PLACSP (plataformas autonómicas)",
-   "motivo": "CPV 79952100",
-   "vista": "2026-12-04"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20508662",
-   "actualizado": "2026-12-03T10:02:05.656+01:00",
-   "estado": "ADJ",
-   "expediente": "CTN2600425",
-   "titulo": "L’objecte del contracte és el servei de conceptualització, disseny i producció de suports de comunicació (audiovisuals i impresos), i l’organització, transport, muntatge, suport tècnic i desmuntatge dels actes que organitza l’Agència Catalana de l’Aigua.",
-   "organo": "Agència Catalana de l'Aigua (ACA)",
-   "municipio": null,
-   "provincia": null,
-   "nuts": "ES51",
-   "presupuesto_sin_iva": 433780.0,
-   "presupuesto_con_iva": null,
-   "valor_estimado": 433780.0,
-   "procedimiento": "Abierto",
-   "cpv": [
-    "79952000"
-   ],
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/a6e1166a-1f21-4f3c-8c95-83bf559767d8/300959044",
-   "publicada": "2026-08-31",
-   "resultados": [
-    {
-     "resultado": "adjudicado",
-     "fecha": null,
-     "ofertas": 2,
-     "oferta_minima": null,
-     "oferta_maxima": null,
-     "pyme": false,
-     "ganador": "SERVEIS DE L'ESPECTACLE FOCUS, S.A.",
-     "ganador_empresa": true,
-     "lote": null,
-     "importe_sin_iva": 374174.83,
-     "importe_con_iva": null
-    }
-   ],
-   "fuente": "PLACSP (plataformas autonómicas)",
-   "motivo": "CPV 79952000",
-   "vista": "2026-12-04"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20685240",
-   "actualizado": "2026-12-03T16:04:02.235+01:00",
-   "estado": "ADJ",
-   "expediente": "1403-203-2026",
-   "titulo": "L’objecte del contracte és el servei de ¬¬gestió de les atraccions mecàniques i inflables dins de l’activitat “AVENTURA DE NADAL” 2026-2027.",
-   "organo": "Ajuntament de Mollerussa",
-   "municipio": null,
-   "provincia": null,
-   "nuts": "ES513",
-   "presupuesto_sin_iva": 23140.49,
-   "presupuesto_con_iva": null,
-   "valor_estimado": 50909.08,
-   "procedimiento": "Abierto simplificado",
-   "cpv": [
-    "92331200"
-   ],
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/5481668a-e961-4392-afd6-780b311af192/300960568",
-   "publicada": "2026-10-13",
-   "resultados": [
-    {
-     "resultado": "adjudicado",
-     "fecha": null,
-     "ofertas": 4,
-     "oferta_minima": null,
-     "oferta_maxima": null,
-     "pyme": false,
-     "ganador": "Artemax Eventos SL",
-     "ganador_empresa": true,
-     "lote": null,
-     "importe_sin_iva": 21994.21,
-     "importe_con_iva": null
-    }
-   ],
-   "fuente": "PLACSP (plataformas autonómicas)",
-   "motivo": "CPV 92331200",
-   "vista": "2026-12-04"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20823997",
-   "actualizado": "2026-12-03T16:03:25.736+01:00",
-   "estado": "ADJ",
-   "expediente": "1431-257-2026",
-   "titulo": "L’objecte del contracte és el subministrament, en règim de lloguer sense opció de compra, dels elements d’enllumenat ornamental destinats a la decoració nadalenca dels carrers, places i espais públics del municipi de Mollerussa, així com la realització dels treballs necessaris per al seu transport, muntatge, instal·lació, fixació, connexió, posada en funcionament, manteniment durant el període nadalenc, desmuntatge i posterior retirada.",
-   "organo": "Ajuntament de Mollerussa",
-   "municipio": null,
-   "provincia": null,
-   "nuts": "ES513",
-   "presupuesto_sin_iva": 57750.0,
-   "presupuesto_con_iva": null,
-   "valor_estimado": 115500.0,
-   "procedimiento": "Abierto simplificado",
-   "cpv": [
-    "34928530",
-    "50232100"
-   ],
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/e0f42816-51e8-4028-bb74-b79bd3b34603/300960406",
-   "publicada": "2026-11-02",
-   "resultados": [
-    {
-     "resultado": "adjudicado",
-     "fecha": null,
-     "ofertas": 1,
-     "oferta_minima": null,
-     "oferta_maxima": null,
-     "pyme": false,
-     "ganador": "INSTAL·LACIONS S.GARALON SLU",
-     "ganador_empresa": true,
-     "lote": null,
-     "importe_sin_iva": 55759.0,
-     "importe_con_iva": null
-    }
-   ],
-   "fuente": "PLACSP (plataformas autonómicas)",
-   "motivo": "palabra «nadalenc»",
-   "vista": "2026-12-04"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20840689",
-   "actualizado": "2026-12-03T12:04:43.336+01:00",
-   "estado": "ADJ",
-   "expediente": "B1332026000016",
-   "titulo": "L’objecte del contracte és la prestació del servei per a la prestació integral i coordinació del trenet turístic durant la Campanya de Nadal 2026, amb servei els següents dies i horaris:\nDies de prestació de servei: 22, 23, 27, 28, 29, 30 de desembre de 2026 (tot el dia), 24 i 31 de desembre de 2026 (només fins a les 19.00h), 2, 3, 4, 5 de gener de 2027 (tot el dia), inclou Cavalcada de Reis.\nDies de no prestació del servei: 25 i 26 de desembre de 2026 i dia 1 de gener de 2027. \nHorari: de 11.00h a 14.00h i de 16.30h a 21.30h.\n\nPrestacions incloses: L’objecte del contracte inclou el transport d’anada i tornada del Sant Andreu de la Barca, el combustible que es precisi per la prestació del servei, el servei de conductor, assegurances de RC, de passatgers i obligatòria, el servei de revisor per al control d’accés al trenet amb tiquet facilitat pels comerços adherits a la campanya de nadal i vigilància de les normes d’ús per part dels passatgers, dietes i manutenció del personal durant els dies de servei.\n\nL’execució de l’objecte del contracte s’adequarà al que consta en el plec de prescripcions tècniques (PPT).",
-   "organo": "Ajuntament de Sant Andreu de la Barca",
-   "municipio": null,
-   "provincia": null,
-   "nuts": "ES511",
-   "presupuesto_sin_iva": 17500.0,
-   "presupuesto_con_iva": null,
-   "valor_estimado": 17500.0,
-   "procedimiento": "Otros",
-   "cpv": [
-    "60170000"
-   ],
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/043723e2-80c2-4926-8654-8d7f584a9c62/300959783",
-   "publicada": "2026-11-04",
-   "resultados": [
-    {
-     "resultado": "adjudicado",
-     "fecha": null,
-     "ofertas": 1,
-     "oferta_minima": null,
-     "oferta_maxima": null,
-     "pyme": false,
-     "ganador": "PRODILLE ESPECTACLES SL",
-     "ganador_empresa": true,
-     "lote": null,
-     "importe_sin_iva": 15950.0,
-     "importe_con_iva": null
-    }
-   ],
-   "fuente": "PLACSP (plataformas autonómicas)",
-   "motivo": "palabra «cavalcada»",
-   "vista": "2026-12-04"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21055452",
-   "actualizado": "2026-12-03T12:05:56.569+01:00",
-   "estado": "ADJ",
-   "expediente": "2023CO0188SUV29",
-   "titulo": "L’objecte del present contracte és establir les condicions tècniques que han de regir el subministrament, en règim de rènting, de tres (3) vehicles elèctrics, dels quals dos (2) són vehicles articulats, destinats a cobrir les necessitats operatives del Zoo de Barcelona i del Parc d’Atraccions Tibidabo.",
-   "organo": "Barcelona de Serveis Municipals SA",
-   "municipio": null,
-   "provincia": null,
-   "nuts": "ES511",
-   "presupuesto_sin_iva": 86400.0,
-   "presupuesto_con_iva": null,
-   "valor_estimado": 103680.0,
-   "procedimiento": "Restringido",
-   "cpv": [
-    "34144900"
-   ],
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/90166b22-8702-47f1-ac52-0ca719f34783/300959933",
-   "publicada": "2026-09-02",
-   "resultados": [
-    {
-     "resultado": "adjudicado",
-     "fecha": null,
-     "ofertas": 1,
-     "oferta_minima": null,
-     "oferta_maxima": null,
-     "pyme": false,
-     "ganador": "AUTOMUR COMARTH SL",
-     "ganador_empresa": true,
-     "lote": null,
-     "importe_sin_iva": 79200.0,
-     "importe_con_iva": null
-    }
-   ],
-   "fuente": "PLACSP (plataformas autonómicas)",
-   "motivo": "palabra «atraccions»",
-   "vista": "2026-12-04"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/17505825",
-   "actualizado": "2026-12-03T10:12:18.737+01:00",
-   "estado": "RES",
-   "expediente": "PcPG/2025/825566",
-   "titulo": "MAR-2025-0008:Servicio de servicio de diseño, organización, montaje, desmontaxe y transporte de los puestos de la Consellería del Mar en\ndistintos certámenes feriales a realizar en los años 2026 y 2027",
-   "organo": "Consellería do Mar",
-   "municipio": null,
-   "provincia": null,
-   "nuts": "ES11",
-   "presupuesto_sin_iva": 10889850.0,
-   "presupuesto_con_iva": null,
-   "valor_estimado": 10799851.24,
-   "procedimiento": "Abierto",
-   "cpv": [
-    "79956000"
-   ],
-   "url": "https://www.contratosdegalicia.gal/licitacion?N=825566",
-   "publicada": "2025-06-16",
-   "resultados": [
-    {
-     "resultado": "formalizado",
-     "fecha": null,
-     "ofertas": 2,
-     "oferta_minima": null,
-     "oferta_maxima": null,
-     "pyme": false,
-     "ganador": "ESCENOSET, S.L.",
-     "ganador_empresa": true,
-     "lote": "1",
-     "importe_sin_iva": 1301718.0,
-     "importe_con_iva": null
-    },
-    {
-     "resultado": "formalizado",
-     "fecha": null,
-     "ofertas": 2,
-     "oferta_minima": null,
-     "oferta_maxima": null,
-     "pyme": false,
-     "ganador": "ESCENOSET, S.L.",
-     "ganador_empresa": true,
-     "lote": "2",
-     "importe_sin_iva": 2327798.0,
-     "importe_con_iva": null
-    },
-    {
-     "resultado": "formalizado",
-     "fecha": null,
-     "ofertas": 2,
-     "oferta_minima": null,
-     "oferta_maxima": null,
-     "pyme": false,
-     "ganador": "ESCENOSET, S.L.",
-     "ganador_empresa": true,
-     "lote": "3",
-     "importe_sin_iva": 2893836.0,
-     "importe_con_iva": null
-    },
-    {
-     "resultado": "formalizado",
-     "fecha": null,
-     "ofertas": 2,
-     "oferta_minima": null,
-     "oferta_maxima": null,
-     "pyme": false,
-     "ganador": "ESCENOSET, S.L.",
-     "ganador_empresa": true,
-     "lote": "4",
-     "importe_sin_iva": 2711973.0,
-     "importe_con_iva": null
-    }
-   ],
-   "fuente": "PLACSP (plataformas autonómicas)",
-   "motivo": "CPV 79956000",
-   "vista": "2026-12-04"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/19776704",
-   "actualizado": "2026-12-03T12:26:49.578+01:00",
-   "estado": "RES",
-   "expediente": "A/SER-013181/2026",
-   "titulo": "Organización y gestión del VII Congreso de Prevención de Riesgos Laborales de la Comunidad de Madrid.",
-   "organo": "Organismo Autónomo Instituto Regional de Seguridad y Salud en el Trabajo (IRSST)",
-   "municipio": null,
-   "provincia": null,
-   "nuts": "ES300",
-   "presupuesto_sin_iva": 313176.99,
-   "presupuesto_con_iva": null,
-   "valor_estimado": 313176.99,
-   "procedimiento": "Abierto",
-   "cpv": [
-    "79956000"
-   ],
-   "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/organizacion-gestion-vii-congreso-prevencion-riesgos-laborales-comunidad-madrid",
-   "publicada": "2026-05-28",
-   "resultados": [
-    {
-     "resultado": "desistimiento",
-     "fecha": null,
-     "ofertas": 0,
-     "oferta_minima": null,
-     "oferta_maxima": null,
-     "pyme": false,
-     "ganador": null,
-     "ganador_empresa": null,
-     "lote": null,
-     "importe_sin_iva": null,
-     "importe_con_iva": null
-    }
-   ],
-   "fuente": "PLACSP (plataformas autonómicas)",
-   "motivo": "CPV 79956000",
-   "vista": "2026-12-04"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21055344",
-   "actualizado": "2026-12-03T15:11:42.776+01:00",
-   "estado": "RES",
-   "expediente": "2026/CO_NPRI/0033",
-   "titulo": "Patrocinio publicitario de la XI Edición Mazoka, mercado de dibujo e ilustración",
-   "organo": "Ayuntamiento de Vitoria-Gasteiz-Concejala-Delegada del Departamento de Promoción Económica, Empleo, Comercio y Turismo",
-   "municipio": null,
-   "provincia": null,
-   "nuts": "ES211",
-   "presupuesto_sin_iva": 37190.08,
-   "presupuesto_con_iva": null,
-   "valor_estimado": 37190.08,
-   "procedimiento": "Negociado sin publicidad",
-   "cpv": [
-    "79956000"
-   ],
-   "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso762180/es_doc/index.html",
-   "publicada": "2026-12-03",
-   "resultados": [
-    {
-     "resultado": "formalizado",
-     "fecha": null,
-     "ofertas": 1,
-     "oferta_minima": null,
-     "oferta_maxima": null,
-     "pyme": false,
-     "ganador": "persona física",
-     "ganador_empresa": false,
-     "lote": null,
-     "importe_sin_iva": 37190.08,
-     "importe_con_iva": null
-    }
-   ],
-   "fuente": "PLACSP (plataformas autonómicas)",
-   "motivo": "CPV 79956000",
-   "vista": "2026-12-04"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21055412",
-   "actualizado": "2026-12-03T13:42:04.687+01:00",
-   "estado": "ADJ",
-   "expediente": "CONTR 2026 0000403975",
-   "titulo": "Proyecto Arte y Educación AE26_045: Cosechando miradas",
-   "organo": "Agencia Andaluza de Instituciones Culturales",
-   "municipio": null,
-   "provincia": null,
-   "nuts": "ES617",
-   "presupuesto_sin_iva": 22522.5,
-   "presupuesto_con_iva": null,
-   "valor_estimado": 22522.5,
-   "procedimiento": "Negociado sin publicidad",
-   "cpv": [
-    "92000000"
-   ],
-   "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1040768",
-   "publicada": "2026-12-03",
-   "resultados": [
-    {
-     "resultado": "adjudicado",
-     "fecha": null,
-     "ofertas": 1,
-     "oferta_minima": null,
-     "oferta_maxima": null,
-     "pyme": false,
-     "ganador": "persona física",
-     "ganador_empresa": false,
-     "lote": null,
-     "importe_sin_iva": 22522.5,
-     "importe_con_iva": null
-    }
-   ],
-   "fuente": "PLACSP (plataformas autonómicas)",
-   "motivo": "CPV 92000000",
-   "vista": "2026-12-04"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20792188",
-   "actualizado": "2026-12-03T16:04:08.758+01:00",
-   "estado": "ADJ",
-   "expediente": "53/2026/1408",
-   "titulo": "Servei de so, megafonia, sonorització, lloguer d'equips i assistència tècnica per a diversos esdeveniments municipals de Vilafranca del Penedès.",
-   "organo": "Ajuntament de Vilafranca del Penedès",
-   "municipio": null,
-   "provincia": null,
-   "nuts": "ES511",
-   "presupuesto_sin_iva": 20444.01,
-   "presupuesto_con_iva": null,
-   "valor_estimado": 49065.62,
-   "procedimiento": "Otros",
-   "cpv": [
-    "51313000"
-   ],
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/5ddb7f28-d6c9-4f16-820c-83bf81c96870/300960585",
-   "publicada": "2026-10-27",
-   "resultados": [
-    {
-     "resultado": "adjudicado",
-     "fecha": null,
-     "ofertas": 2,
-     "oferta_minima": null,
-     "oferta_maxima": null,
-     "pyme": false,
-     "ganador": "persona física",
-     "ganador_empresa": false,
-     "lote": "1",
-     "importe_sin_iva": 5199.2,
-     "importe_con_iva": null
-    },
-    {
-     "resultado": "adjudicado",
-     "fecha": null,
-     "ofertas": 2,
-     "oferta_minima": null,
-     "oferta_maxima": null,
-     "pyme": false,
-     "ganador": "persona física",
-     "ganador_empresa": false,
-     "lote": "5",
-     "importe_sin_iva": 4728.29,
-     "importe_con_iva": null
-    }
-   ],
-   "fuente": "PLACSP (plataformas autonómicas)",
-   "motivo": "CPV 51313000",
-   "vista": "2026-12-04"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20529205",
-   "actualizado": "2026-12-03T14:07:24.613+01:00",
-   "estado": "ADJ",
-   "expediente": "CMR/2026/148",
-   "titulo": "Treballs de muntatge i desmuntatge de 22 casetes de fusta per a la Fira de Santa Llúcia de Sabadell i menjar nadalenc per les campanyes de Nadal 2026-2027 i 2027-2028. L'objecte del contracte comporta, a més dels treballs de muntatge i desmuntatge de les 22 casetes de fusta, el transport de les mateixes entre el magatzem municipal i l'emplaçament de muntatge i desmuntatge.",
-   "organo": "Ajuntament de Sabadell",
-   "municipio": null,
-   "provincia": null,
-   "nuts": "ES511",
-   "presupuesto_sin_iva": 32000.0,
-   "presupuesto_con_iva": null,
-   "valor_estimado": 48000.0,
-   "procedimiento": "Otros",
-   "cpv": [
-    "98390000"
-   ],
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/3c4426f5-36b2-43e4-8716-56850b44054d/300959120",
-   "publicada": "2026-09-08",
-   "resultados": [
-    {
-     "resultado": "adjudicado",
-     "fecha": null,
-     "ofertas": 1,
-     "oferta_minima": null,
-     "oferta_maxima": null,
-     "pyme": false,
-     "ganador": "persona física",
-     "ganador_empresa": false,
-     "lote": null,
-     "importe_sin_iva": 26870.0,
-     "importe_con_iva": null
-    }
-   ],
-   "fuente": "PLACSP (plataformas autonómicas)",
-   "motivo": "palabra «nadal»",
-   "vista": "2026-12-04"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20673692",
-   "actualizado": "2026-12-03T16:05:16.885+01:00",
-   "estado": "ADJ",
-   "expediente": "23/2026 XAL/2026/0035221",
-   "titulo": "integració i posada en marxa d’una solució integral de comunicacions telefòniques i IP per a la XAL. Aquesta solució ha de permetre la substitució total de la infraestructura actual de comunicacions telefònica, basat encara en xDSI, per un sistema híbrid basat en maquinari de codificació d’alta densitat i gestió de línies.\nL’actual sistema de comunicacions telefòniques de la XAL ha assolit el final de la seva vida útil, presentant una obsolescència tecnològica que impossibilita la implementació de protocols de veu sobre IP (VoIP) sota l’estàndard SIP (Session Initiation Protocol). La modernització d’aquest sistema és, per tant, una urgència operativa per garantir la integració de senyals telefònics amb qualitat broadcast.",
-   "organo": "Xarxa Audiovisual Local, SL",
-   "municipio": null,
-   "provincia": null,
-   "nuts": "ES511",
-   "presupuesto_sin_iva": 41601.6,
-   "presupuesto_con_iva": null,
-   "valor_estimado": 41601.6,
-   "procedimiento": "Otros",
-   "cpv": [
-    "51310000",
-    "32321200"
-   ],
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/4e86f5e9-6f72-4c12-9746-3f23d3fbdc25/300960720",
-   "publicada": "2026-10-09",
-   "resultados": [
-    {
-     "resultado": "adjudicado",
-     "fecha": null,
-     "ofertas": 1,
-     "oferta_minima": null,
-     "oferta_maxima": null,
-     "pyme": false,
-     "ganador": "Agrupación de Servicios y Productos de Audio, SLU",
-     "ganador_empresa": true,
-     "lote": null,
-     "importe_sin_iva": 40601.6,
-     "importe_con_iva": null
-    }
-   ],
-   "fuente": "PLACSP (plataformas autonómicas)",
-   "motivo": "CPV 51310000",
-   "vista": "2026-12-04"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21055506",
-   "actualizado": "2026-12-03T10:41:55.887+01:00",
-   "estado": "ADJ",
-   "expediente": "CONTR 2026 0000404521",
-   "titulo": "proyecto arte y educación ae26-164: generación calasanz 27",
-   "organo": "Agencia Andaluza de Instituciones Culturales",
-   "municipio": null,
-   "provincia": null,
-   "nuts": "ES617",
-   "presupuesto_sin_iva": 41322.31,
-   "presupuesto_con_iva": null,
-   "valor_estimado": 41322.31,
-   "procedimiento": "Negociado sin publicidad",
-   "cpv": [
-    "92000000"
-   ],
-   "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1040683",
-   "publicada": "2026-12-03",
-   "resultados": [
-    {
-     "resultado": "adjudicado",
-     "fecha": null,
-     "ofertas": 1,
-     "oferta_minima": null,
-     "oferta_maxima": null,
-     "pyme": false,
-     "ganador": "ASOCIACIÓN MIROY",
-     "ganador_empresa": true,
-     "lote": null,
-     "importe_sin_iva": 41322.31,
-     "importe_con_iva": null
-    }
-   ],
-   "fuente": "PLACSP (plataformas autonómicas)",
-   "motivo": "CPV 92000000",
-   "vista": "2026-12-04"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21045251",
-   "actualizado": "2026-12-03T18:41:56.527+01:00",
-   "estado": "ADJ",
-   "expediente": "CONTR 2026 0000409196",
-   "titulo": "proyecto arte y educación ae26_023. el aula a escena.",
-   "organo": "Agencia Andaluza de Instituciones Culturales",
-   "municipio": null,
-   "provincia": null,
-   "nuts": "ES618",
-   "presupuesto_sin_iva": 17600.0,
-   "presupuesto_con_iva": null,
-   "valor_estimado": 17600.0,
-   "procedimiento": "Negociado sin publicidad",
-   "cpv": [
-    "92000000"
-   ],
-   "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1040888",
-   "publicada": "2026-12-03",
-   "resultados": [
-    {
-     "resultado": "adjudicado",
-     "fecha": null,
-     "ofertas": 1,
-     "oferta_minima": null,
-     "oferta_maxima": null,
-     "pyme": false,
-     "ganador": "LA SUITE CREACION, SL",
-     "ganador_empresa": true,
-     "lote": null,
-     "importe_sin_iva": 17600.0,
-     "importe_con_iva": null
-    }
-   ],
-   "fuente": "PLACSP (plataformas autonómicas)",
-   "motivo": "CPV 92000000",
-   "vista": "2026-12-04"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21055409",
-   "actualizado": "2026-12-03T13:42:06.411+01:00",
-   "estado": "ADJ",
-   "expediente": "CONTR 2026 0000406231",
-   "titulo": "proyecto arte y educación ae26_165: sonidos propios.",
-   "organo": "Agencia Andaluza de Instituciones Culturales",
-   "municipio": null,
-   "provincia": null,
-   "nuts": "ES618",
-   "presupuesto_sin_iva": 20990.0,
-   "presupuesto_con_iva": null,
-   "valor_estimado": 20990.0,
-   "procedimiento": "Negociado sin publicidad",
-   "cpv": [
-    "92000000"
-   ],
-   "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1040777",
-   "publicada": "2026-12-03",
-   "resultados": [
-    {
-     "resultado": "adjudicado",
-     "fecha": null,
-     "ofertas": 1,
-     "oferta_minima": null,
-     "oferta_maxima": null,
-     "pyme": false,
-     "ganador": "persona física",
-     "ganador_empresa": false,
-     "lote": null,
-     "importe_sin_iva": 20990.0,
-     "importe_con_iva": null
-    }
-   ],
-   "fuente": "PLACSP (plataformas autonómicas)",
-   "motivo": "CPV 92000000",
-   "vista": "2026-12-04"
-  },
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/21055410",
-   "actualizado": "2026-12-03T13:42:05.177+01:00",
-   "estado": "ADJ",
-   "expediente": "CONTR 2026 0000406123",
-   "titulo": "proyecto arte y educación: ae26_002799. los portes acrobáticos",
-   "organo": "Agencia Andaluza de Instituciones Culturales",
-   "municipio": null,
-   "provincia": null,
-   "nuts": "ES612",
-   "presupuesto_sin_iva": 23303.75,
-   "presupuesto_con_iva": null,
-   "valor_estimado": 23303.75,
-   "procedimiento": "Negociado sin publicidad",
-   "cpv": [
-    "92000000"
-   ],
-   "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1040775",
-   "publicada": "2026-12-03",
-   "resultados": [
-    {
-     "resultado": "adjudicado",
-     "fecha": null,
-     "ofertas": 1,
-     "oferta_minima": null,
-     "oferta_maxima": null,
-     "pyme": false,
-     "ganador": "persona física",
-     "ganador_empresa": false,
-     "lote": null,
-     "importe_sin_iva": 23303.75,
-     "importe_con_iva": null
-    }
-   ],
-   "fuente": "PLACSP (plataformas autonómicas)",
-   "motivo": "CPV 92000000",
-   "vista": "2026-12-04"
-  }
- ]
+ "adjudicaciones_nuevas": []
 }
