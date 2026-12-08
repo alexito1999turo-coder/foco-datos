@@ -37945,7 +37945,7 @@
 "vista": "2026-10-15"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/11756145": {
-"actualizado": "2026-10-14T09:20:39.048+02:00",
+"actualizado": "2026-10-01T10:04:42.601+02:00",
 "cpv": [
 "44112600"
 ],
@@ -44946,7 +44946,7 @@
 "vista": "2026-12-01"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/17557012": {
-"actualizado": "2026-10-16T13:50:00.724+02:00",
+"actualizado": "2026-10-13T09:55:40.418+02:00",
 "cpv": [
 "92521000"
 ],
@@ -45053,7 +45053,7 @@
 "oferta_minima": null,
 "ofertas": 1,
 "pyme": false,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 },
 {
 "fecha": "2025-11-17",
@@ -47357,7 +47357,7 @@
 "vista": "2026-10-28"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/18144260": {
-"actualizado": "2026-10-15T08:05:18.082+02:00",
+"actualizado": "2026-10-09T12:32:10.759+02:00",
 "cpv": [
 "80310000",
 "92000000",
@@ -49327,7 +49327,7 @@
 "vista": "2026-11-12"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/18516452": {
-"actualizado": "2026-10-15T14:27:05.334+02:00",
+"actualizado": "2026-10-09T14:07:15.907+02:00",
 "cpv": [
 "92300000"
 ],
@@ -49811,7 +49811,7 @@
 "vista": "2026-10-15"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/18735897": {
-"actualizado": "2026-11-09T20:11:59.082+01:00",
+"actualizado": "2026-09-30T12:16:46.698+02:00",
 "cpv": [
 "71314100",
 "45310000",
@@ -50350,7 +50350,7 @@
 "vista": "2026-11-13"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/18819330": {
-"actualizado": "2026-10-05T13:00:06.529+02:00",
+"actualizado": "2026-10-08T14:00:40.823+02:00",
 "cpv": [
 "39522100",
 "39154100",
@@ -50808,13 +50808,13 @@
 "vista": "2026-10-27"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/18973006": {
-"actualizado": "2026-10-30T09:13:21.050+01:00",
+"actualizado": "2026-10-05T12:19:36.451+02:00",
 "cpv": [
 "51100000",
 "51112000",
 "71318100"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "300/2025/04143",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/18973006",
@@ -50839,7 +50839,7 @@
 "oferta_minima": 168304.0,
 "ofertas": 3,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Instalación, conservación y desmontaje del alumbrado ornamental navideño del Distrito de Fuencarral-El Pardo.",
@@ -50924,13 +50924,13 @@
 "vista": "2026-11-16"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/18989145": {
-"actualizado": "2026-10-05T12:18:07.326+02:00",
+"actualizado": "2026-10-08T13:35:46.087+02:00",
 "cpv": [
 "92000000",
 "80000000",
 "98133100"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "P4105300J-2025/000236-PEAB",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/18989145",
@@ -50955,7 +50955,7 @@
 "oferta_minima": 14950.0,
 "ofertas": 6,
 "pyme": true,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "prestación del servicio de dinamización del consejo local de infancia y adolescencia y seguimiento del ii plan local de infancia y adolescencia del ay",
@@ -51350,7 +51350,7 @@
 "vista": "2026-12-01"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19076758": {
-"actualizado": "2026-11-03T12:00:21.556+01:00",
+"actualizado": "2026-10-01T17:02:52.023+02:00",
 "cpv": [
 "79952100",
 "92300000",
@@ -52302,7 +52302,7 @@
 "vista": "2026-10-26"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19217175": {
-"actualizado": "2026-11-11T09:47:21.623+01:00",
+"actualizado": "2026-09-30T09:38:24.616+02:00",
 "cpv": [
 "92000000",
 "85320000",
@@ -52310,7 +52310,7 @@
 "92600000",
 "85310000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "16/26",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19217175",
@@ -52335,7 +52335,7 @@
 "oferta_minima": 47250.62,
 "ofertas": 5,
 "pyme": false,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Servicios relativos a la prestación de actividades deportivas para menores  de edad procedentes de espacios vulnerables en el ámbito de los servicios sociales de la Concejalia de Bienestar Social del Ayuntamiento de Alicante",
@@ -53059,7 +53059,7 @@
 "vista": "2026-10-30"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19357497": {
-"actualizado": "2026-09-29T14:20:25.764+02:00",
+"actualizado": "2026-09-30T09:00:00.000+02:00",
 "cpv": [
 "92000000"
 ],
@@ -53287,11 +53287,11 @@
 "vista": "2026-11-18"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19371516": {
-"actualizado": "2026-10-30T09:58:21.051+01:00",
+"actualizado": "2026-10-01T09:59:30.638+02:00",
 "cpv": [
 "79950000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "04101/2025/279-SER",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19371516",
@@ -53316,7 +53316,7 @@
 "oferta_minima": 143900.0,
 "ofertas": 4,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Servicios de organización y gestión de la Feria de Empleo 2026",
@@ -53840,11 +53840,11 @@
 "vista": "2026-11-13"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19404170": {
-"actualizado": "2026-11-06T09:57:50.401+01:00",
+"actualizado": "2026-10-07T14:00:51.511+02:00",
 "cpv": [
 "79952100"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "300/2025/03857",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19404170",
@@ -53869,7 +53869,7 @@
 "oferta_minima": 342949.8,
 "ofertas": 3,
 "pyme": false,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Visitas guiadas y actividades de educación patrimonial de la Dirección General de Patrimonio Cultural y Paisaje Urbano.",
@@ -54087,13 +54087,13 @@
 "vista": "2026-11-11"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19430270": {
-"actualizado": "2026-10-05T13:31:19.591+02:00",
+"actualizado": "2026-10-07T09:29:20.706+02:00",
 "cpv": [
 "79952000",
 "79952100",
 "79954000"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "09/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19430270",
@@ -54118,7 +54118,7 @@
 "oferta_minima": 61227.27,
 "ofertas": 1,
 "pyme": true,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Servicio para la organización y desarrollo de las convivencias de Feria de San Antonio y Navidad para personas mayores del municipio de Chiclana de la Frontera.",
@@ -54437,14 +54437,14 @@
 "vista": "2026-10-15"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19525536": {
-"actualizado": "2026-10-22T08:56:14.476+02:00",
+"actualizado": "2026-10-13T11:49:23.566+02:00",
 "cpv": [
 "79952000",
 "79952100",
 "79954000",
 "79950000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "CC2026/98",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19525536",
@@ -54469,7 +54469,7 @@
 "oferta_minima": 10000.02,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Concesión demanial del uso privativo del Palacio de los Deportes de Oviedo para la organización de actividades no deportivas",
@@ -54822,13 +54822,13 @@
 "vista": "2026-11-02"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19543123": {
-"actualizado": "2026-11-09T11:20:59.017+01:00",
+"actualizado": "2026-10-08T13:34:38.023+02:00",
 "cpv": [
 "85311300",
 "92000000",
 "85322000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "AYT/1016/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19543123",
@@ -54853,7 +54853,7 @@
 "oferta_minima": 59850.0,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Servicio de ocio alternativo denominado \"Hoy se Sale\",",
@@ -54955,7 +54955,7 @@
 "vista": "2026-11-02"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19551113": {
-"actualizado": "2026-10-13T17:21:56.397+02:00",
+"actualizado": "2026-10-02T15:08:12.685+02:00",
 "cpv": [
 "45233200",
 "45432111",
@@ -55374,13 +55374,13 @@
 "vista": "2026-10-23"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19579738": {
-"actualizado": "2026-11-13T10:01:10.688+01:00",
+"actualizado": "2026-10-06T10:11:05.865+02:00",
 "cpv": [
 "92600000",
 "92620000",
 "92000000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "01/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19579738",
@@ -55405,7 +55405,7 @@
 "oferta_minima": 110029.92,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "El objeto del contrato es la prestación del servicio del programa de actividades deportivas dirigidas del Instituto Municipal para la Promoción de la Actividad Física y el Deporte de Las Palmas de Gran Canaria (PADD)",
@@ -56110,7 +56110,7 @@
 "vista": "2026-11-23"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19636697": {
-"actualizado": "2026-10-16T17:44:03.954+02:00",
+"actualizado": "2026-10-02T11:14:35.996+02:00",
 "cpv": [
 "92332000"
 ],
@@ -56139,7 +56139,7 @@
 "oferta_minima": 3000.0,
 "ofertas": 2,
 "pyme": false,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-09-29",
@@ -56178,7 +56178,7 @@
 "oferta_minima": 26500.0,
 "ofertas": 2,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-09-17",
@@ -56830,14 +56830,14 @@
 "vista": "2026-11-09"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19655733": {
-"actualizado": "2026-11-25T09:46:12.843+01:00",
+"actualizado": "2026-10-05T13:24:50.376+02:00",
 "cpv": [
 "92000000",
 "92100000",
 "92300000",
 "92312100"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "300/2025/03132",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19655733",
@@ -56862,7 +56862,7 @@
 "oferta_minima": 73160.0,
 "ofertas": 2,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-09-29",
@@ -56875,7 +56875,7 @@
 "oferta_minima": 75900.0,
 "ofertas": 2,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Organización y celebración de diferentes actividades de cine en el Distrito San Blas Canillejas\" (27-28) 2 lotes",
@@ -58275,7 +58275,7 @@
 "vista": "2026-10-28"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19695875": {
-"actualizado": "2026-11-04T12:49:32.377+01:00",
+"actualizado": "2026-10-09T09:44:35.710+02:00",
 "cpv": [
 "39000000",
 "45223800"
@@ -58380,7 +58380,7 @@
 "vista": "2026-11-02"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19697697": {
-"actualizado": "2026-10-28T12:31:46.451+01:00",
+"actualizado": "2026-09-29T17:01:03.790+02:00",
 "cpv": [
 "92130000",
 "92000000"
@@ -58457,7 +58457,7 @@
 "vista": "2026-11-27"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19698000": {
-"actualizado": "2026-10-30T07:43:48.696+01:00",
+"actualizado": "2026-10-08T08:05:34.152+02:00",
 "cpv": [
 "79952000"
 ],
@@ -58665,11 +58665,11 @@
 "vista": "2026-10-30"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19714751": {
-"actualizado": "2026-10-23T14:05:52.858+02:00",
+"actualizado": "2026-10-07T15:22:07.690+02:00",
 "cpv": [
 "71245000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "SV11/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19714751",
@@ -58694,7 +58694,7 @@
 "oferta_minima": 0.0,
 "ofertas": 9,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-08-25",
@@ -58733,7 +58733,7 @@
 "oferta_minima": 6250.0,
 "ofertas": 8,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Redacción de los proyectos de actividad, dirección facultativa, certificación final de instalación, certificado de solidez y seguridad y certificado de aforo; y demás trámites preceptivos para el otorgamiento de las licencias de instalación y actividad ocasional necesarios para el desarrollo de espectáculos púbicos o actividades recreativas promovidas por el Ayuntamiento de Utrera.",
@@ -59188,11 +59188,11 @@
 "vista": "2026-11-02"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19732598": {
-"actualizado": "2026-10-02T12:50:57.831+02:00",
+"actualizado": "2026-10-06T15:00:13.311+02:00",
 "cpv": [
 "92000000"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "2026/047",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19732598",
@@ -59217,7 +59217,7 @@
 "oferta_minima": 15916.04,
 "ofertas": 6,
 "pyme": true,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Servicios para programas de dinamización y animación lectora en la red de Bibliotecas Municipales",
@@ -59340,7 +59340,7 @@
 "vista": "2026-10-29"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19744933": {
-"actualizado": "2026-11-26T08:12:45.661+01:00",
+"actualizado": "2026-10-08T09:30:13.790+02:00",
 "cpv": [
 "92000000",
 "92620000"
@@ -59467,11 +59467,11 @@
 "vista": "2026-11-02"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19746438": {
-"actualizado": "2026-11-03T13:02:47.251+01:00",
+"actualizado": "2026-10-01T11:50:47.616+02:00",
 "cpv": [
 "79952100"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "300/2026/00127",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19746438",
@@ -59496,7 +59496,7 @@
 "oferta_minima": 130000.0,
 "ofertas": 4,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Organización y realización de la Cabalgata de Reyes en 2027 y 2028 en el distrito de Usera, con cláusulas éticas de comercio justo.",
@@ -59619,11 +59619,11 @@
 "vista": "2026-10-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19746731": {
-"actualizado": "2026-11-06T08:20:48.731+01:00",
+"actualizado": "2026-09-30T14:12:18.238+02:00",
 "cpv": [
 "79952100"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "208/26",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19746731",
@@ -59648,7 +59648,7 @@
 "oferta_minima": 284592.0,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Creación, producción, organización y ejecución del programa Ópera Joven 2026-2027",
@@ -60749,7 +60749,7 @@
 "vista": "2026-10-22"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19791571": {
-"actualizado": "2026-10-21T11:00:36.679+02:00",
+"actualizado": "2026-10-13T09:31:55.199+02:00",
 "cpv": [
 "92000000",
 "92600000"
@@ -61609,7 +61609,7 @@
 "vista": "2026-11-02"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19821117": {
-"actualizado": "2026-10-29T13:09:25.340+01:00",
+"actualizado": "2026-10-06T07:35:16.086+02:00",
 "cpv": [
 "24613000"
 ],
@@ -61660,14 +61660,14 @@
 "vista": "2026-10-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19821149": {
-"actualizado": "2026-10-30T10:50:40.611+01:00",
+"actualizado": "2026-10-02T11:51:08.721+02:00",
 "cpv": [
 "79956000",
 "79952000",
 "22462000",
 "92331210"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "54/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19821149",
@@ -61692,7 +61692,7 @@
 "oferta_minima": 100000.0,
 "ofertas": 5,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Servicio de organización y gestión del mercado navideño 2026/2027 y 2027/2028 y de los eventos y actividades navideñas incluidos en el mismo, organizado por el Área de cultura del Excmo. Ayuntamiento de Huelva.",
@@ -62084,13 +62084,13 @@
 "vista": "2026-11-16"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19831879": {
-"actualizado": "2026-11-04T12:01:53.142+01:00",
+"actualizado": "2026-10-02T07:30:06.883+02:00",
 "cpv": [
 "85312110",
 "98200000",
 "92331210"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "6844",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19831879",
@@ -62115,7 +62115,7 @@
 "oferta_minima": 11.0,
 "ofertas": 7,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-09-25",
@@ -62128,7 +62128,7 @@
 "oferta_minima": 10.2,
 "ofertas": 4,
 "pyme": false,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-09-25",
@@ -62141,7 +62141,7 @@
 "oferta_minima": 10.75,
 "ofertas": 4,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Servicios de ejecución del plan corresponsables 2025-2026, línea 1 (servicios de cuidados profesionalizados) y linea 2 (formación y sensibilización para impulsar modelos de masculinidades igualitarias y en corresponsabilidad) de la Concejalía de Igualdad del Ayuntamiento de Alcalá de Henares.",
@@ -62473,13 +62473,13 @@
 "vista": "2026-10-15"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19846725": {
-"actualizado": "2026-10-28T09:46:11.846+01:00",
+"actualizado": "2026-10-08T09:43:17.898+02:00",
 "cpv": [
 "31527200",
 "45316100",
 "71300000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "0039980-26",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19846725",
@@ -62517,7 +62517,7 @@
 "oferta_minima": null,
 "ofertas": 2,
 "pyme": false,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-07-31",
@@ -62578,14 +62578,14 @@
 "vista": "2026-10-15"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19846801": {
-"actualizado": "2026-10-02T10:48:16.586+02:00",
+"actualizado": "2026-10-07T09:31:37.995+02:00",
 "cpv": [
 "31520000",
 "51100000",
 "31527200",
 "50232000"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "2026022332 (Ref. 2812)",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19846801",
@@ -62610,7 +62610,7 @@
 "oferta_minima": 748543.21,
 "ofertas": 1,
 "pyme": false,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Suministro en régimen de alquiler e instalación de los elementos decorativos del alumbrado de Navidad del Ayuntamiento de Ourense",
@@ -62754,11 +62754,11 @@
 "vista": "2026-11-19"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19854060": {
-"actualizado": "2026-11-06T09:00:21.553+01:00",
+"actualizado": "2026-10-02T15:14:10.582+02:00",
 "cpv": [
 "45316100"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "2.1.7/NGPST3/25/2026/O/020",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19854060",
@@ -62782,8 +62782,8 @@
 "oferta_maxima": 47943.38,
 "oferta_minima": 47943.38,
 "ofertas": 1,
-"pyme": true,
-"resultado": "formalizado"
+"pyme": false,
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Iluminación artística, ornamental y eficiente exterior de la Plaza de la Constitución y Ayuntamiento e iluminación escénica del salón de actos de la Casa de la Cultura en Usagre \" Plan de Recuperación, Transformación y Resiliencia - Financiado por la Unión Europea - NextGenerationEU \"",
@@ -62924,7 +62924,7 @@
 "vista": "2026-10-22"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19861656": {
-"actualizado": "2026-10-15T10:37:41.667+02:00",
+"actualizado": "2026-10-01T10:12:42.388+02:00",
 "cpv": [
 "92300000",
 "71318100",
@@ -62944,19 +62944,6 @@
 "provincia": "Valencia/València",
 "publicada": "2026-06-12",
 "resultados": [
-{
-"fecha": "2026-10-13",
-"ganador": "Audio-net Alquiler Profesional S.L.",
-"ganador_empresa": true,
-"importe_con_iva": 553768.6,
-"importe_sin_iva": 457660.0,
-"lote": "1",
-"oferta_maxima": 462530.68,
-"oferta_minima": 457660.0,
-"ofertas": 2,
-"pyme": true,
-"resultado": "adjudicado"
-},
 {
 "fecha": "2026-09-30",
 "ganador": "BAMBALINAS ESCENARIOS Y EVENTOS SL",
@@ -64076,11 +64063,11 @@
 "vista": "2026-11-02"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19886081": {
-"actualizado": "2026-10-02T10:27:56.732+02:00",
+"actualizado": "2026-10-07T13:06:05.929+02:00",
 "cpv": [
 "92000000"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "1744405K",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19886081",
@@ -64118,7 +64105,7 @@
 "oferta_minima": 14430.0,
 "ofertas": 1,
 "pyme": false,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 },
 {
 "fecha": "2026-09-02",
@@ -64157,7 +64144,7 @@
 "oferta_minima": 3245.0,
 "ofertas": 2,
 "pyme": true,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 },
 {
 "fecha": "2026-09-02",
@@ -64183,7 +64170,7 @@
 "oferta_minima": 10494.0,
 "ofertas": 2,
 "pyme": true,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 },
 {
 "fecha": "2026-09-02",
@@ -64222,7 +64209,7 @@
 "oferta_minima": 13705.0,
 "ofertas": 2,
 "pyme": false,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Aventura y naturaleza 2026 (10 lotes)",
@@ -64299,7 +64286,7 @@
 "vista": "2026-11-02"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19893571": {
-"actualizado": "2026-10-02T07:50:50.860+02:00",
+"actualizado": "2026-10-07T08:05:29.888+02:00",
 "cpv": [
 "79952100"
 ],
@@ -64611,13 +64598,13 @@
 "vista": "2026-12-01"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19900682": {
-"actualizado": "2026-10-22T09:30:54.786+02:00",
+"actualizado": "2026-09-30T14:21:17.361+02:00",
 "cpv": [
 "51111200",
 "51112000",
 "50532000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "2026/0096",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19900682",
@@ -64642,7 +64629,7 @@
 "oferta_minima": null,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Servicio de apoyo a festejos y actos municipales",
@@ -64769,11 +64756,11 @@
 "vista": "2026-10-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19910389": {
-"actualizado": "2026-11-06T09:21:23.105+01:00",
+"actualizado": "2026-10-05T10:10:36.082+02:00",
 "cpv": [
 "71200000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "2.1.7/NGPST3/25/2026/S/058",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19910389",
@@ -64797,8 +64784,8 @@
 "oferta_maxima": 4840.0,
 "oferta_minima": 4840.0,
 "ofertas": 1,
-"pyme": true,
-"resultado": "formalizado"
+"pyme": false,
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Asistencia Técnica para Dirección de obra y Coordinación de seguridad y salud  para Iluminación artística, ornamental y eficiente exterior de la Plaza de la Constitución y Ayuntamiento e iluminación escénica del salón de actos de la Casa de la Cultura en Usagre \" Plan de Recuperación, Transformación y Resiliencia - Financiado por la Unión Europea - NextGenerationEU \"",
@@ -65101,12 +65088,12 @@
 "vista": "2026-12-01"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19918100": {
-"actualizado": "2026-10-29T11:27:12.628+01:00",
+"actualizado": "2026-09-30T13:33:50.766+02:00",
 "cpv": [
 "34928400",
 "92312230"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "I-2026/22",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19918100",
@@ -65131,7 +65118,7 @@
 "oferta_minima": 116572.5,
 "ofertas": 2,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Suministro e instalación de tres esculturas para el paseo de los poetas en el Muelle de Santa Catalina Sur dentro del Puerto de Las Palmas.",
@@ -65140,12 +65127,12 @@
 "vista": "2026-10-15"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19918164": {
-"actualizado": "2026-10-05T14:07:39.273+02:00",
+"actualizado": "2026-10-08T09:21:04.210+02:00",
 "cpv": [
 "80510000",
 "79951000"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "PSS/2026/0000064044",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19918164",
@@ -65166,11 +65153,11 @@
 "importe_con_iva": 55067.32,
 "importe_sin_iva": 45510.18,
 "lote": null,
-"oferta_maxima": 48309.96,
-"oferta_minima": 45510.18,
+"oferta_maxima": 0.0,
+"oferta_minima": 0.0,
 "ofertas": 5,
-"pyme": true,
-"resultado": "adjudicado"
+"pyme": false,
+"resultado": "formalizado"
 }
 ],
 "titulo": "Contrato de servicios para el desarrollo de un programa de capacitación de mentores del ecosistema transfronterizo, en el marco del proyecto red PAE transfronteriza, cofinanciado por la Unión Europea a través del programa Interreg VI-A España Portugal (POCTEP).",
@@ -65179,12 +65166,12 @@
 "vista": "2026-10-15"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19918243": {
-"actualizado": "2026-10-06T12:39:30.948+02:00",
+"actualizado": "2026-10-09T09:17:28.219+02:00",
 "cpv": [
 "37535200",
 "37416000"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "655/2025",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19918243",
@@ -65209,7 +65196,7 @@
 "oferta_minima": null,
 "ofertas": 9,
 "pyme": true,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Suministro e instalación de tres parques infantiles en Villanueva de Algaidas",
@@ -65385,11 +65372,11 @@
 "vista": "2026-10-19"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19925006": {
-"actualizado": "2026-11-24T10:02:01.033+01:00",
+"actualizado": "2026-09-29T13:35:37.872+02:00",
 "cpv": [
 "79956000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "020026C00058",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19925006",
@@ -65414,7 +65401,7 @@
 "oferta_minima": 529074.0,
 "ofertas": 4,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Servicio de diseño, construcción, montaje, desmontaje, decoración, mantenimiento y servicios complementarios del estand del Instituto de Turismo de España (Turespaña) para su participación en la Feria Internacional de Turismo (FITUR) en la edición del año 2027, siendo susceptible de prórroga para la edición del año 2028.",
@@ -65423,11 +65410,11 @@
 "vista": "2026-10-15"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19925019": {
-"actualizado": "2026-10-14T10:07:37.516+02:00",
+"actualizado": "2026-09-30T09:23:15.476+02:00",
 "cpv": [
 "79952000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "2026/44C SER",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19925019",
@@ -65452,7 +65439,7 @@
 "oferta_minima": 12900.0,
 "ofertas": 5,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Servicio de organizacion del congreso del campo palentino",
@@ -65502,7 +65489,7 @@
 "vista": "2026-10-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19925113": {
-"actualizado": "2026-10-29T08:25:19.912+01:00",
+"actualizado": "2026-10-05T10:08:13.543+02:00",
 "cpv": [
 "79950000"
 ],
@@ -65950,13 +65937,13 @@
 "vista": "2026-12-01"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19925279": {
-"actualizado": "2026-10-14T08:32:47.936+02:00",
+"actualizado": "2026-10-06T14:24:18.062+02:00",
 "cpv": [
 "79952000",
 "79956000",
 "80500000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "CA_IMFE_2026_010",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19925279",
@@ -65981,7 +65968,7 @@
 "oferta_minima": 29039.15,
 "ofertas": 3,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-10-06",
@@ -65994,7 +65981,7 @@
 "oferta_minima": 5893.0,
 "ofertas": 5,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-10-06",
@@ -66007,7 +65994,7 @@
 "oferta_minima": 6300.0,
 "ofertas": 5,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-10-06",
@@ -66020,7 +66007,7 @@
 "oferta_minima": 2412.0,
 "ofertas": 8,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Servicios de diseño, organización y celebración de jornadas, eventos y talleres formativos organizados por la Agencia Municipal de Colocación del Instituto Municipal para la Formación y el Empleo (IMFE) del Ayuntamiento de Málaga para el año 2027",
@@ -66346,7 +66333,7 @@
 "vista": "2026-10-19"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19931457": {
-"actualizado": "2026-11-06T12:18:38.105+01:00",
+"actualizado": "2026-10-09T10:34:44.780+02:00",
 "cpv": [
 "79950000"
 ],
@@ -66513,7 +66500,7 @@
 "vista": "2026-10-23"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19938466": {
-"actualizado": "2026-10-16T12:32:11.669+02:00",
+"actualizado": "2026-10-06T12:22:04.694+02:00",
 "cpv": [
 "44212000",
 "45237000"
@@ -67143,11 +67130,11 @@
 "vista": "2026-10-15"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19949774": {
-"actualizado": "2026-10-14T09:49:37.745+02:00",
+"actualizado": "2026-10-05T14:58:42.614+02:00",
 "cpv": [
 "92312000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "263/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19949774",
@@ -67172,7 +67159,7 @@
 "oferta_minima": 0.0,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-10-05",
@@ -67185,7 +67172,7 @@
 "oferta_minima": 0.0,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Prestación del servicio denominado \"Talleres de música moderna\" para fomentar la formación en instrumentos y técnicas contemporáneas entre la ciudadanía",
@@ -67352,12 +67339,12 @@
 "vista": "2026-10-15"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19957439": {
-"actualizado": "2026-10-19T09:16:31.747+02:00",
+"actualizado": "2026-10-06T11:56:06.606+02:00",
 "cpv": [
 "79952000",
 "79952100"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "P4102900J-2026/000067-PEA",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19957439",
@@ -67382,7 +67369,7 @@
 "oferta_minima": null,
 "ofertas": 6,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Servicio de Talleres Populares 2026/2028",
@@ -67486,7 +67473,7 @@
 "vista": "2026-10-16"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19957492": {
-"actualizado": "2026-11-11T13:39:02.419+01:00",
+"actualizado": "2026-10-05T09:52:26.192+02:00",
 "cpv": [
 "63500000"
 ],
@@ -67515,7 +67502,7 @@
 "oferta_minima": 45000.0,
 "ofertas": 6,
 "pyme": true,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Contrato de servicio de Agencia de viajes para el desarrollo del Festival de Cine Iberoamericano de Huelva",
@@ -67912,7 +67899,7 @@
 "vista": "2026-11-06"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19965284": {
-"actualizado": "2026-11-23T08:05:57.643+01:00",
+"actualizado": "2026-10-13T08:45:10.320+02:00",
 "cpv": [
 "92312100"
 ],
@@ -68127,7 +68114,7 @@
 "vista": "2026-10-15"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19972083": {
-"actualizado": "2026-11-16T11:24:47.666+01:00",
+"actualizado": "2026-10-07T14:25:20.671+02:00",
 "cpv": [
 "79950000",
 "79800000"
@@ -68157,7 +68144,7 @@
 "oferta_minima": 7775.0,
 "ofertas": 4,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-10-07",
@@ -68170,7 +68157,7 @@
 "oferta_minima": 28470.0,
 "ofertas": 4,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-10-07",
@@ -68183,7 +68170,7 @@
 "oferta_minima": 0.0,
 "ofertas": 4,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Diversas actuaciones dirigidas al sector hostelero local bajo denominación \"Alcorcón Cultura Gastronómica\"",
@@ -68564,11 +68551,11 @@
 "vista": "2026-10-28"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19972208": {
-"actualizado": "2026-10-05T09:27:33.896+02:00",
+"actualizado": "2026-10-08T12:25:19.250+02:00",
 "cpv": [
 "92300000"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "XP0231/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19972208",
@@ -68593,7 +68580,7 @@
 "oferta_minima": null,
 "ofertas": 3,
 "pyme": true,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Organización, coordinación y ejecución del evento \"Dia Internacional de la Juventud\"",
@@ -68795,7 +68782,7 @@
 "vista": "2026-11-04"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19979230": {
-"actualizado": "2026-10-16T14:35:46.589+02:00",
+"actualizado": "2026-10-07T13:15:49.863+02:00",
 "cpv": [
 "45233200",
 "45233222",
@@ -68805,7 +68792,7 @@
 "45233251",
 "45236210"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "2923165C",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19979230",
@@ -68830,7 +68817,7 @@
 "oferta_minima": null,
 "ofertas": 3,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Contratación de las obras del Plan de mejora de eficiencia urbana de Ontinyent",
@@ -69163,7 +69150,7 @@
 "vista": "2026-10-15"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19986564": {
-"actualizado": "2026-10-20T13:10:09.826+02:00",
+"actualizado": "2026-10-08T17:13:15.361+02:00",
 "cpv": [
 "92000000",
 "92300000",
@@ -69204,13 +69191,13 @@
 "vista": "2026-10-15"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19986963": {
-"actualizado": "2026-10-28T09:32:06.210+01:00",
+"actualizado": "2026-10-01T11:59:40.973+02:00",
 "cpv": [
 "92000000",
 "98000000",
 "80540000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "30733/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19986963",
@@ -69235,7 +69222,7 @@
 "oferta_minima": 0.0,
 "ofertas": 3,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Servicio de planificación, impartición y evaluación del programa de intervención socioeducativa y desarrollo comunitario del Ayuntamiento de Rivas-Vaciamadrid.",
@@ -69520,7 +69507,7 @@
 "vista": "2026-10-20"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19994319": {
-"actualizado": "2026-10-21T13:54:13.469+02:00",
+"actualizado": "2026-10-07T11:10:35.027+02:00",
 "cpv": [
 "15613000",
 "15842310",
@@ -69551,7 +69538,7 @@
 "oferta_minima": 9280.0,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-09-28",
@@ -69710,7 +69697,7 @@
 "vista": "2026-10-15"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19994421": {
-"actualizado": "2026-11-05T11:28:29.795+01:00",
+"actualizado": "2026-10-13T10:01:49.108+02:00",
 "cpv": [
 "31500000",
 "71318100",
@@ -70488,11 +70475,11 @@
 "vista": "2026-10-23"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20010140": {
-"actualizado": "2026-10-27T10:40:25.247+01:00",
+"actualizado": "2026-10-02T14:28:06.509+02:00",
 "cpv": [
 "31527200"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "2026/8720Q",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20010140",
@@ -70517,7 +70504,7 @@
 "oferta_minima": 8.02,
 "ofertas": 2,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Suministro en Régimen de Arrendamiento, sin opción de Compra, de Motivos Decorativos de Navidad",
@@ -70526,11 +70513,11 @@
 "vista": "2026-10-15"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20010221": {
-"actualizado": "2026-10-26T16:32:35.018+01:00",
+"actualizado": "2026-10-09T13:55:08.328+02:00",
 "cpv": [
 "92300000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "2026-0464",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20010221",
@@ -70555,7 +70542,7 @@
 "oferta_minima": 16550.0,
 "ofertas": 1,
 "pyme": false,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Contratación del servicio de ambientación musical en directo en el Parador de Turismo de Cádiz",
@@ -70890,12 +70877,12 @@
 "vista": "2026-10-22"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20014966": {
-"actualizado": "2026-11-06T11:56:37.898+01:00",
+"actualizado": "2026-10-01T09:21:46.737+02:00",
 "cpv": [
 "79952100",
 "79953000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "300/2026/00875",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20014966",
@@ -70920,7 +70907,7 @@
 "oferta_minima": 210500.0,
 "ofertas": 5,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Gestión de acciones promocionales de artes escénicas de los Premios Madroño en juventud",
@@ -71189,7 +71176,7 @@
 "vista": "2026-10-22"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20031608": {
-"actualizado": "2026-10-26T09:51:36.797+01:00",
+"actualizado": "2026-10-06T14:49:10.671+02:00",
 "cpv": [
 "39111200",
 "39563500",
@@ -71228,19 +71215,6 @@
 "ofertas": null,
 "pyme": false,
 "resultado": "renuncia"
-},
-{
-"fecha": "2026-10-22",
-"ganador": "CINETRONICA, SL",
-"ganador_empresa": true,
-"importe_con_iva": 214770.49,
-"importe_sin_iva": 177496.27,
-"lote": "2",
-"oferta_maxima": 177496.27,
-"oferta_minima": 177496.27,
-"ofertas": 1,
-"pyme": true,
-"resultado": "adjudicado"
 }
 ],
 "titulo": "Suministro, instalación y mantenimiento de graderío, equipamiento audiovisual y escénico con destino al Centro Social Integrado de Ventanielles. 2 Lotes",
@@ -71287,12 +71261,12 @@
 "vista": "2026-10-23"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20031645": {
-"actualizado": "2026-10-26T10:37:44.881+01:00",
+"actualizado": "2026-10-13T11:38:31.722+02:00",
 "cpv": [
 "44211200",
 "45215500"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "2026/PA/033",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20031645",
@@ -71317,7 +71291,7 @@
 "oferta_minima": null,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Suministro de aseos químicos portátiles para espectáculos y actividades de fiestas",
@@ -71759,11 +71733,11 @@
 "vista": "2026-10-29"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20050129": {
-"actualizado": "2026-10-30T12:33:56.760+01:00",
+"actualizado": "2026-09-30T12:23:29.676+02:00",
 "cpv": [
 "79950000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "6847",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20050129",
@@ -71788,7 +71762,7 @@
 "oferta_minima": 33500.0,
 "ofertas": 6,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Servicio de diseño, construcción, instalación y gestión del stand del Ayuntamiento de Alcalá de Henares en la feria internacional de turismo FITUR.",
@@ -71925,11 +71899,11 @@
 "vista": "2026-11-20"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20050446": {
-"actualizado": "2026-10-15T09:30:20.265+02:00",
+"actualizado": "2026-10-09T08:17:12.926+02:00",
 "cpv": [
 "92312110"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "2026NAC00014",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20050446",
@@ -71954,7 +71928,7 @@
 "oferta_minima": 42040.0,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Servicio artístico de representaciones del espectáculo teatral \"Los huesos\" escrito y dirigido por Manuela Infante",
@@ -72445,11 +72419,11 @@
 "vista": "2026-10-15"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20060692": {
-"actualizado": "2026-10-21T08:57:16.002+02:00",
+"actualizado": "2026-10-06T08:11:21.074+02:00",
 "cpv": [
 "92000000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "6773/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20060692",
@@ -72474,7 +72448,7 @@
 "oferta_minima": 60667.61,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Impartición de cursos y talleres incluidos en la oferta formativa no reglada de los cursos 2026/2027 y 2027/2028.",
@@ -72638,7 +72612,7 @@
 "vista": "2026-10-26"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20060801": {
-"actualizado": "2026-10-14T09:00:45.828+02:00",
+"actualizado": "2026-10-09T14:49:11.510+02:00",
 "cpv": [
 "79341000",
 "79952000",
@@ -72691,13 +72665,13 @@
 "vista": "2026-10-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20060833": {
-"actualizado": "2026-10-30T10:18:45.346+01:00",
+"actualizado": "2026-10-06T13:27:41.558+02:00",
 "cpv": [
 "79952100",
 "92312000",
 "79952000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "1827/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20060833",
@@ -72722,7 +72696,7 @@
 "oferta_minima": 277094.36,
 "ofertas": 4,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-09-24",
@@ -72735,7 +72709,7 @@
 "oferta_minima": 22309.38,
 "ofertas": 5,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Contratación de los servicios de asistencia técnica a espectáculos y eventos, personal de sala, taquilla y conserjería en Casa de las Artes",
@@ -72860,7 +72834,7 @@
 "vista": "2026-11-18"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20067730": {
-"actualizado": "2026-10-13T12:25:08.681+02:00",
+"actualizado": "2026-10-05T12:15:01.400+02:00",
 "cpv": [
 "51510000",
 "45310000",
@@ -72896,7 +72870,7 @@
 "oferta_minima": 72160.0,
 "ofertas": 2,
 "pyme": true,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 },
 {
 "fecha": "2026-08-21",
@@ -73544,11 +73518,11 @@
 "vista": "2026-10-27"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20078037": {
-"actualizado": "2026-10-29T09:12:31.743+01:00",
+"actualizado": "2026-10-05T15:25:46.444+02:00",
 "cpv": [
 "34991000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "6507/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20078037",
@@ -73573,7 +73547,7 @@
 "oferta_minima": null,
 "ofertas": 2,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Arrendamiento con instalación del alumbrado ornamental navideño del Municipio de San Bartolomé navidad 2026/2027.",
@@ -73764,12 +73738,12 @@
 "vista": "2026-11-12"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20078284": {
-"actualizado": "2026-10-15T08:43:25.165+02:00",
+"actualizado": "2026-10-07T18:24:59.080+02:00",
 "cpv": [
 "79956000",
 "79952100"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "2767974J FIRA DEL LLIBRE MONTCADA",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20078284",
@@ -73794,7 +73768,7 @@
 "oferta_minima": 17879.34,
 "ofertas": 1,
 "pyme": false,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Contractació Fira del Llibre a Montcada",
@@ -74194,11 +74168,11 @@
 "vista": "2026-10-20"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20098436": {
-"actualizado": "2026-10-30T10:08:30.345+01:00",
+"actualizado": "2026-10-07T10:53:09.452+02:00",
 "cpv": [
 "31527200"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "2026/5/S252 Villafranca de los Barros",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20098436",
@@ -74223,7 +74197,7 @@
 "oferta_minima": 34725.0,
 "ofertas": 3,
 "pyme": false,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Suministro en régimen de alquiler, de los elementos de iluminación y ornamentación navideña de Villafranca de los Barros",
@@ -74929,13 +74903,13 @@
 "vista": "2026-10-27"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20107158": {
-"actualizado": "2026-11-06T11:56:43.285+01:00",
+"actualizado": "2026-10-02T08:40:38.951+02:00",
 "cpv": [
 "79952100",
 "92331100",
 "79952000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "2026/C004/000023",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20107158",
@@ -74960,7 +74934,7 @@
 "oferta_minima": 123950.0,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Servicio de organización de la Feira Histórica Arteixo 1900",
@@ -75043,12 +75017,12 @@
 "vista": "2026-10-15"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20112498": {
-"actualizado": "2026-10-14T11:08:23.745+02:00",
+"actualizado": "2026-09-30T13:45:33.303+02:00",
 "cpv": [
 "92312110",
 "92300000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "175/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20112498",
@@ -75073,7 +75047,7 @@
 "oferta_minima": 16320.0,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Servicios de producción y representación de obras de Teatro en el Museo del Ferrocarril de Madrid",
@@ -75082,11 +75056,11 @@
 "vista": "2026-10-15"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20112509": {
-"actualizado": "2026-09-29T15:40:24.341+02:00",
+"actualizado": "2026-10-06T17:39:46.241+02:00",
 "cpv": [
 "92312000"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "292/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20112509",
@@ -75107,11 +75081,11 @@
 "importe_con_iva": 21780.0,
 "importe_sin_iva": 18000.0,
 "lote": null,
-"oferta_maxima": 21780.0,
-"oferta_minima": 21780.0,
+"oferta_maxima": 18000.0,
+"oferta_minima": 18000.0,
 "ofertas": 1,
 "pyme": true,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Actuación artística del cantaor José Mercé con el espectáculo En Flamenco, en el concierto programado para el día 24 de octubre de 2026",
@@ -75617,7 +75591,7 @@
 "vista": "2026-10-27"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20113068": {
-"actualizado": "2026-10-06T10:36:26.669+02:00",
+"actualizado": "2026-10-13T10:07:10.948+02:00",
 "cpv": [
 "55100000",
 "55300000",
@@ -75625,7 +75599,7 @@
 "63500000",
 "79952100"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "2026/D61000/006-313/00003",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20113068",
@@ -75650,7 +75624,7 @@
 "oferta_minima": null,
 "ofertas": 1,
 "pyme": true,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Contratación del servicio de gestión, contratación y pago de la manutención del XXV Festival Internacional de Cine en Almería 2026.",
@@ -76036,11 +76010,11 @@
 "vista": "2026-11-10"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20120682": {
-"actualizado": "2026-10-02T13:51:10.275+02:00",
+"actualizado": "2026-10-07T14:15:18.586+02:00",
 "cpv": [
 "92331100"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "123/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20120682",
@@ -76065,7 +76039,7 @@
 "oferta_minima": 94566.11,
 "ofertas": 1,
 "pyme": true,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Servicio de gestión de fericab y feria del caballo cruzado en las instalaciones del huerto de la rueda durante el mes de octubre de 2026",
@@ -76074,11 +76048,11 @@
 "vista": "2026-10-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20120727": {
-"actualizado": "2026-11-05T09:12:11.018+01:00",
+"actualizado": "2026-10-08T14:01:38.255+02:00",
 "cpv": [
 "31527260"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "16020/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20120727",
@@ -76103,7 +76077,7 @@
 "oferta_minima": 554810.42,
 "ofertas": 1,
 "pyme": false,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Suministro, instalación, mantenimiento y desmontaje del alumbrado ornamental navideño del municipio de Arucas para la campaña 2026",
@@ -76192,7 +76166,7 @@
 "vista": "2026-10-15"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20139006": {
-"actualizado": "2026-10-02T14:02:15.148+02:00",
+"actualizado": "2026-10-06T17:42:12.680+02:00",
 "cpv": [
 "51313000",
 "92370000",
@@ -76205,7 +76179,7 @@
 "79954000",
 "79341400"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "38/2026-Servicios",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20139006",
@@ -76256,7 +76230,7 @@
 "oferta_minima": null,
 "ofertas": 1,
 "pyme": true,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 },
 {
 "fecha": "2026-09-04",
@@ -76392,11 +76366,11 @@
 "vista": "2026-10-15"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20139077": {
-"actualizado": "2026-10-16T10:37:44.400+02:00",
+"actualizado": "2026-10-06T08:34:20.262+02:00",
 "cpv": [
 "79952100"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "DPCR2026/46070",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20139077",
@@ -76421,7 +76395,7 @@
 "oferta_minima": 51500.0,
 "ofertas": 2,
 "pyme": false,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Servicio  para la organización, y ejecución de la actividad Legado Quijote: Difusión Cultural y Artes Plásticas, dentro de Legado Quijote 2026.",
@@ -76700,13 +76674,13 @@
 "vista": "2026-11-16"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20139485": {
-"actualizado": "2026-10-15T13:38:29.974+02:00",
+"actualizado": "2026-10-09T12:36:29.344+02:00",
 "cpv": [
 "71242000",
 "92331100",
 "45223800"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "49-2026 PROM",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20139485",
@@ -76731,7 +76705,7 @@
 "oferta_minima": 89550.0,
 "ofertas": 4,
 "pyme": false,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Diseño, construcción en régimen de alquiler, transporte, montaje, desmontaje y servicios complementarios del stand de Ibiza y decoración del stand LGTB+ en FITUR  2027",
@@ -77895,9 +77869,9 @@
 "vista": "2026-10-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20151194": {
-"actualizado": "2026-10-14T10:24:27.768+02:00",
+"actualizado": "2026-10-07T16:17:08.249+02:00",
 "cpv": [],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "PAT 320/26",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20151194",
@@ -77922,7 +77896,7 @@
 "oferta_minima": 52.0,
 "ofertas": 1,
 "pyme": false,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-10-06",
@@ -77935,7 +77909,7 @@
 "oferta_minima": 28.8,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-10-06",
@@ -77948,7 +77922,7 @@
 "oferta_minima": 1425.0,
 "ofertas": 7,
 "pyme": false,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-10-06",
@@ -77961,7 +77935,7 @@
 "oferta_minima": 3876.28,
 "ofertas": 3,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-10-06",
@@ -77974,7 +77948,7 @@
 "oferta_minima": 3990.0,
 "ofertas": 12,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-10-06",
@@ -77987,7 +77961,7 @@
 "oferta_minima": 1425.0,
 "ofertas": 9,
 "pyme": false,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-10-06",
@@ -78000,7 +77974,7 @@
 "oferta_minima": 1811.11,
 "ofertas": 6,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-10-06",
@@ -78013,7 +77987,7 @@
 "oferta_minima": 2356.78,
 "ofertas": 5,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-10-06",
@@ -78026,7 +78000,7 @@
 "oferta_minima": 3505.64,
 "ofertas": 4,
 "pyme": false,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-10-06",
@@ -78039,7 +78013,7 @@
 "oferta_minima": 1811.11,
 "ofertas": 8,
 "pyme": false,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-10-06",
@@ -78052,7 +78026,7 @@
 "oferta_minima": 1265.0,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-10-06",
@@ -78065,7 +78039,7 @@
 "oferta_minima": 1000.0,
 "ofertas": 4,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-10-06",
@@ -78078,7 +78052,7 @@
 "oferta_minima": 1835.12,
 "ofertas": 3,
 "pyme": false,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-10-06",
@@ -78091,7 +78065,7 @@
 "oferta_minima": 80.0,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-10-06",
@@ -78104,7 +78078,7 @@
 "oferta_minima": 1517.0,
 "ofertas": 4,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-10-06",
@@ -78117,7 +78091,7 @@
 "oferta_minima": 1108.0,
 "ofertas": 3,
 "pyme": false,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-10-06",
@@ -78130,7 +78104,7 @@
 "oferta_minima": 60.0,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-10-06",
@@ -78143,7 +78117,7 @@
 "oferta_minima": 1300.0,
 "ofertas": 5,
 "pyme": false,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-10-06",
@@ -78156,7 +78130,7 @@
 "oferta_minima": 356.0,
 "ofertas": 2,
 "pyme": false,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-09-08",
@@ -78195,7 +78169,7 @@
 "oferta_minima": 2111.99,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-10-06",
@@ -78208,7 +78182,7 @@
 "oferta_minima": 650.0,
 "ofertas": 2,
 "pyme": false,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-10-06",
@@ -78221,7 +78195,7 @@
 "oferta_minima": 2337.59,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-10-06",
@@ -78234,7 +78208,7 @@
 "oferta_minima": 51.5,
 "ofertas": 2,
 "pyme": false,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-09-08",
@@ -78260,7 +78234,7 @@
 "oferta_minima": 517.0,
 "ofertas": 2,
 "pyme": false,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-10-06",
@@ -78273,7 +78247,7 @@
 "oferta_minima": 783.0,
 "ofertas": 3,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "CASETAS DE JUEGOS. Bases Reguladoras del Procedimiento para la Adjudicación de la Autorizacion de uso común especial sobre los terrenos destinados a la Instalación de las Atracciones Mecánicas y Actividades Feriales con motivo de la Feria y Fiestas de San Pedro Alcántara a celebrar del 13 al 19 de octubre de 2026 y 2027, y en caso de prórroga 2028 y 2029",
@@ -79556,7 +79530,7 @@
 "vista": "2026-10-15"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20232455": {
-"actualizado": "2026-10-22T10:31:25.638+02:00",
+"actualizado": "2026-10-07T13:20:23.420+02:00",
 "cpv": [
 "31527200",
 "31522000"
@@ -79575,32 +79549,6 @@
 "provincia": "Pontevedra",
 "publicada": "2026-08-03",
 "resultados": [
-{
-"fecha": "2026-10-21",
-"ganador": "CREACIONES LUMINOSAS, S.L.",
-"ganador_empresa": true,
-"importe_con_iva": 3388.0,
-"importe_sin_iva": 2800.0,
-"lote": "1",
-"oferta_maxima": 3200.0,
-"oferta_minima": 2800.0,
-"ofertas": 2,
-"pyme": true,
-"resultado": "adjudicado"
-},
-{
-"fecha": "2026-10-21",
-"ganador": "CREACIONES LUMINOSAS, S.L.",
-"ganador_empresa": true,
-"importe_con_iva": 14641.0,
-"importe_sin_iva": 12100.0,
-"lote": "2",
-"oferta_maxima": 13000.0,
-"oferta_minima": 12100.0,
-"ofertas": 2,
-"pyme": true,
-"resultado": "adjudicado"
-},
 {
 "fecha": "2026-10-07",
 "ganador": "CREACIONES LUMINOSAS, S.L.",
@@ -79701,7 +79649,7 @@
 "vista": "2026-11-24"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20232550": {
-"actualizado": "2026-10-14T09:13:43.405+02:00",
+"actualizado": "2026-10-13T12:12:46.633+02:00",
 "cpv": [
 "92220000",
 "32333300",
@@ -79710,7 +79658,7 @@
 "32000000",
 "48820000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "TVPC_09SAO_ AR 26",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20232550",
@@ -79724,19 +79672,6 @@
 "provincia": "Canarias",
 "publicada": "2026-08-02",
 "resultados": [
-{
-"fecha": "2026-10-08",
-"ganador": null,
-"ganador_empresa": null,
-"importe_con_iva": null,
-"importe_sin_iva": null,
-"lote": "1",
-"oferta_maxima": 0.0,
-"oferta_minima": 0.0,
-"ofertas": 3,
-"pyme": false,
-"resultado": "desierto"
-},
 {
 "fecha": "2026-09-15",
 "ganador": null,
@@ -79956,14 +79891,14 @@
 "vista": "2026-10-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20232739": {
-"actualizado": "2026-10-14T23:18:46.483+02:00",
+"actualizado": "2026-10-09T01:37:47.833+02:00",
 "cpv": [
 "45212140",
 "45236210",
 "45432111",
 "37535210"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "3528/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20232739",
@@ -79988,7 +79923,7 @@
 "oferta_minima": 505355.38,
 "ofertas": 3,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Renovación y actualización del Parque Infantil de Triquivijate",
@@ -80336,14 +80271,14 @@
 "vista": "2026-11-20"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20232867": {
-"actualizado": "2026-11-03T10:40:58.008+01:00",
+"actualizado": "2026-10-05T15:11:41.299+02:00",
 "cpv": [
 "92521000",
 "92312000",
 "92320000",
 "80500000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "CMAYOR/2026/MUSEO/646",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20232867",
@@ -80368,7 +80303,7 @@
 "oferta_minima": 28388.21,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Mediación EACC. Servicio para la ejecución del programa educativo y de mediación del Espai d'Art Contemporani de Castelló.",
@@ -80910,11 +80845,11 @@
 "vista": "2026-11-09"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20233418": {
-"actualizado": "2026-09-30T09:05:38.501+02:00",
+"actualizado": "2026-10-09T09:26:49.020+02:00",
 "cpv": [
 "92312100"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "14696/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20233418",
@@ -80939,7 +80874,7 @@
 "oferta_minima": 19650.0,
 "ofertas": 1,
 "pyme": false,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Regular la contratación para la representación de la zarzuela \"La Tabernera del Puerto\", el día 29 de noviembre de 2026 en el Auditorio\nMunicipal de Puertollano.",
@@ -81411,12 +81346,12 @@
 "vista": "2026-11-12"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20234217": {
-"actualizado": "2026-10-01T09:45:33.436+02:00",
+"actualizado": "2026-10-08T10:40:55.840+02:00",
 "cpv": [
 "79952100",
 "79954000"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "SER 57/2026-AOR",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20234217",
@@ -81441,7 +81376,7 @@
 "oferta_minima": 21228.92,
 "ofertas": 3,
 "pyme": true,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Servicios para la organización y desarrollo de los actos del 9 de octubre de 2026 en Calp (Alicante)",
@@ -81527,11 +81462,11 @@
 "vista": "2026-11-06"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20248032": {
-"actualizado": "2026-10-21T12:42:42.944+02:00",
+"actualizado": "2026-10-09T13:19:04.026+02:00",
 "cpv": [
 "92312120"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "2026000025",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20248032",
@@ -81556,7 +81491,7 @@
 "oferta_minima": 40350.0,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Vísperas de Valme con las actuaciones de Juanlu Montoya, Laura Marchena y Jaime Estévez.",
@@ -81972,12 +81907,12 @@
 "vista": "2026-10-22"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20248555": {
-"actualizado": "2026-11-04T10:00:45.405+01:00",
+"actualizado": "2026-10-06T14:56:53.807+02:00",
 "cpv": [
 "31527200",
 "45316000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "8503/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20248555",
@@ -82002,7 +81937,7 @@
 "oferta_minima": 169910.38,
 "ofertas": 3,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-10-05",
@@ -82015,7 +81950,7 @@
 "oferta_minima": 79000.0,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "El objeto del contrato es la contratación del alumbrado ornamental navideño del municipio de Gáldar, incluyendo el suministro en régimen de alquiler de los motivos ornamentales, así como su instalación, montaje, mantenimiento, legalización y posterior desmontaje.",
@@ -82024,7 +81959,7 @@
 "vista": "2026-10-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20248668": {
-"actualizado": "2026-10-20T08:54:49.444+02:00",
+"actualizado": "2026-10-12T12:13:39.654+02:00",
 "cpv": [
 "92000000"
 ],
@@ -82129,7 +82064,7 @@
 "vista": "2026-10-28"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20255578": {
-"actualizado": "2026-10-22T09:06:52.956+02:00",
+"actualizado": "2026-10-08T19:07:31.328+02:00",
 "cpv": [
 "44212300",
 "45223100",
@@ -82141,7 +82076,7 @@
 "71318100",
 "32342410"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "508/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20255578",
@@ -82166,7 +82101,7 @@
 "oferta_minima": 0.0,
 "ofertas": 3,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-10-07",
@@ -82179,7 +82114,7 @@
 "oferta_minima": 13.0,
 "ofertas": 3,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-10-07",
@@ -82192,7 +82127,7 @@
 "oferta_minima": 23015.0,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Contrato mixto de suministro en modo de alquiler y servicio de montaje, conservación y desmontaje de escenarios y sonido e iluminación para celebración de la Feria y Fiestas de Huércal-Overa y Fiestas de Barrios, Pedanías y otros",
@@ -82308,11 +82243,11 @@
 "vista": "2026-11-19"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20255724": {
-"actualizado": "2026-10-05T11:24:56.558+02:00",
+"actualizado": "2026-10-13T08:41:04.592+02:00",
 "cpv": [
 "44411000"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "SU 331/26",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20255724",
@@ -82328,16 +82263,16 @@
 "resultados": [
 {
 "fecha": "2026-10-04",
-"ganador": "persona física",
-"ganador_empresa": false,
-"importe_con_iva": 16645.44,
-"importe_sin_iva": 13756.56,
+"ganador": "Laporta Alquiler De Maquinaria, Sl",
+"ganador_empresa": true,
+"importe_con_iva": 17611.26,
+"importe_sin_iva": 14554.76,
 "lote": null,
 "oferta_maxima": 14554.76,
 "oferta_minima": 13756.56,
 "ofertas": 2,
 "pyme": true,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Contratación del Suministro en Régimen de Arrendamiento de Aseos Sanitarios para la celebración de la Feria y Fiestas de San Pedro Alcántara 2026  y en caso de prórroga 2027-2028",
@@ -82346,11 +82281,11 @@
 "vista": "2026-10-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20255950": {
-"actualizado": "2026-10-28T09:31:34.757+01:00",
+"actualizado": "2026-10-07T11:16:38.996+02:00",
 "cpv": [
 "71314100"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "SC 100/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20255950",
@@ -82375,7 +82310,7 @@
 "oferta_minima": 38080.0,
 "ofertas": 1,
 "pyme": false,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Servicio de instalaciones eléctricas temporales de B.T., Iluminación extraordinaria y exornos eléctricos para las festividades de Navidad-Reyes 2026-2027 y 2027-2028.",
@@ -82384,14 +82319,14 @@
 "vista": "2026-10-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20256095": {
-"actualizado": "2026-10-14T23:21:22.787+02:00",
+"actualizado": "2026-10-09T01:14:05.639+02:00",
 "cpv": [
 "45212140",
 "45236210",
 "45432111",
 "37535210"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "4538/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20256095",
@@ -82416,7 +82351,7 @@
 "oferta_minima": 47017.1,
 "ofertas": 3,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Renovación y Actualización del Parque Infantil Agua de Bueyes",
@@ -82546,12 +82481,12 @@
 "vista": "2026-10-30"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20262205": {
-"actualizado": "2026-09-29T14:41:31.607+02:00",
+"actualizado": "2026-10-01T12:33:03.773+02:00",
 "cpv": [
 "92000000",
 "92331210"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "848/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20262205",
@@ -82576,7 +82511,7 @@
 "oferta_minima": 11158.02,
 "ofertas": 2,
 "pyme": false,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Servicios para la Ludoteca en Cantoria para el Proyecto denominado \"Cantoria Concilia Educando. 8ª Edición",
@@ -82675,14 +82610,14 @@
 "vista": "2026-10-15"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20262302": {
-"actualizado": "2026-10-16T12:08:06.718+02:00",
+"actualizado": "2026-10-09T00:18:36.049+02:00",
 "cpv": [
 "45212140",
 "45236210",
 "45432111",
 "37535210"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "4540/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20262302",
@@ -82707,7 +82642,7 @@
 "oferta_minima": 167280.79,
 "ofertas": 5,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Renovación del Parque Infantil Plaza Castillo",
@@ -82716,11 +82651,11 @@
 "vista": "2026-10-19"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20262309": {
-"actualizado": "2026-11-05T09:18:17.280+01:00",
+"actualizado": "2026-10-09T11:46:42.401+02:00",
 "cpv": [
 "50232100"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "162CM.26",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20262309",
@@ -82745,7 +82680,7 @@
 "oferta_minima": null,
 "ofertas": 1,
 "pyme": false,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Servicio de Instalación, Conservación, Montaje y desmontaje del alumbrado extraordinario de Navidad 2026",
@@ -83161,12 +83096,12 @@
 "vista": "2026-10-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20269205": {
-"actualizado": "2026-11-03T09:48:35.246+01:00",
+"actualizado": "2026-10-07T12:24:21.911+02:00",
 "cpv": [
 "51313000",
 "51314000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "833/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20269205",
@@ -83191,7 +83126,7 @@
 "oferta_minima": 0.0,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Servicio de asistencia técnica audiovisual, informática y de iluminación, así como el suministro en régimen de alquiler de equipos necesarios para la realización de los actos institucionales organizados por el servicio de protocolo de la alcaldía del Ayuntamiento de Salamanca.",
@@ -83603,14 +83538,14 @@
 "vista": "2026-10-22"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20269594": {
-"actualizado": "2026-10-23T09:54:14.978+02:00",
+"actualizado": "2026-10-09T00:54:38.887+02:00",
 "cpv": [
 "45212140",
 "45432111",
 "45236210",
 "37535210"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "4541/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20269594",
@@ -83635,7 +83570,7 @@
 "oferta_minima": 159729.3,
 "ofertas": 5,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Renovación Parque Infantil Jardín de Acceso a Caleta de Fuste",
@@ -83644,7 +83579,7 @@
 "vista": "2026-10-26"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20269691": {
-"actualizado": "2026-10-21T13:05:36.289+02:00",
+"actualizado": "2026-10-06T22:22:42.121+02:00",
 "cpv": [
 "71314100",
 "92312140",
@@ -83776,7 +83711,7 @@
 "vista": "2026-10-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20269713": {
-"actualizado": "2026-11-07T09:13:41.011+01:00",
+"actualizado": "2026-10-07T19:22:19.680+02:00",
 "cpv": [
 "92000000",
 "71314100",
@@ -83787,9 +83722,9 @@
 "37416000",
 "45310000",
 "79340000",
+"32351200",
 "71356000",
 "92370000",
-"32351200",
 "31500000",
 "79713000"
 ],
@@ -83818,7 +83753,7 @@
 "oferta_minima": null,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-10-02",
@@ -83978,12 +83913,12 @@
 "vista": "2026-10-22"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20275009": {
-"actualizado": "2026-10-15T09:26:36.844+02:00",
+"actualizado": "2026-10-02T11:49:25.514+02:00",
 "cpv": [
 "85143000",
 "44211300"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "239/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20275009",
@@ -84008,7 +83943,7 @@
 "oferta_minima": 0.0,
 "ofertas": 3,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Servicio sanitario, compuesto de vehículos y personal especializados necesario para dar cobertura a los espectáculos públicos, eventos y actividades promovidos por el Ayuntamiento de La Aldea de San Nicolás.",
@@ -84183,11 +84118,11 @@
 "vista": "2026-11-20"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20276149": {
-"actualizado": "2026-11-06T09:05:17.380+01:00",
+"actualizado": "2026-10-01T14:18:40.875+02:00",
 "cpv": [
 "79952000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "20260605-00227",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20276149",
@@ -84202,17 +84137,17 @@
 "publicada": "2026-08-10",
 "resultados": [
 {
-"fecha": "2026-11-05",
-"ganador": null,
-"ganador_empresa": null,
-"importe_con_iva": null,
-"importe_sin_iva": null,
+"fecha": "2026-10-01",
+"ganador": "S22 DIGITAL SL",
+"ganador_empresa": true,
+"importe_con_iva": 63041.0,
+"importe_sin_iva": 52100.0,
 "lote": null,
-"oferta_maxima": null,
-"oferta_minima": null,
-"ofertas": null,
-"pyme": false,
-"resultado": "renuncia"
+"oferta_maxima": 59990.0,
+"oferta_minima": 52100.0,
+"ofertas": 2,
+"pyme": true,
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Servicios de apoyo a la organización y producción de un evento para el Centro de Referencia del Espacio de Datos",
@@ -84221,7 +84156,7 @@
 "vista": "2026-10-15"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20276175": {
-"actualizado": "2026-10-30T13:37:02.317+01:00",
+"actualizado": "2026-10-06T13:08:49.073+02:00",
 "cpv": [
 "79952000",
 "85100000",
@@ -84231,7 +84166,7 @@
 "79952100",
 "92622000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "211/2026/133 Lote 2 Reapertura",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20276175",
@@ -84256,7 +84191,7 @@
 "oferta_minima": 0.0,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "LOTE 2. REAPERTURA del contrato de servicios de apoyo a las personas participantes en el desarrollo de los eventos deportivos circuito CORUÑA CORRE, C21/5K Y C10 y otros eventos deportivos organizados por el Servicio Municipal de Deportes del Ayuntamiento de A Coruña",
@@ -84303,7 +84238,7 @@
 "vista": "2026-11-05"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20276230": {
-"actualizado": "2026-10-02T08:29:30.347+02:00",
+"actualizado": "2026-10-08T08:40:48.032+02:00",
 "cpv": [
 "79952000",
 "79954000",
@@ -84311,7 +84246,7 @@
 "79953000",
 "92331210"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "104/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20276230",
@@ -84336,7 +84271,7 @@
 "oferta_minima": 30305.93,
 "ofertas": 1,
 "pyme": false,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Contratación del Servicio de organización, gestión, coordinación y ejecución integral del Programa de Eventos de la Entidad Local Autónoma de Carchuna-Calahonda.",
@@ -85392,13 +85327,13 @@
 "vista": "2026-10-20"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20287888": {
-"actualizado": "2026-10-02T12:32:04.797+02:00",
+"actualizado": "2026-10-13T11:53:01.559+02:00",
 "cpv": [
 "85312400",
 "85320000",
 "92000000"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "CON/2026/47",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20287888",
@@ -85413,17 +85348,17 @@
 "publicada": "2026-08-11",
 "resultados": [
 {
-"fecha": "2026-09-16",
-"ganador": "persona física",
-"ganador_empresa": false,
-"importe_con_iva": 16787.05,
-"importe_sin_iva": 15260.09,
+"fecha": "2026-10-02",
+"ganador": null,
+"ganador_empresa": null,
+"importe_con_iva": null,
+"importe_sin_iva": null,
 "lote": null,
-"oferta_maxima": 15260.09,
-"oferta_minima": 15260.09,
-"ofertas": 1,
-"pyme": true,
-"resultado": "adjudicado"
+"oferta_maxima": null,
+"oferta_minima": null,
+"ofertas": null,
+"pyme": false,
+"resultado": "desistimiento"
 }
 ],
 "titulo": "Desarrollo de actividades de entrenamiento cognitivo y movimiento saludable dirigidas a personas mayores de la Mancomunidad de los concejos de Cangas de Onís, Amieva y Onís",
@@ -85937,14 +85872,14 @@
 "vista": "2026-10-20"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20292402": {
-"actualizado": "2026-10-19T09:08:47.162+02:00",
+"actualizado": "2026-10-05T08:29:03.423+02:00",
 "cpv": [
 "45212212",
 "45112723",
 "37535200",
 "43324100"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "2026/022",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20292402",
@@ -85969,7 +85904,7 @@
 "oferta_minima": 578310.0,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-10-02",
@@ -85982,7 +85917,7 @@
 "oferta_minima": 310714.08,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Ejecución de las obras para el acondicionamiento de la zona infantil y ajardinada de la Piscina Municipal de Pozoblanco (Córdoba). La actuación se incluye dentro de las operaciones financiadas por el Plan Provincial Diputación Invierte (Ejercicio 2024).",
@@ -85991,12 +85926,12 @@
 "vista": "2026-10-15"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20292581": {
-"actualizado": "2026-10-14T13:56:29.729+02:00",
+"actualizado": "2026-10-01T09:28:42.717+02:00",
 "cpv": [
 "30200000",
 "32321200"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "2026/ETSAE0206/00000817E",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20292581",
@@ -86021,7 +85956,7 @@
 "oferta_minima": 8904.61,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-09-24",
@@ -86034,7 +85969,7 @@
 "oferta_minima": 7840.38,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-09-24",
@@ -86047,7 +85982,7 @@
 "oferta_minima": 8207.9,
 "ofertas": 4,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-09-24",
@@ -86060,7 +85995,7 @@
 "oferta_minima": 17133.14,
 "ofertas": 2,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Suministro de material de red, periféricos, tablets y medios audiovisuales BRI XII",
@@ -86413,7 +86348,7 @@
 "vista": "2026-10-29"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20297293": {
-"actualizado": "2026-10-16T14:16:20.264+02:00",
+"actualizado": "2026-10-13T10:39:57.541+02:00",
 "cpv": [
 "92000000"
 ],
@@ -86442,7 +86377,7 @@
 "oferta_minima": null,
 "ofertas": 2,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-10-05",
@@ -86481,7 +86416,7 @@
 "oferta_minima": null,
 "ofertas": 2,
 "pyme": false,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-10-09",
@@ -86494,7 +86429,7 @@
 "oferta_minima": null,
 "ofertas": 1,
 "pyme": false,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "El objeto del contrato es la adjudicación del Contrato del Servicio de Impartición de Cursos y Talleres incluidos en la oferta formativa del curso 2026/2027 ofrecida desde las Delegaciones de las Personas Mayores, Juventud, Igualdad y Cultura, del Excmo. Ayuntamiento de Rota.",
@@ -87054,13 +86989,13 @@
 "vista": "2026-10-26"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20305219": {
-"actualizado": "2026-10-30T10:52:43.422+01:00",
+"actualizado": "2026-10-09T08:37:03.505+02:00",
 "cpv": [
 "37535100",
 "45212100",
 "37535200"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "1816/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20305219",
@@ -87085,7 +87020,7 @@
 "oferta_minima": 0.0,
 "ofertas": 7,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Suministro y obra de renovación parque infantil de Quireza y cerramiento lateral parque infantil de Cerdedo",
@@ -87170,7 +87105,7 @@
 "vista": "2026-11-16"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20305275": {
-"actualizado": "2026-10-13T14:36:16.377+02:00",
+"actualizado": "2026-10-07T10:24:45.102+02:00",
 "cpv": [
 "24613200",
 "18421000",
@@ -87182,7 +87117,7 @@
 "92360000",
 "55322000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "5535/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20305275",
@@ -87207,7 +87142,7 @@
 "oferta_minima": 11983.47,
 "ofertas": 3,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-10-05",
@@ -87220,7 +87155,7 @@
 "oferta_minima": 1715.0,
 "ofertas": 3,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-10-05",
@@ -87246,7 +87181,7 @@
 "oferta_minima": 1270.0,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Contratación mixta de los suministros y servicios necesarios para el desarrollo de diversas actividades incluidas en la programación de las Fiestas Patronales de Villanueva del Pardillo.",
@@ -87383,11 +87318,11 @@
 "vista": "2026-10-22"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20305513": {
-"actualizado": "2026-10-05T11:03:31.345+02:00",
+"actualizado": "2026-10-09T12:50:51.486+02:00",
 "cpv": [
 "79340000"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "2026/056",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20305513",
@@ -87412,7 +87347,7 @@
 "oferta_minima": 330578.51,
 "ofertas": 1,
 "pyme": true,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Promoción de la ciudad de Córdoba en el Festival FLORA para su edición 2026",
@@ -87421,11 +87356,11 @@
 "vista": "2026-10-15"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20305553": {
-"actualizado": "2026-10-27T08:54:23.642+01:00",
+"actualizado": "2026-10-01T13:27:49.821+02:00",
 "cpv": [
 "92000000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "434/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20305553",
@@ -87450,7 +87385,7 @@
 "oferta_minima": null,
 "ofertas": 2,
 "pyme": false,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Servicio de monitores, especialistas y coordinación para el desarrollo del programa socio-educativo de natación escolar, cursos escolares 2026/2027 y 2027/2028.",
@@ -87459,12 +87394,12 @@
 "vista": "2026-10-15"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20305561": {
-"actualizado": "2026-10-14T12:37:07.662+02:00",
+"actualizado": "2026-10-13T11:47:02.634+02:00",
 "cpv": [
 "45310000",
 "45316100"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "GEX 2640/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20305561",
@@ -87489,7 +87424,7 @@
 "oferta_minima": 105543.26,
 "ofertas": 2,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Realización de las obras necesarias para la renovación del alumbrado ornamental y monumental de la Plaza de la Catedral de Hinojosa del Duque y de los edificios históricos asociados al ámbito de actuación",
@@ -87946,13 +87881,13 @@
 "vista": "2026-12-01"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20317124": {
-"actualizado": "2026-11-23T12:34:26.228+01:00",
+"actualizado": "2026-10-07T13:45:47.681+02:00",
 "cpv": [
 "92000000",
 "92600000",
 "92610000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "0022/2025",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20317124",
@@ -87977,7 +87912,7 @@
 "oferta_minima": null,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Concesión demanial para el uso normal privativo consistente en la utilización privativa y explotación Gimnasio Municipal",
@@ -88432,7 +88367,7 @@
 "vista": "2026-10-19"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20328760": {
-"actualizado": "2026-11-23T08:06:00.928+01:00",
+"actualizado": "2026-10-13T08:33:46.103+02:00",
 "cpv": [
 "92312000"
 ],
@@ -88509,7 +88444,7 @@
 "vista": "2026-11-12"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20328771": {
-"actualizado": "2026-11-23T08:05:59.872+01:00",
+"actualizado": "2026-10-13T08:31:53.804+02:00",
 "cpv": [
 "92312000"
 ],
@@ -88585,11 +88520,11 @@
 "vista": "2026-11-23"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20328911": {
-"actualizado": "2026-10-13T13:17:55.359+02:00",
+"actualizado": "2026-10-08T09:37:27.988+02:00",
 "cpv": [
 "79952100"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "300/2026/02248",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20328911",
@@ -88614,7 +88549,7 @@
 "oferta_minima": 18147.13,
 "ofertas": 3,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Servicio de organización, producción, coordinación y gestión de certámenes culturales",
@@ -89208,7 +89143,7 @@
 "vista": "2026-10-16"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20329449": {
-"actualizado": "2026-10-01T15:01:48.552+02:00",
+"actualizado": "2026-10-07T13:24:37.484+02:00",
 "cpv": [
 "92000000",
 "80310000",
@@ -89881,12 +89816,12 @@
 "vista": "2026-10-15"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20338110": {
-"actualizado": "2026-10-13T16:15:46.691+02:00",
+"actualizado": "2026-10-09T09:45:40.187+02:00",
 "cpv": [
 "31500000",
 "32342410"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "CD002/26",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20338110",
@@ -89911,7 +89846,7 @@
 "oferta_minima": 62700.0,
 "ofertas": 2,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Suministro de Sonido e Iluminación de la Feria Tricontinental de Artesania",
@@ -90463,11 +90398,11 @@
 "vista": "2026-11-10"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20350231": {
-"actualizado": "2026-10-23T14:08:01.472+02:00",
+"actualizado": "2026-10-01T18:44:39.910+02:00",
 "cpv": [
 "55110000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "2026/096",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20350231",
@@ -90492,7 +90427,7 @@
 "oferta_minima": 94641.98,
 "ofertas": 3,
 "pyme": false,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Servicio de alojamiento de los participantes en la 41ª edición del Festival Iberoamericano de Teatro de Cádiz, FIT 2026",
@@ -91228,7 +91163,7 @@
 "vista": "2026-11-02"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20361180": {
-"actualizado": "2026-11-23T08:05:58.744+01:00",
+"actualizado": "2026-10-13T09:22:03.253+02:00",
 "cpv": [
 "92312100"
 ],
@@ -91434,7 +91369,7 @@
 "vista": "2026-11-09"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20363399": {
-"actualizado": "2026-10-20T13:26:56.150+02:00",
+"actualizado": "2026-10-06T13:49:43.481+02:00",
 "cpv": [
 "37520000",
 "18530000",
@@ -91442,7 +91377,7 @@
 "30213200",
 "32342200"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "GST26-0058",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20363399",
@@ -91467,7 +91402,7 @@
 "oferta_minima": 3966.08,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-10-06",
@@ -92099,12 +92034,12 @@
 "vista": "2026-10-29"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20415683": {
-"actualizado": "2026-10-29T10:44:54.707+01:00",
+"actualizado": "2026-10-01T15:44:19.331+02:00",
 "cpv": [
 "92331210",
 "92000000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "30/2026-Servicios",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20415683",
@@ -92141,19 +92076,6 @@
 "oferta_maxima": null,
 "oferta_minima": null,
 "ofertas": 0,
-"pyme": false,
-"resultado": "desierto"
-},
-{
-"fecha": "2026-10-28",
-"ganador": null,
-"ganador_empresa": null,
-"importe_con_iva": null,
-"importe_sin_iva": null,
-"lote": "3",
-"oferta_maxima": null,
-"oferta_minima": null,
-"ofertas": 1,
 "pyme": false,
 "resultado": "desierto"
 }
@@ -92203,11 +92125,11 @@
 "vista": "2026-10-19"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20415713": {
-"actualizado": "2026-10-15T17:43:33.667+02:00",
+"actualizado": "2026-10-07T12:58:52.509+02:00",
 "cpv": [
 "79952100"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "17860/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20415713",
@@ -92232,7 +92154,7 @@
 "oferta_minima": null,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Servicios de gestión, organización, infraestructura, coordinación y desarrollo de la Feria del Libro de Torremolinos 2026",
@@ -92475,12 +92397,12 @@
 "vista": "2026-10-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20415790": {
-"actualizado": "2026-10-15T08:35:25.775+02:00",
+"actualizado": "2026-10-09T15:03:56.678+02:00",
 "cpv": [
 "31522000",
 "31527200"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "2491/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20415790",
@@ -92505,7 +92427,7 @@
 "oferta_minima": 21867.12,
 "ofertas": 2,
 "pyme": false,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Suministro, en régimen de arrendamiento sin opción a compra, de elementos de iluminación ornamental y decoración navideña para las fiestas de navidad de Villarcayo MCV",
@@ -93054,11 +92976,11 @@
 "vista": "2026-10-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20416291": {
-"actualizado": "2026-10-15T10:08:52.972+02:00",
+"actualizado": "2026-10-13T08:50:00.002+02:00",
 "cpv": [
 "92312240"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "7954/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20416291",
@@ -93083,7 +93005,7 @@
 "oferta_minima": 24710.76,
 "ofertas": 1,
 "pyme": false,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Desarrollo del espectáculo \"Musión Máxica\" dentro del Festival Internacional de Maxia de Ames, 2026",
@@ -93300,13 +93222,13 @@
 "vista": "2026-10-19"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20416455": {
-"actualizado": "2026-11-12T10:22:47.630+01:00",
+"actualizado": "2026-10-09T12:22:02.262+02:00",
 "cpv": [
 "39154100",
 "45223800",
 "79714000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "15/2026/619/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20416455",
@@ -93331,7 +93253,7 @@
 "oferta_minima": 28988.76,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-10-08",
@@ -93344,7 +93266,7 @@
 "oferta_minima": 17550.0,
 "ofertas": 2,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-10-08",
@@ -93357,7 +93279,7 @@
 "oferta_minima": 1687.2,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Instalación de carpas, stands y seguridad privada para la feria de otoño de Biescas a celebrar el 24 y 25 de octubre de 2026.",
@@ -93799,11 +93721,11 @@
 "vista": "2026-12-02"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20416616": {
-"actualizado": "2026-11-02T13:55:34.618+01:00",
+"actualizado": "2026-10-08T11:25:11.350+02:00",
 "cpv": [
 "39100000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "2918/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20416616",
@@ -93828,7 +93750,7 @@
 "oferta_minima": 59290.0,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-10-08",
@@ -93841,7 +93763,7 @@
 "oferta_minima": 56000.0,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Contrato mixto para el parque temático de las \"Aldeas de Navidad\". LOTE 1: Aldea de la educación y LOTE 2: Aldea de los oficios",
@@ -95080,13 +95002,13 @@
 "vista": "2026-11-02"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20417277": {
-"actualizado": "2026-10-02T12:47:05.966+02:00",
+"actualizado": "2026-10-09T08:57:33.860+02:00",
 "cpv": [
 "92331210",
 "92312000",
 "92000000"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "3948/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20417277",
@@ -95111,7 +95033,7 @@
 "oferta_minima": 11250.0,
 "ofertas": 4,
 "pyme": true,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Contrato de servicios de espectáculos y actividades infantiles, comprensivo de ludoteca, espectáculos infantiles y circuito hinchable de actividades, durante las fiestas patronales en honor a Nuestra Señora de la Victoria de Lepanto del Ayuntamiento de Villarejo de Salvanés, año 2026.",
@@ -95120,13 +95042,13 @@
 "vista": "2026-10-15"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20417280": {
-"actualizado": "2026-10-01T14:47:52.099+02:00",
+"actualizado": "2026-10-09T08:59:50.865+02:00",
 "cpv": [
 "85143000",
 "85121200",
 "85100000"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "3947/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20417280",
@@ -95151,7 +95073,7 @@
 "oferta_minima": 18000.0,
 "ofertas": 2,
 "pyme": true,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Contrato de servicios de asistencia sanitaria y dispositivo médico-quirúrgico en los festejos taurinos y populares de las fiestas patronales en honor a Nuestra Señora de la Victoria de Lepanto del Ayuntamiento de Villarejo de Salvanés, año 2026.",
@@ -95202,13 +95124,13 @@
 "vista": "2026-11-02"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20417288": {
-"actualizado": "2026-09-30T09:19:32.534+02:00",
+"actualizado": "2026-10-09T08:51:59.499+02:00",
 "cpv": [
 "79713000",
 "79715000",
 "79714000"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "3939/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20417288",
@@ -95233,7 +95155,7 @@
 "oferta_minima": 0.0,
 "ofertas": 3,
 "pyme": true,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Contrato de servicios de seguridad privada y de control de acceso mediante vigilantes de seguridad y personal de control de acceso en el recinto ferial y en los accesos de la plaza de toros de los festejos taurinos durante las jornadas de las fiestas patronales en honor a Nuestra Señora de la Victoria de Lepanto del Ayuntamiento de Villarejo de Salvanés año 2026.",
@@ -95334,11 +95256,11 @@
 "vista": "2026-11-02"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20417336": {
-"actualizado": "2026-10-23T10:11:35.307+02:00",
+"actualizado": "2026-10-13T08:40:27.929+02:00",
 "cpv": [
 "92312000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "CONTR-2026000068",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20417336",
@@ -95415,7 +95337,7 @@
 "oferta_minima": null,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Contratación de las actuaciones musicales para la Feria del Rosario 2026, divido en cinco lotes.",
@@ -95424,11 +95346,11 @@
 "vista": "2026-10-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20417339": {
-"actualizado": "2026-10-01T10:03:14.117+02:00",
+"actualizado": "2026-10-08T12:24:39.729+02:00",
 "cpv": [
 "32344280"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "127585Q/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20417339",
@@ -95453,7 +95375,7 @@
 "oferta_minima": null,
 "ofertas": 7,
 "pyme": true,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Suministro de 25 radios Tetra Motorola y sus elementos auxiliares para su instalación",
@@ -97044,7 +96966,7 @@
 "vista": "2026-10-15"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20426588": {
-"actualizado": "2026-10-13T14:34:27.562+02:00",
+"actualizado": "2026-10-05T09:40:41.111+02:00",
 "cpv": [
 "32321200",
 "51314000",
@@ -97052,7 +96974,7 @@
 "51310000",
 "32342410"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "SUM 60/2026-ASS",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20426588",
@@ -97077,7 +96999,7 @@
 "oferta_minima": 2200.0,
 "ofertas": 3,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Alquiler, montaje y desmontaje para la retransmisión de la Misa de Campaña que se celebra el 22 de octubre en Calp (Alicante)",
@@ -97555,7 +97477,7 @@
 "vista": "2026-10-23"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20426952": {
-"actualizado": "2026-10-30T14:53:06.163+01:00",
+"actualizado": "2026-10-07T14:53:17.578+02:00",
 "cpv": [
 "79952000",
 "92331210",
@@ -98386,11 +98308,11 @@
 "vista": "2026-10-30"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20435037": {
-"actualizado": "2026-10-16T13:06:16.552+02:00",
+"actualizado": "2026-10-09T12:40:32.761+02:00",
 "cpv": [
 "92622000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "335/2026/CMA",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20435037",
@@ -98415,7 +98337,7 @@
 "oferta_minima": 159814.73,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Organización Del Campeonato De Europa De Triatlón Youth Festival De La Categoría U-18 Individual Y Por Relevos Masculino Y Femenino",
@@ -98655,12 +98577,12 @@
 "vista": "2026-11-27"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20435370": {
-"actualizado": "2026-11-04T10:17:18.194+01:00",
+"actualizado": "2026-10-08T16:00:47.561+02:00",
 "cpv": [
 "79952100",
 "79954000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "300/2026/00441",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20435370",
@@ -98685,7 +98607,7 @@
 "oferta_minima": 26700.0,
 "ofertas": 2,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-10-08",
@@ -98698,7 +98620,7 @@
 "oferta_minima": 82694.53,
 "ofertas": 2,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Navidad Ciudad Lineal 2026-2027",
@@ -98866,11 +98788,11 @@
 "vista": "2026-10-29"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20446914": {
-"actualizado": "2026-11-18T12:25:01.678+01:00",
+"actualizado": "2026-10-07T08:09:05.887+02:00",
 "cpv": [
 "92312110"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "CSERV 9/26",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20446914",
@@ -98895,7 +98817,7 @@
 "oferta_minima": 14200.0,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Servicio de Talleres de Artes Escénicas impartido en el Centro Ocupacional Municipal y en las actividades extraescolares de los Colegios Públicos",
@@ -99025,7 +98947,7 @@
 "vista": "2026-11-09"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20447091": {
-"actualizado": "2026-10-20T09:59:55.705+02:00",
+"actualizado": "2026-10-08T13:43:27.892+02:00",
 "cpv": [
 "34991000",
 "31522000",
@@ -99069,19 +98991,6 @@
 "oferta_minima": 15063.0,
 "ofertas": 2,
 "pyme": false,
-"resultado": "adjudicado"
-},
-{
-"fecha": "2026-10-20",
-"ganador": "persona física",
-"ganador_empresa": false,
-"importe_con_iva": 8554.65,
-"importe_sin_iva": 7995.0,
-"lote": "3",
-"oferta_maxima": 7995.0,
-"oferta_minima": 7647.75,
-"ofertas": 2,
-"pyme": true,
 "resultado": "adjudicado"
 },
 {
@@ -100126,11 +100035,11 @@
 "vista": "2026-11-12"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20480161": {
-"actualizado": "2026-11-17T14:29:00.393+01:00",
+"actualizado": "2026-10-06T14:53:00.644+02:00",
 "cpv": [
 "92312000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "2026/149",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20480161",
@@ -100155,7 +100064,7 @@
 "oferta_minima": 10800.0,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-09-18",
@@ -100168,7 +100077,7 @@
 "oferta_minima": null,
 "ofertas": 1,
 "pyme": false,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-09-18",
@@ -100181,7 +100090,7 @@
 "oferta_minima": 16698.6,
 "ofertas": 1,
 "pyme": false,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-09-18",
@@ -100194,7 +100103,7 @@
 "oferta_minima": 11800.0,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-09-18",
@@ -100207,7 +100116,7 @@
 "oferta_minima": null,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-10-02",
@@ -100220,7 +100129,7 @@
 "oferta_minima": 15000.0,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-10-02",
@@ -100233,7 +100142,7 @@
 "oferta_minima": 10710.74,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-09-18",
@@ -100246,7 +100155,7 @@
 "oferta_minima": null,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-10-02",
@@ -100259,7 +100168,7 @@
 "oferta_minima": 10000.0,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-10-02",
@@ -100272,7 +100181,7 @@
 "oferta_minima": 12500.0,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Servicio artístico de espectáculos incluidos en la programación oficial septiembre-diciembre del gran Teatro Falla 2026 - 10 lotes",
@@ -101506,11 +101415,11 @@
 "vista": "2026-10-15"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20480706": {
-"actualizado": "2026-10-01T14:37:48.096+02:00",
+"actualizado": "2026-10-09T09:05:50.687+02:00",
 "cpv": [
 "03321000"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "4290/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20480706",
@@ -101535,7 +101444,7 @@
 "oferta_minima": 56800.0,
 "ofertas": 1,
 "pyme": true,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Suministro de once reses de lidia, con las prestaciones accesorias de transporte hasta los corrales municipales y puesta a disposición del Ayuntamiento en ellos, para los once festejos taurinos populares de las fiestas patronales en honor a Nuestra Señora de la Victoria de Lepanto del año 2026.",
@@ -101660,12 +101569,12 @@
 "vista": "2026-10-30"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20480752": {
-"actualizado": "2026-11-03T15:50:48.265+01:00",
+"actualizado": "2026-10-05T15:29:13.016+02:00",
 "cpv": [
 "79952100",
 "79953000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "SP26-00376 / SP26-00377 / SP26-00378",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20480752",
@@ -101690,7 +101599,7 @@
 "oferta_minima": null,
 "ofertas": 2,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-10-05",
@@ -101703,11 +101612,11 @@
 "oferta_minima": null,
 "ofertas": 2,
 "pyme": false,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-10-05",
-"ganador": "CLEVER EVENTS, S.L.",
+"ganador": "Clever Events s.l.",
 "ganador_empresa": true,
 "importe_con_iva": 14528.05,
 "importe_sin_iva": 12006.65,
@@ -101716,7 +101625,7 @@
 "oferta_minima": null,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Servicio de refuerzo de control y supervisión del montaje de infraestructuras, incluyendo las instalaciones de las cadenas de televisión que retrasmiten el evento, del vallado del Paseo de la Castellana (L1), refuerzo de organización técnica del escenario de Cibeles (L2), así como servicios de operativas y logística del cerramiento estructural (L3), con motivo de la Cabalgata de Reyes 2027",
@@ -102157,7 +102066,7 @@
 "vista": "2026-10-15"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20481243": {
-"actualizado": "2026-09-29T17:13:49.604+02:00",
+"actualizado": "2026-10-07T18:23:09.469+02:00",
 "cpv": [
 "51313000",
 "92331210",
@@ -102185,6 +102094,19 @@
 "publicada": "2026-08-27",
 "resultados": [
 {
+"fecha": "2026-10-07",
+"ganador": "RS SONOCOM, S.L.",
+"ganador_empresa": true,
+"importe_con_iva": 37030.22,
+"importe_sin_iva": 34607.68,
+"lote": "1",
+"oferta_maxima": null,
+"oferta_minima": null,
+"ofertas": 2,
+"pyme": true,
+"resultado": "adjudicado"
+},
+{
 "fecha": "2026-09-23",
 "ganador": "SYCR CECOSEM SL",
 "ganador_empresa": true,
@@ -102208,7 +102130,7 @@
 "oferta_minima": null,
 "ofertas": 2,
 "pyme": true,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Organización y Celebración del \"Meloneras Beach Fest 2026\"...Ver apartado A del Anexo I",
@@ -102255,12 +102177,12 @@
 "vista": "2026-10-15"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20481297": {
-"actualizado": "2026-10-16T09:31:45.562+02:00",
+"actualizado": "2026-10-06T10:28:13.207+02:00",
 "cpv": [
 "92310000",
 "92521100"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "670/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20481297",
@@ -102285,7 +102207,7 @@
 "oferta_minima": 42500.0,
 "ofertas": 1,
 "pyme": false,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Contrato privado con DISALDOR S.L, para la realización de la exposición La ciencia de los superhéroes. Cuando la física, la biología y la ingeniería se convierten en súper-poderes en el Museo de la Ciencia de Valladolid, del 14 de noviembre de 2026 al 13 de junio de 2027.",
@@ -103194,12 +103116,12 @@
 "vista": "2026-10-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20497172": {
-"actualizado": "2026-10-20T09:51:32.011+02:00",
+"actualizado": "2026-10-13T11:37:01.798+02:00",
 "cpv": [
 "37535210",
 "37535240"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "3004227N",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20497172",
@@ -103224,7 +103146,7 @@
 "oferta_minima": null,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Adquisición e instalación de juegos infantiles en parque San Roque",
@@ -103233,12 +103155,12 @@
 "vista": "2026-10-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20497186": {
-"actualizado": "2026-10-28T09:44:01.224+01:00",
+"actualizado": "2026-09-30T09:18:29.313+02:00",
 "cpv": [
 "31527260",
 "34991000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "AYAL-2026000196",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20497186",
@@ -103263,7 +103185,7 @@
 "oferta_minima": 801850.0,
 "ofertas": 1,
 "pyme": false,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Contrato de suministro en régimen de arrendamiento del alumbrado extraordinario con motivo de las Fiestas de Navidad 2026/2027 de la ciudad de Almería",
@@ -103738,11 +103660,11 @@
 "vista": "2026-10-22"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20497574": {
-"actualizado": "2026-11-02T13:01:07.459+01:00",
+"actualizado": "2026-10-06T12:53:37.787+02:00",
 "cpv": [
 "51110000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "26473/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20497574",
@@ -103767,7 +103689,7 @@
 "oferta_minima": 169830.0,
 "ofertas": 1,
 "pyme": false,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Servicios de iluminación navideña en el municipio de Castro-Urdiales durante el ejercicio 2026",
@@ -104460,11 +104382,11 @@
 "vista": "2026-10-22"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20499139": {
-"actualizado": "2026-10-05T12:36:28.020+02:00",
+"actualizado": "2026-10-09T12:51:30.228+02:00",
 "cpv": [
 "79956000"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "36250/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20499139",
@@ -104489,7 +104411,7 @@
 "oferta_minima": 10130.0,
 "ofertas": 4,
 "pyme": true,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Autorización demanial de uso común especial por ocupación de espacio público para la celebración del Mercado Medieval del 9 al 12 de octubre de 2026",
@@ -104618,11 +104540,11 @@
 "vista": "2026-10-22"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20499198": {
-"actualizado": "2026-10-15T11:32:36.294+02:00",
+"actualizado": "2026-10-09T14:02:01.850+02:00",
 "cpv": [
 "55000000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "2026000056",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20499198",
@@ -104647,7 +104569,7 @@
 "oferta_minima": null,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Organización de un almuerzo en épocas navideñas dirigido al colectivo de mayores del Municipio",
@@ -104774,11 +104696,11 @@
 "vista": "2026-10-22"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20499338": {
-"actualizado": "2026-11-27T12:31:40.300+01:00",
+"actualizado": "2026-10-02T12:00:22.307+02:00",
 "cpv": [
 "79952100"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "9106/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20499338",
@@ -104803,7 +104725,7 @@
 "oferta_minima": null,
 "ofertas": 1,
 "pyme": false,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Organización para el desarrollo de la segunda edición del proyecto Teulada Moraira, ciudad de cultura y escultura.",
@@ -105111,11 +105033,11 @@
 "vista": "2026-10-22"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20499494": {
-"actualizado": "2026-10-26T17:40:43.987+01:00",
+"actualizado": "2026-09-30T12:26:25.832+02:00",
 "cpv": [
 "92312000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "2026/00001138R",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20499494",
@@ -105140,7 +105062,7 @@
 "oferta_minima": 27900.0,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Contratación del espectáculo \"El ENTUSIASMO\" a celebrar en fecha 3 y 4 de octubre de 2026, en el Teatro Principal de Valencia",
@@ -105149,11 +105071,11 @@
 "vista": "2026-10-15"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20499498": {
-"actualizado": "2026-10-05T13:13:56.419+02:00",
+"actualizado": "2026-10-08T09:12:29.292+02:00",
 "cpv": [
 "92000000"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "PAS/06/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20499498",
@@ -105178,7 +105100,7 @@
 "oferta_minima": 45414.86,
 "ofertas": 2,
 "pyme": true,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "El objeto del contrato es la adjudicación del servicio consistente en la organización, ejecución y desarrollo del programa \"Merkarte Experience 2026\".",
@@ -105680,11 +105602,11 @@
 "vista": "2026-10-15"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20499805": {
-"actualizado": "2026-10-01T09:50:55.713+02:00",
+"actualizado": "2026-10-09T07:58:14.265+02:00",
 "cpv": [
 "92000000"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "2269/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20499805",
@@ -105709,7 +105631,7 @@
 "oferta_minima": 23350.0,
 "ofertas": 2,
 "pyme": true,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Servicio de un representante para la organización y gestión de los actos de Carlos V y Mercado Renacentista 2026",
@@ -105834,11 +105756,11 @@
 "vista": "2026-11-16"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20499928": {
-"actualizado": "2026-10-13T14:18:13.380+02:00",
+"actualizado": "2026-10-08T13:25:12.598+02:00",
 "cpv": [
 "32342410"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "457/26",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20499928",
@@ -105863,7 +105785,7 @@
 "oferta_minima": 20400.52,
 "ofertas": 2,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Suministro, en régimen de alquiler, así como el montaje y manejo\r\nde los elementos de sonido y audiovisuales necesarios para la\r\nrealización de las actividades programadas durante la celebración\r\nde la Feria del Libro 2026.",
@@ -106036,7 +105958,7 @@
 "vista": "2026-10-22"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20545226": {
-"actualizado": "2026-11-06T11:56:54.396+01:00",
+"actualizado": "2026-10-08T16:09:12.335+02:00",
 "cpv": [
 "34928310",
 "44211100",
@@ -106262,11 +106184,11 @@
 "vista": "2026-11-10"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20545413": {
-"actualizado": "2026-10-29T14:48:25.787+01:00",
+"actualizado": "2026-10-09T11:21:02.686+02:00",
 "cpv": [
 "39154100"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "378/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20545413",
@@ -106291,7 +106213,7 @@
 "oferta_minima": 29661.16,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Servicio alquiler carpas stand Feria de Muestras 2026",
@@ -108498,7 +108420,7 @@
 "vista": "2026-10-29"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20572186": {
-"actualizado": "2026-10-21T09:53:20.758+02:00",
+"actualizado": "2026-10-09T13:40:02.306+02:00",
 "cpv": [
 "92312000"
 ],
@@ -108510,11 +108432,11 @@
 "municipio": "Madrid",
 "nuts": "ES300",
 "organo": "Madrid Destino Cultura Turismo y Negocio, S.A.",
-"presupuesto_con_iva": 32034.06,
-"presupuesto_sin_iva": 32034.06,
+"presupuesto_con_iva": 31949.5,
+"presupuesto_sin_iva": 31949.5,
 "procedimiento": "Negociado sin publicidad",
 "provincia": "Madrid",
-"publicada": "2026-10-21",
+"publicada": "2026-09-25",
 "resultados": [
 {
 "fecha": "2026-09-24",
@@ -108532,7 +108454,7 @@
 ],
 "titulo": "Contratación de la pieza de danza THE DOG DAYS ARE OVER 2.0 de Jan Martens por necesidades artísticas de la programación de la temporada 2026/2027 de Contemporánea Condeduque",
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=imrIpNfaf1EeC9GJQOEBkQ%3D%3D",
-"valor_estimado": 32034.06,
+"valor_estimado": 31949.5,
 "vista": "2026-10-22"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20572220": {
@@ -110270,11 +110192,11 @@
 "vista": "2026-11-30"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20585845": {
-"actualizado": "2026-09-29T15:10:18.297+02:00",
+"actualizado": "2026-10-02T08:47:53.228+02:00",
 "cpv": [
 "92312000"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "PR26-0247.1",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20585845",
@@ -110299,7 +110221,7 @@
 "oferta_minima": 23000.0,
 "ofertas": 1,
 "pyme": false,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Contratación del proyecto Espacio POM (Point of movement) en la temporada 2026/2027 de Contemporánea Condeduque, mediante procedimiento de negociado sin publicidad",
@@ -110308,11 +110230,11 @@
 "vista": "2026-10-15"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20585909": {
-"actualizado": "2026-09-29T14:13:28.545+02:00",
+"actualizado": "2026-10-05T08:50:58.948+02:00",
 "cpv": [
 "92000000"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "eAJ-0116/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20585909",
@@ -110337,7 +110259,7 @@
 "oferta_minima": null,
 "ofertas": 1,
 "pyme": false,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Patrocinio del evento Masdanza 2026",
@@ -110346,11 +110268,11 @@
 "vista": "2026-10-15"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20585912": {
-"actualizado": "2026-10-13T14:05:24.666+02:00",
+"actualizado": "2026-09-29T14:12:48.451+02:00",
 "cpv": [
 "92312000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "PCO001202500936",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20585912",
@@ -110375,7 +110297,7 @@
 "oferta_minima": null,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Contratación del espectáculo \"Honra, a non historia de María Pita\" de Sara Fandiño y la Escola Galega de Teatro Musical en el Teatro Colón, en el marco del ciclo Músicas Posíbeis 2026. Código Expediente PCO.001.2025.00936",
@@ -110384,11 +110306,11 @@
 "vista": "2026-10-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20585917": {
-"actualizado": "2026-09-29T14:05:18.304+02:00",
+"actualizado": "2026-09-30T19:42:01.371+02:00",
 "cpv": [
 "92312120"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "2026/C005/000012",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20585917",
@@ -110413,7 +110335,7 @@
 "oferta_minima": null,
 "ofertas": 1,
 "pyme": true,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Contratacion do concerto do grupo BRATH o día 5 de outubro de 2026 dentro das Festas de San Froilan 2026",
@@ -110422,11 +110344,11 @@
 "vista": "2026-10-15"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20585937": {
-"actualizado": "2026-10-14T13:54:31.710+02:00",
+"actualizado": "2026-09-29T13:53:22.628+02:00",
 "cpv": [
 "92000000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "eAJ-0114/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20585937",
@@ -110451,7 +110373,7 @@
 "oferta_minima": null,
 "ofertas": 1,
 "pyme": false,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Patrocinio del evento Festivalito La Palma-Festival de cine de las estrellas",
@@ -110460,11 +110382,11 @@
 "vista": "2026-10-15"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20585942": {
-"actualizado": "2026-09-29T13:51:42.915+02:00",
+"actualizado": "2026-09-30T14:58:19.414+02:00",
 "cpv": [
 "92312000"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "2026000022",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20585942",
@@ -110489,7 +110411,7 @@
 "oferta_minima": 31640.0,
 "ofertas": 1,
 "pyme": true,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Contrato de interpretación artística, producción y realización del espectáculo EL TORNEO DEL REY con motivo de los actos conmemorativos del 9 de octubre organizados por el Ayuntamiento de la Pobla de Vallbona, tramitado mediante procedimiento negociado sin publicidad por exclusividad.",
@@ -110539,11 +110461,11 @@
 "vista": "2026-11-04"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20585957": {
-"actualizado": "2026-10-14T13:56:30.740+02:00",
+"actualizado": "2026-09-29T13:44:26.867+02:00",
 "cpv": [
 "92000000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "eAJ-0108/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20585957",
@@ -110568,7 +110490,7 @@
 "oferta_minima": null,
 "ofertas": 1,
 "pyme": false,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Patrocinio del evento Arde Bogotá",
@@ -111339,12 +111261,12 @@
 "vista": "2026-10-15"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20593477": {
-"actualizado": "2026-09-30T14:42:34.507+02:00",
+"actualizado": "2026-10-09T09:14:19.992+02:00",
 "cpv": [
 "92360000",
 "24613200"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "PR26-0176.2",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20593477",
@@ -111369,7 +111291,7 @@
 "oferta_minima": null,
 "ofertas": 1,
 "pyme": true,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Servicios de diseño, creación, producción, transporte, instalación, montaje, disparo, representación y posterior desmontaje de un espectáculo piromusical, que se llevará a cabo el día 12 de octubre de 2026 en la plaza De Cibeles de Madrid como parte de las actividades vinculadas a la Semana de la Hispanidad 2026",
@@ -111606,12 +111528,12 @@
 "vista": "2026-10-15"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20593540": {
-"actualizado": "2026-09-30T14:04:09.960+02:00",
+"actualizado": "2026-10-08T13:04:15.584+02:00",
 "cpv": [
 "92312000",
 "92312110"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "PR26-0166.1",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20593540",
@@ -111636,7 +111558,7 @@
 "oferta_minima": null,
 "ofertas": 1,
 "pyme": true,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Contratación de servicios de ejecución de la actuación artística única denominada Moscú no existe para su exhibición en Teatro Fernán Gómez. Centro Cultural de la Villa, a adjudicar mediante procedimiento negociado sin publicidad.",
@@ -111797,7 +111719,7 @@
 "vista": "2026-10-15"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20593584": {
-"actualizado": "2026-10-19T17:07:45.886+02:00",
+"actualizado": "2026-09-30T13:37:15.259+02:00",
 "cpv": [
 "92312000"
 ],
@@ -111826,7 +111748,7 @@
 "oferta_minima": 0.0,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-09-09",
@@ -111839,7 +111761,7 @@
 "oferta_minima": 0.0,
 "ofertas": 1,
 "pyme": false,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-09-16",
@@ -111852,7 +111774,7 @@
 "oferta_minima": null,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-09-16",
@@ -111865,20 +111787,7 @@
 "oferta_minima": null,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
-},
-{
-"fecha": "2026-09-30",
-"ganador": "PRODUCCION TRES ALAMO Y ARISTA ASOCIADOS SL",
-"ganador_empresa": true,
-"importe_con_iva": 1560.9,
-"importe_sin_iva": 1290.0,
-"lote": "6",
-"oferta_maxima": null,
-"oferta_minima": null,
-"ofertas": 1,
-"pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-09-16",
@@ -111891,7 +111800,7 @@
 "oferta_minima": null,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 },
 {
 "fecha": "2026-09-16",
@@ -111904,7 +111813,7 @@
 "oferta_minima": null,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Contrato de Servicios de espectáculos y representaciones teatrales para la programación RED TEATROS de Segundo Semestre de 2026 (9 lotes)",
@@ -112382,11 +112291,11 @@
 "vista": "2026-10-29"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20593768": {
-"actualizado": "2026-09-30T11:49:01.754+02:00",
+"actualizado": "2026-10-06T14:10:03.064+02:00",
 "cpv": [
 "92312120"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "PN 05101 26/49",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20593768",
@@ -112411,7 +112320,7 @@
 "oferta_minima": 9917.35,
 "ofertas": 1,
 "pyme": true,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Contratación dunha actuación de \"Luli Pampín\"",
@@ -112920,12 +112829,12 @@
 "vista": "2026-10-15"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20594100": {
-"actualizado": "2026-09-30T07:16:06.964+02:00",
+"actualizado": "2026-10-08T13:14:17.121+02:00",
 "cpv": [
 "79341000",
 "79950000"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "PRO 21/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20594100",
@@ -112950,7 +112859,7 @@
 "oferta_minima": 125000.0,
 "ofertas": 1,
 "pyme": true,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "PATROCINIO Foro económico español 2026",
@@ -113704,11 +113613,11 @@
 "vista": "2026-11-11"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20603120": {
-"actualizado": "2026-10-01T13:22:49.727+02:00",
+"actualizado": "2026-10-08T12:11:47.293+02:00",
 "cpv": [
 "92312000"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "2026/173",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20603120",
@@ -113733,7 +113642,7 @@
 "oferta_minima": 22000.0,
 "ofertas": 1,
 "pyme": false,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 },
 {
 "fecha": "2026-10-01",
@@ -113746,7 +113655,7 @@
 "oferta_minima": 8000.0,
 "ofertas": 1,
 "pyme": true,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 },
 {
 "fecha": "2026-10-01",
@@ -113759,7 +113668,7 @@
 "oferta_minima": 7500.0,
 "ofertas": 1,
 "pyme": true,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Contratación artística de Antonio Lizana, Martirio y María Moreno - Entreandenes 2026 (3 lotes)",
@@ -114743,11 +114652,11 @@
 "vista": "2026-11-10"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20603475": {
-"actualizado": "2026-10-01T09:50:49.231+02:00",
+"actualizado": "2026-10-08T17:45:43.453+02:00",
 "cpv": [
 "92000000"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "eAJ-0113/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20603475",
@@ -114772,7 +114681,7 @@
 "oferta_minima": null,
 "ofertas": 1,
 "pyme": false,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Patrocinio del evento Festival Boreal",
@@ -115132,11 +115041,11 @@
 "vista": "2026-12-01"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20611329": {
-"actualizado": "2026-10-02T14:33:43.796+02:00",
+"actualizado": "2026-10-08T17:44:44.086+02:00",
 "cpv": [
 "92000000"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "eAJ-0128/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20611329",
@@ -115161,7 +115070,7 @@
 "oferta_minima": null,
 "ofertas": 1,
 "pyme": false,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Patrocinio del evento Gran Canaria SUM Festival 2026",
@@ -115261,11 +115170,11 @@
 "vista": "2026-11-13"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20611341": {
-"actualizado": "2026-10-02T14:27:39.379+02:00",
+"actualizado": "2026-10-08T17:44:44.089+02:00",
 "cpv": [
 "92000000"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "eAJ-0126/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20611341",
@@ -115290,7 +115199,7 @@
 "oferta_minima": null,
 "ofertas": 1,
 "pyme": false,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Patrocinio del evento Festival de cine fantástico de Canarias isla Calavera",
@@ -115337,11 +115246,11 @@
 "vista": "2026-11-24"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20611349": {
-"actualizado": "2026-10-02T14:22:36.220+02:00",
+"actualizado": "2026-10-08T17:44:43.835+02:00",
 "cpv": [
 "92000000"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "eAJ-0124/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20611349",
@@ -115366,7 +115275,7 @@
 "oferta_minima": null,
 "ofertas": 1,
 "pyme": false,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Patrocinio del evento TLP Music Tazacorte Last Paradise",
@@ -115416,11 +115325,11 @@
 "vista": "2026-11-20"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20611356": {
-"actualizado": "2026-10-02T14:13:38.577+02:00",
+"actualizado": "2026-10-08T17:44:43.965+02:00",
 "cpv": [
 "92000000"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "eAJ-0123/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20611356",
@@ -115445,7 +115354,7 @@
 "oferta_minima": null,
 "ofertas": 1,
 "pyme": false,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Patrocinio del evento Vuelta ciclista a Lanzarote",
@@ -115610,11 +115519,11 @@
 "vista": "2026-11-23"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20611394": {
-"actualizado": "2026-10-15T13:43:04.284+02:00",
+"actualizado": "2026-10-02T13:48:28.135+02:00",
 "cpv": [
 "92312120"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "2026000024",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20611394",
@@ -115639,7 +115548,7 @@
 "oferta_minima": 22000.0,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Contrato artístico Isabel Aaiún - 10 octubre 2026",
@@ -115648,11 +115557,11 @@
 "vista": "2026-10-15"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20611411": {
-"actualizado": "2026-10-14T13:57:43.588+02:00",
+"actualizado": "2026-10-02T13:36:31.405+02:00",
 "cpv": [
 "92000000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "eAJ-0121/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20611411",
@@ -115677,7 +115586,7 @@
 "oferta_minima": null,
 "ofertas": 1,
 "pyme": false,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Patrocinio del evento LPA Bmusic festival",
@@ -115726,11 +115635,11 @@
 "vista": "2026-11-11"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20611438": {
-"actualizado": "2026-10-02T13:23:33.478+02:00",
+"actualizado": "2026-10-08T17:45:43.570+02:00",
 "cpv": [
 "92000000"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "eAJ-0118/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20611438",
@@ -115755,7 +115664,7 @@
 "oferta_minima": null,
 "ofertas": 1,
 "pyme": false,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Patrocinio del evento Festival Insularioa -  islas del mundo en red",
@@ -116472,11 +116381,11 @@
 "vista": "2026-11-02"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20611950": {
-"actualizado": "2026-10-02T08:30:43.540+02:00",
+"actualizado": "2026-10-07T08:36:34.300+02:00",
 "cpv": [
 "92312000"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "PR26-0242.1",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20611950",
@@ -116501,7 +116410,7 @@
 "oferta_minima": 10000.0,
 "ofertas": 1,
 "pyme": false,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Contratación de los artistas Carmen Villain+More Eaze y Dj Plead (música), dentro del ciclo soundset series de la temporada 2026/27 Contemporánea Condeduque",
@@ -116967,11 +116876,11 @@
 "vista": "2026-12-01"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20622535": {
-"actualizado": "2026-10-05T14:07:11.840+02:00",
+"actualizado": "2026-10-09T13:02:35.227+02:00",
 "cpv": [
 "92000000"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "NSP 38/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20622535",
@@ -116996,7 +116905,7 @@
 "oferta_minima": null,
 "ofertas": 1,
 "pyme": true,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Representación de la obra Los dos hidalgos de Verona en el Teatro Jovellanos de Gijón el día 10 de octubre de 2026",
@@ -117164,11 +117073,11 @@
 "vista": "2026-11-09"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20622648": {
-"actualizado": "2026-10-05T13:03:37.795+02:00",
+"actualizado": "2026-10-07T09:32:13.875+02:00",
 "cpv": [
 "79952100"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "235CM.26",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20622648",
@@ -117193,7 +117102,7 @@
 "oferta_minima": null,
 "ofertas": 1,
 "pyme": false,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Contratación de  los servicios de la Asociación ACERO para la realización del festival  ACEROCK",
@@ -117202,7 +117111,7 @@
 "vista": "2026-10-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20622686": {
-"actualizado": "2026-10-13T12:50:32.104+02:00",
+"actualizado": "2026-10-05T12:38:00.110+02:00",
 "cpv": [
 "92312230",
 "92311000"
@@ -117356,13 +117265,13 @@
 "vista": "2026-10-29"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20622722": {
-"actualizado": "2026-10-14T09:30:44.490+02:00",
+"actualizado": "2026-10-05T12:17:04.159+02:00",
 "cpv": [
 "92312000",
-"92310000",
-"92312110"
+"92312110",
+"92310000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "PR25-0322.1",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20622722",
@@ -117387,7 +117296,7 @@
 "oferta_minima": 28000.0,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Servicios de la actuación artística única del espectáculo \"INESTABLE\",de Lali Ayguadé Comany, para su exhibición en el Centro Danza Matadero a Adjudicar mediante el procedimiento Negociado sin Publicidad.",
@@ -117474,11 +117383,11 @@
 "vista": "2026-10-15"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20622763": {
-"actualizado": "2026-10-05T11:49:56.347+02:00",
+"actualizado": "2026-10-08T08:28:07.281+02:00",
 "cpv": [
 "92000000"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "2026/0222",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20622763",
@@ -117503,7 +117412,7 @@
 "oferta_minima": null,
 "ofertas": 1,
 "pyme": true,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Actuación de BESMAYA el día 12 de octubre dentro de la programación de las Fiestas de San Nicasio  2026",
@@ -117665,11 +117574,11 @@
 "vista": "2026-10-30"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20622824": {
-"actualizado": "2026-10-05T11:07:24.327+02:00",
+"actualizado": "2026-10-08T08:28:07.749+02:00",
 "cpv": [
 "92000000"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "2026/0226",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20622824",
@@ -117694,7 +117603,7 @@
 "oferta_minima": null,
 "ofertas": 1,
 "pyme": true,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Actuación de PAULA MATTHEUS el día 12 de octubre dentro de la programación de las Fiestas de San Nicasio  2026",
@@ -118075,11 +117984,11 @@
 "vista": "2026-11-24"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20622998": {
-"actualizado": "2026-10-05T08:53:10.134+02:00",
+"actualizado": "2026-10-07T10:31:23.742+02:00",
 "cpv": [
 "92312000"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "PR26-0238.3",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20622998",
@@ -118104,7 +118013,7 @@
 "oferta_minima": 50000.0,
 "ofertas": 1,
 "pyme": true,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Contrato negociado de sin publicidad para la elaboración de la pieza artística indivisible, transporte, montaje, desmontaje, mantenimiento, gestión y coordinación e implantación de dicha obra en la exposición artística denominada Las frecuencias altas de Juan López en Contemporánea Condeduque.",
@@ -118452,11 +118361,11 @@
 "vista": "2026-10-27"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20657129": {
-"actualizado": "2026-10-15T11:20:04.868+02:00",
+"actualizado": "2026-10-08T14:31:55.243+02:00",
 "cpv": [
 "92000000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "eAJ-0129/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20657129",
@@ -118481,7 +118390,7 @@
 "oferta_minima": null,
 "ofertas": 1,
 "pyme": false,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Patrocinio del evento Congreso internacional de papagayos de Tenerife- Loro Parque",
@@ -118490,11 +118399,11 @@
 "vista": "2026-10-16"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20657131": {
-"actualizado": "2026-10-15T13:00:07.248+02:00",
+"actualizado": "2026-10-08T14:30:55.585+02:00",
 "cpv": [
 "92000000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "eAJ-0145/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20657131",
@@ -118519,7 +118428,7 @@
 "oferta_minima": null,
 "ofertas": 1,
 "pyme": false,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Patrocinio del evento Maspalomas Open water Gran Canaria",
@@ -118605,11 +118514,11 @@
 "vista": "2026-10-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20657233": {
-"actualizado": "2026-10-15T12:05:39.424+02:00",
+"actualizado": "2026-10-08T13:41:36.486+02:00",
 "cpv": [
 "92312100"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "CON/2026/0163",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20657233",
@@ -118634,7 +118543,7 @@
 "oferta_minima": 61529.0,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Prestación del Servicio de Organización y contratación del concierto/Festival Contempopranea 2026 que tendrá lugar en Don Benito los días 16 y 17 de octubre de 2026.",
@@ -118773,11 +118682,11 @@
 "vista": "2026-11-04"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20657279": {
-"actualizado": "2026-10-19T12:13:19.796+02:00",
+"actualizado": "2026-10-08T13:16:12.398+02:00",
 "cpv": [
 "92310000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "CON_PR/NEG_SINP/2026000094",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20657279",
@@ -118802,7 +118711,7 @@
 "oferta_minima": 18181.82,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Representación artística, en el Teatro Principal de Ourense, del espectáculo “CONCIERTO DE NAVIDAD” a cargo de Fuoco Euopean Orquesta",
@@ -118940,11 +118849,11 @@
 "vista": "2026-11-02"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20657315": {
-"actualizado": "2026-10-30T08:58:08.616+01:00",
+"actualizado": "2026-10-08T12:59:23.217+02:00",
 "cpv": [
 "92312000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "89/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20657315",
@@ -118969,7 +118878,7 @@
 "oferta_minima": 60000.0,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Servicio de representación del show de autómatas -Vamos al Portal de Belén-, dentro de la programación de las fiestas navideñas de Huelva 2026-2027.",
@@ -119350,7 +119259,7 @@
 "vista": "2026-11-20"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20657521": {
-"actualizado": "2026-10-13T14:40:36.989+02:00",
+"actualizado": "2026-10-08T10:49:46.126+02:00",
 "cpv": [
 "92312000"
 ],
@@ -119388,11 +119297,11 @@
 "vista": "2026-10-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20657561": {
-"actualizado": "2026-10-14T13:54:31.098+02:00",
+"actualizado": "2026-10-08T10:23:51.721+02:00",
 "cpv": [
 "92000000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "eAJ-0115/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20657561",
@@ -119417,7 +119326,7 @@
 "oferta_minima": null,
 "ofertas": 1,
 "pyme": false,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Patrocinio del evento Classical Laguna Experience 2026-CLE 2026",
@@ -119426,11 +119335,11 @@
 "vista": "2026-10-15"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20657563": {
-"actualizado": "2026-10-14T13:54:31.479+02:00",
+"actualizado": "2026-10-08T10:22:51.530+02:00",
 "cpv": [
 "92000000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "eAJ-0137/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20657563",
@@ -119455,7 +119364,7 @@
 "oferta_minima": null,
 "ofertas": 1,
 "pyme": false,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Patrocinio del evento Ruta de la Tea",
@@ -119464,11 +119373,11 @@
 "vista": "2026-10-15"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20657564": {
-"actualizado": "2026-10-15T10:14:05.767+02:00",
+"actualizado": "2026-10-08T10:22:50.625+02:00",
 "cpv": [
 "92000000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "eAJ-0131/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20657564",
@@ -119493,7 +119402,7 @@
 "oferta_minima": null,
 "ofertas": 1,
 "pyme": false,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Patrocinio del evento La Oreja de Van Gogh",
@@ -119620,11 +119529,11 @@
 "vista": "2026-11-02"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20657598": {
-"actualizado": "2026-10-14T08:10:53.669+02:00",
+"actualizado": "2026-10-08T10:09:33.349+02:00",
 "cpv": [
 "92312110"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "3439/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20657598",
@@ -119649,7 +119558,7 @@
 "oferta_minima": null,
 "ofertas": 1,
 "pyme": false,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Representació del teatre infantil \"Joana vol ser cavallera\" dins de la programació del Festival Arrels 2026.",
@@ -120046,7 +119955,7 @@
 "vista": "2026-10-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20657798": {
-"actualizado": "2026-10-13T12:20:28.505+02:00",
+"actualizado": "2026-10-09T11:15:44.487+02:00",
 "cpv": [
 "92312000"
 ],
@@ -120084,11 +119993,11 @@
 "vista": "2026-10-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20657799": {
-"actualizado": "2026-10-13T12:24:51.886+02:00",
+"actualizado": "2026-10-08T08:05:45.878+02:00",
 "cpv": [
 "92312000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "2026/000683-PeN",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20657799",
@@ -120113,7 +120022,7 @@
 "oferta_minima": null,
 "ofertas": 1,
 "pyme": false,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Tres actuaciones de la Cía Bernardo Parrilla Sexteto para el Festival de Jazz.",
@@ -120122,12 +120031,12 @@
 "vista": "2026-10-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20657803": {
-"actualizado": "2026-10-21T11:30:37.321+02:00",
+"actualizado": "2026-10-08T07:58:39.656+02:00",
 "cpv": [
 "92312000",
 "92310000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "PR26-0252.1",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20657803",
@@ -120152,7 +120061,7 @@
 "oferta_minima": null,
 "ofertas": 1,
 "pyme": false,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Contratación de los servicios de dirección de escena de la obra teatral Roque Six, producción del Teatro Fernán Gómez. Centro Cultural de la Villa, a adjudicar mediante procedimiento negociado sin publicidad",
@@ -120240,7 +120149,7 @@
 "vista": "2026-11-04"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20657852": {
-"actualizado": "2026-10-13T12:19:41.233+02:00",
+"actualizado": "2026-10-11T11:11:40.298+02:00",
 "cpv": [
 "92000000"
 ],
@@ -120468,11 +120377,11 @@
 "vista": "2026-10-27"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20657908": {
-"actualizado": "2026-11-03T13:21:02.935+01:00",
+"actualizado": "2026-10-07T14:42:23.046+02:00",
 "cpv": [
 "92312000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "2026/NSP/000875",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20657908",
@@ -120497,7 +120406,7 @@
 "oferta_minima": 302909.02,
 "ofertas": 1,
 "pyme": false,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "FAUNO ballet sinfOnico lIrico",
@@ -120544,11 +120453,11 @@
 "vista": "2026-10-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20657983": {
-"actualizado": "2026-10-16T08:21:59.078+02:00",
+"actualizado": "2026-10-07T13:55:57.388+02:00",
 "cpv": [
 "92312000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "PR26-0216.1",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20657983",
@@ -120573,7 +120482,7 @@
 "oferta_minima": 17374.0,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Actuación artística única de teatro denominada \"Unarmoured\" de Clara Furey para su exhibición en el teatro de Contemporánea CondeDuque dentro de la programación 2026/27, los días 26 al 29 de octubre.",
@@ -120886,11 +120795,11 @@
 "vista": "2026-12-01"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20658204": {
-"actualizado": "2026-10-16T10:38:52.153+02:00",
+"actualizado": "2026-10-07T11:10:30.919+02:00",
 "cpv": [
 "92000000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "eAJ-0125/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20658204",
@@ -120915,7 +120824,7 @@
 "oferta_minima": null,
 "ofertas": 1,
 "pyme": false,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Patrocinio del evento el Row XXL",
@@ -120924,7 +120833,7 @@
 "vista": "2026-10-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20658205": {
-"actualizado": "2026-10-13T12:20:41.175+02:00",
+"actualizado": "2026-10-11T11:11:40.930+02:00",
 "cpv": [
 "92000000"
 ],
@@ -121000,7 +120909,7 @@
 "vista": "2026-10-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20658208": {
-"actualizado": "2026-10-13T12:19:40.976+02:00",
+"actualizado": "2026-10-11T11:11:40.856+02:00",
 "cpv": [
 "92000000"
 ],
@@ -121038,7 +120947,7 @@
 "vista": "2026-10-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20658210": {
-"actualizado": "2026-10-13T12:19:40.875+02:00",
+"actualizado": "2026-10-11T11:10:40.108+02:00",
 "cpv": [
 "92000000"
 ],
@@ -121076,11 +120985,11 @@
 "vista": "2026-10-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20658211": {
-"actualizado": "2026-10-15T10:26:04.157+02:00",
+"actualizado": "2026-10-07T11:08:22.076+02:00",
 "cpv": [
 "92000000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "eAJ-0130/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20658211",
@@ -121105,7 +121014,7 @@
 "oferta_minima": null,
 "ofertas": 1,
 "pyme": false,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Patrocinio del evento Eólica-festival internacional de energías renovables",
@@ -121114,11 +121023,11 @@
 "vista": "2026-10-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20658212": {
-"actualizado": "2026-10-14T13:54:31.235+02:00",
+"actualizado": "2026-10-07T11:07:21.763+02:00",
 "cpv": [
 "92000000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "eAJ-0127/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20658212",
@@ -121143,7 +121052,7 @@
 "oferta_minima": null,
 "ofertas": 1,
 "pyme": false,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Patrocinio del evento Noctambula Santa Cruz 2026",
@@ -121152,7 +121061,7 @@
 "vista": "2026-10-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20658215": {
-"actualizado": "2026-10-13T12:19:41.198+02:00",
+"actualizado": "2026-10-11T11:13:41.002+02:00",
 "cpv": [
 "92000000"
 ],
@@ -121534,11 +121443,11 @@
 "vista": "2026-10-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20658432": {
-"actualizado": "2026-10-15T09:36:32.667+02:00",
+"actualizado": "2026-10-07T08:37:41.318+02:00",
 "cpv": [
 "92312000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "2026/000747-PeN",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20658432",
@@ -121563,7 +121472,7 @@
 "oferta_minima": null,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Tres actuaciones de la Cía -Peter Bernstein & Steve Cárdenas 4TET- para el Festival de Jazz de la Diputación de Sevilla 2026.",
@@ -121572,11 +121481,11 @@
 "vista": "2026-10-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20658433": {
-"actualizado": "2026-10-15T09:33:40.347+02:00",
+"actualizado": "2026-10-07T08:35:56.558+02:00",
 "cpv": [
 "92312000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "2026/000686-PeN",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20658433",
@@ -121601,7 +121510,7 @@
 "oferta_minima": null,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Tres actuaciones de la Cía ZENNET para el Festival de Jazz.",
@@ -122173,11 +122082,11 @@
 "vista": "2026-10-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20658791": {
-"actualizado": "2026-11-05T11:16:34.574+01:00",
+"actualizado": "2026-10-06T12:45:36.926+02:00",
 "cpv": [
 "37800000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "NSP ARTS 378/26",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20658791",
@@ -122202,7 +122111,7 @@
 "oferta_minima": 20000.0,
 "ofertas": 1,
 "pyme": false,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Suministro en régimen de alquiler de los elementos materiales de \"La verbena de la Paloma\"",
@@ -122922,7 +122831,7 @@
 "vista": "2026-10-30"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20659073": {
-"actualizado": "2026-11-05T09:07:22.593+01:00",
+"actualizado": "2026-10-06T09:22:11.062+02:00",
 "cpv": [
 "64200000",
 "32500000",
@@ -122931,7 +122840,7 @@
 "34970000",
 "32323500"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "G6968/2026-C30/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20659073",
@@ -122956,7 +122865,7 @@
 "oferta_minima": 240000.0,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Contratación mixta de Servicio para el Suministro, Servicio de Instalación y Mantenimiento de Cámaras de Videovigilancia",
@@ -123004,14 +122913,14 @@
 "vista": "2026-10-15"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20659116": {
-"actualizado": "2026-10-21T11:37:06.041+02:00",
+"actualizado": "2026-10-06T08:34:46.130+02:00",
 "cpv": [
 "79950000",
 "79956000",
-"79340000",
-"79952000"
+"79952000",
+"79340000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "SP26-00251",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20659116",
@@ -123036,7 +122945,7 @@
 "oferta_minima": null,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Patrocinio del evento MUTUA MADRID HORSE WEEK 2026 organizado por FUNDACIÓN MHW que se desarrollará del 26 al 29 de noviembre de 2026 en los pabellones 12 y 14 de Recinto Ferial de Ifema en Avenida del Partenón",
@@ -123161,11 +123070,11 @@
 "vista": "2026-11-27"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20670589": {
-"actualizado": "2026-10-19T09:52:18.583+02:00",
+"actualizado": "2026-10-09T18:55:08.468+02:00",
 "cpv": [
 "92000000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "NSP 36/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20670589",
@@ -123190,7 +123099,7 @@
 "oferta_minima": null,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Representación de la obra Malquerida en el Teatro Jovellanos de Gijón el día 31 de octubre de 2026",
@@ -123354,11 +123263,11 @@
 "vista": "2026-11-03"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20670696": {
-"actualizado": "2026-10-21T14:33:16.503+02:00",
+"actualizado": "2026-10-09T14:14:21.576+02:00",
 "cpv": [
 "92312000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "PR26-0248.1",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20670696",
@@ -123383,7 +123292,7 @@
 "oferta_minima": 32742.0,
 "ofertas": 1,
 "pyme": false,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Contratación de la exhibición de la obra \"El corazón de Ester\" de Alberto Cortés (teatro), temporada 2026/27 de Contemporánea Condeduque",
@@ -123468,11 +123377,11 @@
 "vista": "2026-10-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20670704": {
-"actualizado": "2026-10-29T10:25:39.637+01:00",
+"actualizado": "2026-10-09T14:07:37.437+02:00",
 "cpv": [
 "92312000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "CU296/2026/CNSP",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20670704",
@@ -123497,7 +123406,7 @@
 "oferta_minima": 16238.0,
 "ofertas": 1,
 "pyme": false,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Servicios para la realización del espectáculo pirotécnico Nit del Foc Canaria dentro de la celebración de las Fiestas del Pilar, en el barrio de Guanarteme, en la ciudad de Las Palmas de Gran Canaria.",
@@ -124036,39 +123945,39 @@
 "vista": "2026-11-30"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20671092": {
-"actualizado": "2026-10-23T09:13:12.973+02:00",
+"actualizado": "2026-10-09T09:13:26.012+02:00",
 "cpv": [
 "30200000",
 "39500000",
+"32330000",
 "32324300",
+"39254000",
+"32340000",
+"32322000",
+"30231000",
+"39254120",
+"38652100",
+"38651000",
+"30213200",
+"30230000",
+"30237000",
+"31224000",
 "32300000",
 "32320000",
-"39130000",
-"39254000",
-"30213200",
-"30237253",
-"39254120",
-"32340000",
-"38651000",
-"32330000",
-"30231000",
-"30210000",
-"38652100",
-"30237000",
-"31200000",
-"32322000",
-"30230000",
-"31224000",
-"32333200",
 "38650000",
-"39514100",
+"30210000",
+"30237253",
+"32333200",
+"39130000",
+"31200000",
 "39516120",
+"39514100",
 "39511100",
 "39510000",
 "39513200",
 "39512100"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "8904/2025",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20671092",
@@ -124082,19 +123991,6 @@
 "provincia": "Gran Canaria",
 "publicada": "2026-10-09",
 "resultados": [
-{
-"fecha": "2026-10-08",
-"ganador": "MEDIA MARKT CANARIAS, S.A.",
-"ganador_empresa": true,
-"importe_con_iva": 27174.02,
-"importe_sin_iva": 25396.28,
-"lote": "1",
-"oferta_maxima": 25396.28,
-"oferta_minima": 25396.28,
-"ofertas": 1,
-"pyme": true,
-"resultado": "formalizado"
-},
 {
 "fecha": "2026-10-08",
 "ganador": null,
@@ -124230,11 +124126,11 @@
 "vista": "2026-10-28"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20671125": {
-"actualizado": "2026-10-14T08:35:54.850+02:00",
+"actualizado": "2026-10-09T08:34:37.319+02:00",
 "cpv": [
 "92312230"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "924/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20671125",
@@ -124259,7 +124155,7 @@
 "oferta_minima": 22727.27,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Contrato privado de Creación artística, ejecución y suministro de una escultura de bienvenida al Museo del Vino de Aldeanueva de Ebro",
@@ -125261,11 +125157,11 @@
 "vista": "2026-10-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20682214": {
-"actualizado": "2026-10-16T10:32:53.058+02:00",
+"actualizado": "2026-10-13T11:26:56.858+02:00",
 "cpv": [
 "92000000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "eAJ-0144/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20682214",
@@ -125290,7 +125186,7 @@
 "oferta_minima": null,
 "ofertas": 1,
 "pyme": false,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Patrocinio del evento DIM 2026-Dia internaconal de la música",
@@ -125299,11 +125195,11 @@
 "vista": "2026-10-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20682215": {
-"actualizado": "2026-10-16T10:33:52.022+02:00",
+"actualizado": "2026-10-13T11:26:00.558+02:00",
 "cpv": [
 "92000000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "eAJ-0151/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20682215",
@@ -125328,7 +125224,7 @@
 "oferta_minima": null,
 "ofertas": 1,
 "pyme": false,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Patrocinio del evento Festival Sonora 2026",
@@ -125375,12 +125271,12 @@
 "vista": "2026-10-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20682229": {
-"actualizado": "2026-10-19T12:49:26.499+02:00",
+"actualizado": "2026-10-13T11:19:06.005+02:00",
 "cpv": [
 "34928400",
 "92311000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "62501W/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20682229",
@@ -125405,7 +125301,7 @@
 "oferta_minima": null,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Contrato de suministro por procedimiento negociado sin publicidad para la adquisición de escultura homenaje a las Mujeres Pescaderas para ser instalada en espacio público y que pasará a formar parte de la colección del Ayuntamiento de Gijón/Xixón",
@@ -125454,11 +125350,11 @@
 "vista": "2026-11-18"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20682282": {
-"actualizado": "2026-10-14T09:07:28.281+02:00",
+"actualizado": "2026-10-13T10:38:07.104+02:00",
 "cpv": [
 "79952000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "S-04360-2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20682282",
@@ -125483,7 +125379,7 @@
 "oferta_minima": 3400.0,
 "ofertas": 1,
 "pyme": false,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Participación en pabellón España en Asia tv forum & market 2026 convocatoria ICEX",
@@ -125492,12 +125388,12 @@
 "vista": "2026-10-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20682327": {
-"actualizado": "2026-11-16T08:37:46.216+01:00",
+"actualizado": "2026-10-13T10:09:39.153+02:00",
 "cpv": [
 "79953000",
 "79952100"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "PR26-0239.1",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20682327",
@@ -125522,7 +125418,7 @@
 "oferta_minima": 590036.95,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "Actuación circense única denominada \"In Art we Trust\" del Circo Raluy Legacy para incluirla en el Evento Circo Price en Navidad 2026-2027",
@@ -125570,11 +125466,11 @@
 "vista": "2026-10-16"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20682429": {
-"actualizado": "2026-10-16T12:45:08.501+02:00",
+"actualizado": "2026-10-13T07:45:29.494+02:00",
 "cpv": [
 "92311000"
 ],
-"estado": "RES",
+"estado": "ADJ",
 "expediente": "8032-337",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20682429",
@@ -125599,7 +125495,7 @@
 "oferta_minima": null,
 "ofertas": 1,
 "pyme": true,
-"resultado": "formalizado"
+"resultado": "adjudicado"
 }
 ],
 "titulo": "A adquisición da obra \"Cabalo surrealista \" do pintor Eugenio Granell, propiedade Prolar Arte S.L.",
@@ -162779,7 +162675,7 @@
 "vista": "2026-10-29"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/9094689": {
-"actualizado": "2026-10-28T09:00:00.000+01:00",
+"actualizado": "2026-10-08T09:00:00.000+02:00",
 "cpv": [
 "79952100"
 ],
