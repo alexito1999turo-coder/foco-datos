@@ -1,35 +1,7 @@
 {
- "generado": "2026-12-08T10:56:30+00:00",
- "fecha": "2026-12-08",
+ "generado": "2026-12-09T11:25:03+00:00",
+ "fecha": "2026-12-09",
  "licitaciones": [
-  {
-   "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009831",
-   "actualizado": "2026-11-24T09:51:07.139+01:00",
-   "estado": "PUB",
-   "expediente": "5555/2026",
-   "titulo": "Contrato de suministro de 3 carrozas para la cabalgata de Reyes 2027",
-   "organo": "Alcaldía del Ayuntamiento de Náquera",
-   "municipio": "Náquera",
-   "provincia": "Valencia/València",
-   "nuts": "ES523",
-   "presupuesto_sin_iva": 9300.0,
-   "presupuesto_con_iva": 11253.0,
-   "valor_estimado": 9300.0,
-   "procedimiento": "Abierto simplificado",
-   "cpv": [
-    "34223000",
-    "34223310"
-   ],
-   "lotes": [],
-   "fecha_limite": "2026-12-08",
-   "hora_limite": "23:59",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=S8l0d6A2RmR70UvEyYJSGw%3D%3D",
-   "publicada": "2026-11-24",
-   "resultados": [],
-   "fuente": "PLACSP",
-   "motivo": "palabra «cabalgata»",
-   "primera_vez": "2026-12-01"
-  },
   {
    "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20957099",
    "actualizado": "2026-11-19T16:25:45.588+01:00",
@@ -1730,9 +1702,9 @@
    "municipio": null,
    "provincia": "Badalona",
    "nuts": null,
-   "presupuesto_sin_iva": 4000.0,
-   "presupuesto_con_iva": 4840.0,
-   "valor_estimado": 8800.0,
+   "presupuesto_sin_iva": 2500.0,
+   "presupuesto_con_iva": 3025.0,
+   "valor_estimado": 5500.0,
    "procedimiento": "Obert simplificat",
    "cpv": [
     "79822500"
@@ -8134,9 +8106,9 @@
    "municipio": null,
    "provincia": "Barcelona",
    "nuts": null,
-   "presupuesto_sin_iva": 70000.0,
-   "presupuesto_con_iva": 84700.0,
-   "valor_estimado": 154000.0,
+   "presupuesto_sin_iva": 589238.4,
+   "presupuesto_con_iva": 712978.46,
+   "valor_estimado": 1296324.48,
    "procedimiento": "Obert",
    "cpv": [
     "79342000"
@@ -8312,6 +8284,31 @@
    "fuente": "PLACSP (plataformas autonómicas)",
    "motivo": "CPV 79952000",
    "primera_vez": "2026-12-04"
+  },
+  {
+   "fuente": "Generalitat de Catalunya",
+   "id": "cat:12000802:Transports de Barcelona, SA",
+   "expediente": "12000802",
+   "titulo": "Serveis d’organització d’activitats a les societats que integren el grup TMB. En particular, serveis de disseny creatiu, direcció, creació, producció, desenvolupament i coordinació dels esdeveniments corporatius; serveis d’assistència tècnica per a garantir el correcte funcionament d’actes; serveis de càtering per els actes.",
+   "organo": "Transports de Barcelona, SA",
+   "municipio": null,
+   "provincia": "Barcelona",
+   "nuts": null,
+   "presupuesto_sin_iva": null,
+   "presupuesto_con_iva": null,
+   "valor_estimado": 384000.0,
+   "procedimiento": "Obert",
+   "cpv": [
+    "79952000"
+   ],
+   "lotes": [],
+   "fecha_limite": "2027-01-13",
+   "hora_limite": "09:00",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/21aa0804-7291-4177-97e3-a06f21b9b5d1/300961649",
+   "actualizado": "2026-12-07T04:16:00.000",
+   "estado": "PUB",
+   "motivo": "CPV 79952000",
+   "primera_vez": "2026-12-09"
   },
   {
    "fuente": "Generalitat de Catalunya",
@@ -9898,40 +9895,40 @@
  "informe": {
   "placsp": {
    "PLACSP": {
-    "ficheros": 58,
-    "entradas": 28620,
+    "ficheros": 8,
+    "entradas": 3676,
     "desde": "2026-09-29T13:27",
     "hasta": "2026-11-30T20:07",
     "siguiente": "https://contrataciondelestado.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3_20260929_201515_1.atom",
     "objetivo": "2026-09-30T00:00",
     "relleno_pendiente": false,
     "parada": "límite alcanzado",
-    "segundos": 1285
+    "segundos": 707
    },
    "PLACSP (plataformas autonómicas)": {
-    "ficheros": 4,
-    "entradas": 1615,
+    "ficheros": 2,
+    "entradas": 716,
     "desde": "2026-09-21T10:41",
     "hasta": "2026-12-07T19:12",
     "siguiente": "https://contrataciondelestado.es/sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores_20260927_030102_3.atom",
     "objetivo": "2026-09-30T00:00",
     "relleno_pendiente": false,
     "parada": "límite alcanzado",
-    "segundos": 18
+    "segundos": 46
    },
-   "seleccionadas": 45
+   "seleccionadas": 34
   },
   "catalunya": {
-   "filas": 2505,
-   "seleccionadas": 53
+   "filas": 2504,
+   "seleccionadas": 54
   },
   "bdns": {
-   "candidatas": 31,
-   "evaluadas": 31,
+   "candidatas": 29,
+   "evaluadas": 29,
    "seleccionadas": 0
   },
   "boe": {
-   "dias_revisados": 2,
+   "dias_revisados": 3,
    "seleccionadas": 0
   }
  },
