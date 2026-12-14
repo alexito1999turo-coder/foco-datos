@@ -38075,6 +38075,44 @@
 "valor_estimado": 48031.18,
 "vista": "2026-12-11"
 },
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/12001546": {
+"actualizado": "2026-12-11T14:06:42.711+01:00",
+"cpv": [
+"92000000"
+],
+"estado": "RES",
+"expediente": "04101/2022/330-SER",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/12001546",
+"motivo": "CPV 92000000",
+"municipio": "València",
+"nuts": "ES523",
+"organo": "Concejalía Delegada de Contratación del Ajuntament de València",
+"presupuesto_con_iva": 34312.19,
+"presupuesto_sin_iva": 28357.18,
+"procedimiento": "Abierto simplificado",
+"provincia": "Valencia/València",
+"publicada": "2023-01-26",
+"resultados": [
+{
+"fecha": "2023-04-05",
+"ganador": "Recursos y Apoyo Técnico S.L.",
+"ganador_empresa": true,
+"importe_con_iva": 32179.95,
+"importe_sin_iva": 26595.0,
+"lote": null,
+"oferta_maxima": 28350.0,
+"oferta_minima": 26307.7,
+"ofertas": 8,
+"pyme": true,
+"resultado": "formalizado"
+}
+],
+"titulo": "Programa de ocio y tiempo libre \"Viu l'estiu 2023\"",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Sv0zI4QJgf9vYnTkQN0%2FZA%3D%3D",
+"valor_estimado": 56714.36,
+"vista": "2026-12-14"
+},
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/12042194": {
 "actualizado": "2026-10-16T07:59:38.940+02:00",
 "cpv": [
@@ -40193,6 +40231,73 @@
 "valor_estimado": 1040527.49,
 "vista": "2026-11-27"
 },
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14630371": {
+"actualizado": "2026-12-11T14:03:05.403+01:00",
+"cpv": [
+"34200000",
+"34113300",
+"34223310",
+"92312200"
+],
+"estado": "RES",
+"expediente": "2023_0173",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14630371",
+"motivo": "CPV 92312200",
+"municipio": "Murcia",
+"nuts": "ES620",
+"organo": "Junta de Gobierno del Ayuntamiento de Murcia",
+"presupuesto_con_iva": 225438.34,
+"presupuesto_sin_iva": 186312.68,
+"procedimiento": "Abierto",
+"provincia": "Murcia",
+"publicada": "2024-03-28",
+"resultados": [
+{
+"fecha": "2024-08-30",
+"ganador": "persona física",
+"ganador_empresa": false,
+"importe_con_iva": 55176.0,
+"importe_sin_iva": 45600.0,
+"lote": "1",
+"oferta_maxima": null,
+"oferta_minima": null,
+"ofertas": 3,
+"pyme": true,
+"resultado": "formalizado"
+},
+{
+"fecha": "2024-08-30",
+"ganador": "CARROZAS ESTEBAN, S.L.",
+"ganador_empresa": true,
+"importe_con_iva": 38720.0,
+"importe_sin_iva": 32000.0,
+"lote": "2",
+"oferta_maxima": null,
+"oferta_minima": null,
+"ofertas": 2,
+"pyme": true,
+"resultado": "formalizado"
+},
+{
+"fecha": "2024-08-30",
+"ganador": "persona física",
+"ganador_empresa": false,
+"importe_con_iva": 66913.0,
+"importe_sin_iva": 55300.0,
+"lote": "3",
+"oferta_maxima": null,
+"oferta_minima": null,
+"ofertas": 2,
+"pyme": true,
+"resultado": "formalizado"
+}
+],
+"titulo": "Suministro en arrendamiento de carrozas para el desfile de Papá Noel, Cabalgata de Reyes Magos y el desfile de la Batalla de las flores, mediante 3 lotes.",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=LL3JbxEabplQFSeKCRun4Q%3D%3D",
+"valor_estimado": 465781.7,
+"vista": "2026-12-14"
+},
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14725850": {
 "actualizado": "2026-10-07T09:41:49.837+02:00",
 "cpv": [
@@ -40503,6 +40608,44 @@
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=JqMaNI5haKaqb7rCcv76BA%3D%3D",
 "valor_estimado": 190014.0,
 "vista": "2026-10-14"
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15359169": {
+"actualizado": "2026-12-11T09:29:05.015+01:00",
+"cpv": [
+"51110000"
+],
+"estado": "RES",
+"expediente": "ABR-2024000050",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15359169",
+"motivo": "palabra «navidad»",
+"municipio": "Torre Pacheco",
+"nuts": "ES620",
+"organo": "Alcaldía del Ayuntamiento de Torre Pacheco",
+"presupuesto_con_iva": 248979.82,
+"presupuesto_sin_iva": 205768.45,
+"procedimiento": "Abierto",
+"provincia": "Murcia",
+"publicada": "2024-07-19",
+"resultados": [
+{
+"fecha": "2024-09-10",
+"ganador": "LA FABRICA ILUMINACION ORNAMENTAL SL",
+"ganador_empresa": true,
+"importe_con_iva": 219102.25,
+"importe_sin_iva": 181076.24,
+"lote": null,
+"oferta_maxima": 189049.25,
+"oferta_minima": 181076.24,
+"ofertas": 2,
+"pyme": true,
+"resultado": "adjudicado"
+}
+],
+"titulo": "Servicio de iluminación ornamental extraordinaria en fiestas populares y navidad en el municipio de Torre Pacheco.",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=iBvWWEC20N2opEMYCmrbmw%3D%3D",
+"valor_estimado": 823073.8,
+"vista": "2026-12-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15366371": {
 "actualizado": "2026-11-11T11:23:26.026+01:00",
@@ -43110,6 +43253,44 @@
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=RBNDZF%2BWW9zi0Kd8%2Brcp6w%3D%3D",
 "valor_estimado": 11975040.0,
 "vista": "2026-11-23"
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16116889": {
+"actualizado": "2026-12-11T12:14:56.818+01:00",
+"cpv": [
+"39110000"
+],
+"estado": "RES",
+"expediente": "2024/126",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16116889",
+"motivo": "palabra «cabalgata»",
+"municipio": "Cádiz",
+"nuts": "ES612",
+"organo": "Junta de Gobierno del Ayuntamiento de Cádiz",
+"presupuesto_con_iva": 12000.0,
+"presupuesto_sin_iva": 12000.0,
+"procedimiento": "Abierto simplificado",
+"provincia": "Cádiz",
+"publicada": "2024-11-21",
+"resultados": [
+{
+"fecha": "2024-12-27",
+"ganador": "ROMIAN PRODUCCIONES, S.L.",
+"ganador_empresa": true,
+"importe_con_iva": 17010.0,
+"importe_sin_iva": 17010.0,
+"lote": null,
+"oferta_maxima": 17010.0,
+"oferta_minima": 15612.0,
+"ofertas": 3,
+"pyme": true,
+"resultado": "formalizado"
+}
+],
+"titulo": "Autorización para instalar SILLAS en la vía pública durante CABALGATA",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=M4ueEZEPfGTXOjazN1Dw9Q%3D%3D",
+"valor_estimado": 36000.0,
+"vista": "2026-12-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16126844": {
 "actualizado": "2026-11-26T10:04:31.516+01:00",
@@ -48749,6 +48930,45 @@
 "valor_estimado": 23007.0,
 "vista": "2026-10-14"
 },
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/18294203": {
+"actualizado": "2026-12-11T10:27:06.788+01:00",
+"cpv": [
+"79954000",
+"71356200"
+],
+"estado": "RES",
+"expediente": "4693/2025",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/18294203",
+"motivo": "CPV 79954000",
+"municipio": "Antigua",
+"nuts": "ES704",
+"organo": "Alcaldía del Ayuntamiento de Antigua",
+"presupuesto_con_iva": 29741.02,
+"presupuesto_sin_iva": 27795.35,
+"procedimiento": "Abierto simplificado",
+"provincia": "Fuerteventura",
+"publicada": "2025-10-30",
+"resultados": [
+{
+"fecha": "2025-12-10",
+"ganador": "maraudio canarias s.l.",
+"ganador_empresa": true,
+"importe_con_iva": 28671.02,
+"importe_sin_iva": 26795.35,
+"lote": null,
+"oferta_maxima": 26795.35,
+"oferta_minima": 26795.35,
+"ofertas": 1,
+"pyme": true,
+"resultado": "formalizado"
+}
+],
+"titulo": "Servicio para la ejecución de la Fiesta de Fin de Año en Caleta de Fuste",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=1smReSpbs%2BlVq4S9zvaQpQ%3D%3D",
+"valor_estimado": 85145.18,
+"vista": "2026-12-14"
+},
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/18294292": {
 "actualizado": "2026-10-09T09:19:06.852+02:00",
 "cpv": [
@@ -49446,8 +49666,60 @@
 "valor_estimado": 70000.0,
 "vista": "2026-11-02"
 },
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/18412850": {
+"actualizado": "2026-12-11T12:19:57.071+01:00",
+"cpv": [
+"79952000",
+"79956000"
+],
+"estado": "RES",
+"expediente": "2025/13722",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/18412850",
+"motivo": "CPV 79952000",
+"municipio": "Mieres",
+"nuts": "ES120",
+"organo": "Junta de Gobierno del Ayuntamiento de Mieres",
+"presupuesto_con_iva": 47456.2,
+"presupuesto_sin_iva": 39220.0,
+"procedimiento": "Abierto simplificado",
+"provincia": "Asturias",
+"publicada": "2025-11-17",
+"resultados": [
+{
+"fecha": "2026-01-28",
+"ganador": "SERVICIOS ILIMITADOS DEL PRINCIPADO SL",
+"ganador_empresa": true,
+"importe_con_iva": 19299.5,
+"importe_sin_iva": 15950.0,
+"lote": "1",
+"oferta_maxima": 15950.0,
+"oferta_minima": 15515.0,
+"ofertas": 2,
+"pyme": true,
+"resultado": "formalizado"
+},
+{
+"fecha": "2026-02-18",
+"ganador": "SERVICIOS ILIMITADOS DEL PRINCIPADO SL",
+"ganador_empresa": true,
+"importe_con_iva": 25652.89,
+"importe_sin_iva": 21200.74,
+"lote": "2",
+"oferta_maxima": 22614.74,
+"oferta_minima": 21200.74,
+"ofertas": 3,
+"pyme": true,
+"resultado": "formalizado"
+}
+],
+"titulo": "Servicio de Eventos Ganaderos 2026",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=DJ67AjWJTskl5NjlNci%2BtA%3D%3D",
+"valor_estimado": 78440.0,
+"vista": "2026-12-14"
+},
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/18420834": {
-"actualizado": "2026-11-11T13:19:28.107+01:00",
+"actualizado": "2026-12-11T09:31:35.319+01:00",
 "cpv": [
 "79952000",
 "51313000",
@@ -49458,7 +49730,7 @@
 "31600000",
 "15842210"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "2025/2873",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/18420834",
@@ -49483,7 +49755,7 @@
 "oferta_minima": 13190.0,
 "ofertas": 1,
 "pyme": false,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 },
 {
 "fecha": "2025-12-18",
@@ -52599,6 +52871,57 @@
 "valor_estimado": 18000.0,
 "vista": "2026-10-20"
 },
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19172180": {
+"actualizado": "2026-12-11T14:04:12.767+01:00",
+"cpv": [
+"18512200"
+],
+"estado": "RES",
+"expediente": "12398/2025",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19172180",
+"motivo": "palabra «fiestas patronales»",
+"municipio": "Teulada",
+"nuts": "ES521",
+"organo": "Junta de Gobierno del Ayuntamiento de Teulada",
+"presupuesto_con_iva": 3310.56,
+"presupuesto_sin_iva": 2736.0,
+"procedimiento": "Abierto simplificado",
+"provincia": "Alicante/Alacant",
+"publicada": "2026-03-04",
+"resultados": [
+{
+"fecha": "2026-03-26",
+"ganador": "persona física",
+"ganador_empresa": false,
+"importe_con_iva": 8.0,
+"importe_sin_iva": 8.0,
+"lote": "1",
+"oferta_maxima": 8.0,
+"oferta_minima": 5.0,
+"ofertas": 2,
+"pyme": true,
+"resultado": "formalizado"
+},
+{
+"fecha": "2026-03-26",
+"ganador": "persona física",
+"ganador_empresa": false,
+"importe_con_iva": 8.0,
+"importe_sin_iva": 8.0,
+"lote": "2",
+"oferta_maxima": 8.0,
+"oferta_minima": 5.0,
+"ofertas": 2,
+"pyme": true,
+"resultado": "formalizado"
+}
+],
+"titulo": "Suministro de medallas destinadas a las comisiones festeras y asociaciones de portadores con destino a los actos programados con motivo de la celbración de las fiestas patronales de Sant Vicent Ferrer de Teulada Actos organizados por la Concejalía de Fiestas del Ayuntamiento de Teulada",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ah18CZRArRiAAM7L03kM8A%3D%3D",
+"valor_estimado": 5472.0,
+"vista": "2026-12-14"
+},
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19179698": {
 "actualizado": "2026-10-14T09:59:36.360+02:00",
 "cpv": [
@@ -53935,6 +54258,44 @@
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=7HvPSLK%2BjTtPpzdqOdhuWg%3D%3D",
 "valor_estimado": 1195431.88,
 "vista": "2026-11-09"
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19361224": {
+"actualizado": "2026-12-11T14:23:47.225+01:00",
+"cpv": [
+"34928200"
+],
+"estado": "RES",
+"expediente": "12091/2025",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19361224",
+"motivo": "palabra «espectaculos»",
+"municipio": "Teulada",
+"nuts": "ES521",
+"organo": "Junta de Gobierno del Ayuntamiento de Teulada",
+"presupuesto_con_iva": 5445.0,
+"presupuesto_sin_iva": 4500.0,
+"procedimiento": "Abierto simplificado",
+"provincia": "Alicante/Alacant",
+"publicada": "2026-03-30",
+"resultados": [
+{
+"fecha": "2026-06-18",
+"ganador": "persona física",
+"ganador_empresa": false,
+"importe_con_iva": 2096.33,
+"importe_sin_iva": 1732.5,
+"lote": null,
+"oferta_maxima": null,
+"oferta_minima": null,
+"ofertas": 3,
+"pyme": false,
+"resultado": "formalizado"
+}
+],
+"titulo": "Suministro en régimen de alquiler de vallas de protección para espectáculos pirotécnicos",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=PaJYE93h%2B28S7pcxhTeWOg%3D%3D",
+"valor_estimado": 9000.0,
+"vista": "2026-12-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19361299": {
 "actualizado": "2026-10-15T09:51:04.219+02:00",
@@ -56218,6 +56579,45 @@
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=IJ2WmhfLZAXXOjazN1Dw9Q%3D%3D",
 "valor_estimado": 148470.0,
 "vista": "2026-10-15"
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19571008": {
+"actualizado": "2026-12-11T14:33:33.849+01:00",
+"cpv": [
+"92312240",
+"92312120"
+],
+"estado": "ADJ",
+"expediente": "CON 6/2026 Noches del Sacromonte",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19571008",
+"motivo": "CPV 92312240",
+"municipio": "Almería",
+"nuts": "ES611",
+"organo": "Consejería Delegada de la Empresa Municipal Almería Turística, S.A.U. (EMAT)",
+"presupuesto_con_iva": 36300.0,
+"presupuesto_sin_iva": 30000.0,
+"procedimiento": "Negociado sin publicidad",
+"provincia": null,
+"publicada": "2026-04-27",
+"resultados": [
+{
+"fecha": "2026-05-12",
+"ganador": "Chiscate S.L.",
+"ganador_empresa": true,
+"importe_con_iva": 36300.0,
+"importe_sin_iva": 30000.0,
+"lote": null,
+"oferta_maxima": 30000.0,
+"oferta_minima": 30000.0,
+"ofertas": 1,
+"pyme": true,
+"resultado": "adjudicado"
+}
+],
+"titulo": "Contrato de servicios de espectaculo para las Noches del Sacromonte",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=clsEHS9yrjEzjChw4z%2FXvw%3D%3D",
+"valor_estimado": 30000.0,
+"vista": "2026-12-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19571010": {
 "actualizado": "2026-10-08T13:36:13.727+02:00",
@@ -59752,7 +60152,7 @@
 "vista": "2026-10-15"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19705538": {
-"actualizado": "2026-11-16T12:42:32.709+01:00",
+"actualizado": "2026-12-13T15:05:17.769+01:00",
 "cpv": [
 "37535200"
 ],
@@ -59794,7 +60194,7 @@
 "oferta_minima": 299509.09,
 "ofertas": 2,
 "pyme": true,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Suministro e instalación de cuatro áreas de juegos infantiles singulares",
@@ -60126,6 +60526,45 @@
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=sDbRWfAgRQ%2FN3k3tjedSGw%3D%3D",
 "valor_estimado": 70000.0,
 "vista": "2026-12-01"
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19724205": {
+"actualizado": "2026-12-11T08:15:27.148+01:00",
+"cpv": [
+"92312240",
+"92312000"
+],
+"estado": "RES",
+"expediente": "E58/2026",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19724205",
+"motivo": "CPV 92312240",
+"municipio": "Fuenlabrada",
+"nuts": "ES30",
+"organo": "Consejo de Administración de Enclave Joven SLU",
+"presupuesto_con_iva": 10890.0,
+"presupuesto_sin_iva": 9000.0,
+"procedimiento": "Negociado sin publicidad",
+"provincia": "Comunidad de Madrid",
+"publicada": "2026-05-21",
+"resultados": [
+{
+"fecha": "2026-05-14",
+"ganador": "HONEYDRIPPER, S.L",
+"ganador_empresa": true,
+"importe_con_iva": 10890.0,
+"importe_sin_iva": 9000.0,
+"lote": null,
+"oferta_maxima": 9000.0,
+"oferta_minima": 9000.0,
+"ofertas": 1,
+"pyme": true,
+"resultado": "formalizado"
+}
+],
+"titulo": "Contratación de la representación artística de “ÁNGEL STANICH”",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ZFqPr1PsFLF9PLkba5eRog%3D%3D",
+"valor_estimado": 19000.0,
+"vista": "2026-12-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19732115": {
 "actualizado": "2026-11-06T14:33:31.610+01:00",
@@ -61448,11 +61887,11 @@
 "vista": "2026-10-29"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19773120": {
-"actualizado": "2026-10-20T11:16:37.338+02:00",
+"actualizado": "2026-12-11T14:47:03.652+01:00",
 "cpv": [
 "79951000"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "J260028",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19773120",
@@ -61477,7 +61916,7 @@
 "oferta_minima": 34562.52,
 "ofertas": 4,
 "pyme": false,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Servicio de soporte a la organización de las actividades previstas en el Plan de Formación de la Subdirección General del Instituto de Patrimonio Cultural de España",
@@ -64274,7 +64713,7 @@
 "vista": "2026-10-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19861805": {
-"actualizado": "2026-10-16T12:43:37.167+02:00",
+"actualizado": "2026-12-11T11:53:09.601+01:00",
 "cpv": [
 "92312000",
 "92312130"
@@ -64304,6 +64743,19 @@
 "oferta_minima": 0.2,
 "ofertas": 1,
 "pyme": false,
+"resultado": "formalizado"
+},
+{
+"fecha": "2026-12-11",
+"ganador": "osasv",
+"ganador_empresa": true,
+"importe_con_iva": 0.11,
+"importe_sin_iva": 0.11,
+"lote": "3",
+"oferta_maxima": 0.11,
+"oferta_minima": 0.11,
+"ofertas": 1,
+"pyme": true,
 "resultado": "adjudicado"
 }
 ],
@@ -69043,6 +69495,46 @@
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=fkNpIUtFOht%2FR5QFTlaM4A%3D%3D",
 "valor_estimado": 99000.0,
 "vista": "2026-11-02"
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19957806": {
+"actualizado": "2026-12-11T13:44:24.358+01:00",
+"cpv": [
+"92000000",
+"92620000",
+"92600000"
+],
+"estado": "RES",
+"expediente": "2740229Z-bis",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19957806",
+"motivo": "CPV 92000000",
+"municipio": "Catarroja",
+"nuts": "ES523",
+"organo": "Junta de Gobierno del Ayuntamiento de Catarroja",
+"presupuesto_con_iva": 373744.04,
+"presupuesto_sin_iva": 308879.37,
+"procedimiento": "Abierto",
+"provincia": "Valencia/València",
+"publicada": "2026-06-30",
+"resultados": [
+{
+"fecha": "2026-10-08",
+"ganador": "DIRECCIÓ ESPORTIVA AGTA",
+"ganador_empresa": true,
+"importe_con_iva": 358794.04,
+"importe_sin_iva": 296524.0,
+"lote": null,
+"oferta_maxima": null,
+"oferta_minima": null,
+"ofertas": 2,
+"pyme": true,
+"resultado": "formalizado"
+}
+],
+"titulo": "Servicio de la Escuela Municipal  de Tenis y Pádel de Catarroja",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=9sp3xXlZykwUqXM96WStVA%3D%3D",
+"valor_estimado": 411839.16,
+"vista": "2026-12-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19957886": {
 "actualizado": "2026-10-28T09:20:51.292+01:00",
@@ -78261,6 +78753,59 @@
 "valor_estimado": 99500.0,
 "vista": "2026-10-16"
 },
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20139566": {
+"actualizado": "2026-12-11T12:16:16.504+01:00",
+"cpv": [
+"39294100",
+"24613200",
+"92360000"
+],
+"estado": "RES",
+"expediente": "2432/2026",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20139566",
+"motivo": "CPV 92360000",
+"municipio": "Las Torres de Cotillas",
+"nuts": "ES620",
+"organo": "Alcaldía del Ayuntamiento de Las Torres de Cotillas",
+"presupuesto_con_iva": 21175.0,
+"presupuesto_sin_iva": 17500.0,
+"procedimiento": "Abierto simplificado",
+"provincia": "Murcia",
+"publicada": "2026-07-27",
+"resultados": [
+{
+"fecha": "2026-08-18",
+"ganador": "PIROTECNIA ANGEL CANOVAS SL",
+"ganador_empresa": true,
+"importe_con_iva": 11059.4,
+"importe_sin_iva": 9140.0,
+"lote": "1",
+"oferta_maxima": 9140.0,
+"oferta_minima": 9140.0,
+"ofertas": 1,
+"pyme": true,
+"resultado": "formalizado"
+},
+{
+"fecha": "2026-08-18",
+"ganador": "RATS ARTS PALACE S.L.",
+"ganador_empresa": true,
+"importe_con_iva": 8984.25,
+"importe_sin_iva": 7425.0,
+"lote": "2",
+"oferta_maxima": 7425.0,
+"oferta_minima": 7425.0,
+"ofertas": 1,
+"pyme": true,
+"resultado": "formalizado"
+}
+],
+"titulo": "El objeto del presente contrato mixto consiste en el suministro de la figura del raspajo y material pirotecnico junto a un servicio de organizacion de un espectáculo musical con fuegos artificiales con motivo de las Fiestas Patronales 2026.",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=85NnlIsj7jZQFSeKCRun4Q%3D%3D",
+"valor_estimado": 17500.0,
+"vista": "2026-12-14"
+},
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20139596": {
 "actualizado": "2026-09-30T07:53:28.253+02:00",
 "cpv": [
@@ -86419,13 +86964,13 @@
 "vista": "2026-11-12"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20276518": {
-"actualizado": "2026-11-09T14:55:41.814+01:00",
+"actualizado": "2026-12-11T14:07:50.467+01:00",
 "cpv": [
 "79952000",
 "79952100",
 "79954000"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "SC 104/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20276518",
@@ -86450,7 +86995,7 @@
 "oferta_minima": 425000.0,
 "ofertas": 1,
 "pyme": true,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Servicio de gestión integral, diseño, producción, organización, coordinación y ejecución de las cabalgatas de Navidad y Carnaval 2027 y 2028 de San Fernando.",
@@ -87006,6 +87551,82 @@
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=PB0vkSRyN2%2FXOjazN1Dw9Q%3D%3D",
 "valor_estimado": 24429.27,
 "vista": "2026-10-16"
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20287783": {
+"actualizado": "2026-12-11T13:54:08.403+01:00",
+"cpv": [
+"34200000"
+],
+"estado": "RES",
+"expediente": "2026/C004/000024",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20287783",
+"motivo": "palabra «cabalgata»",
+"municipio": "Lugo",
+"nuts": "ES112",
+"organo": "Junta de Gobierno del Ayuntamiento de Lugo",
+"presupuesto_con_iva": 63313.25,
+"presupuesto_sin_iva": 52325.0,
+"procedimiento": "Abierto simplificado",
+"provincia": "Lugo",
+"publicada": "2026-08-11",
+"resultados": [
+{
+"fecha": "2026-12-07",
+"ganador": "LA FIESTA ESCENICA SLU",
+"ganador_empresa": true,
+"importe_con_iva": 53240.0,
+"importe_sin_iva": 44000.0,
+"lote": null,
+"oferta_maxima": null,
+"oferta_minima": null,
+"ofertas": 3,
+"pyme": true,
+"resultado": "formalizado"
+}
+],
+"titulo": "Contratacion da subministracion de catro carrozas en rexime de aluguer para a cabalgata de Reis 2027",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=sT9B1MbFV%2F47u6%2B%2FR7DUoA%3D%3D",
+"valor_estimado": 52325.0,
+"vista": "2026-12-14"
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20287785": {
+"actualizado": "2026-12-11T13:44:34.644+01:00",
+"cpv": [
+"79956000"
+],
+"estado": "ADJ",
+"expediente": "2026/00017088Z",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20287785",
+"motivo": "CPV 79956000",
+"municipio": "Vila-Real",
+"nuts": "ES522",
+"organo": "Alcaldia del Ayuntamiento de Vila-real",
+"presupuesto_con_iva": 119992.63,
+"presupuesto_sin_iva": 99167.46,
+"procedimiento": "Abierto",
+"provincia": "Castellón/Castelló",
+"publicada": "2026-08-11",
+"resultados": [
+{
+"fecha": "2026-12-11",
+"ganador": "ESPECTACULOS AMB PRODUCCIONES, S.L.",
+"ganador_empresa": true,
+"importe_con_iva": 0.0,
+"importe_sin_iva": 0.0,
+"lote": null,
+"oferta_maxima": null,
+"oferta_minima": null,
+"ofertas": 3,
+"pyme": true,
+"resultado": "adjudicado"
+}
+],
+"titulo": "Contratar los servicios para la organización y gestión de la \"FIRA DE NADAL\" para el año 2026-2027",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Yu%2Bqlz9LLl65HQrHoP3G5A%3D%3D",
+"valor_estimado": 99167.46,
+"vista": "2026-12-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20287793": {
 "actualizado": "2026-10-09T14:00:53.932+02:00",
@@ -89836,6 +90457,45 @@
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=b7t3dOI2AxrLIx6q1oPaMg%3D%3D",
 "valor_estimado": 2400.0,
 "vista": "2026-10-14"
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20317184": {
+"actualizado": "2026-12-11T13:19:36.467+01:00",
+"cpv": [
+"92000000",
+"92312100"
+],
+"estado": "ADJ",
+"expediente": "2026/0075",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20317184",
+"motivo": "CPV 92000000",
+"municipio": "Leganés",
+"nuts": "ES300",
+"organo": "Junta de Gobierno del Ayuntamiento de Leganés",
+"presupuesto_con_iva": 274000.0,
+"presupuesto_sin_iva": 226446.28,
+"procedimiento": "Abierto",
+"provincia": null,
+"publicada": "2026-08-19",
+"resultados": [
+{
+"fecha": "2026-12-09",
+"ganador": "IKEBANA ANIMACION Y OCIO SL",
+"ganador_empresa": true,
+"importe_con_iva": 234546.4,
+"importe_sin_iva": 193840.0,
+"lote": null,
+"oferta_maxima": null,
+"oferta_minima": null,
+"ofertas": 4,
+"pyme": false,
+"resultado": "adjudicado"
+}
+],
+"titulo": "Realización de actuaciones artísticas para El Programa de Lunas del Egaleo",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=1WKijqObXrw4NavIWzMcHA%3D%3D",
+"valor_estimado": 566115.7,
+"vista": "2026-12-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20317198": {
 "actualizado": "2026-11-04T12:21:46.434+01:00",
@@ -100546,6 +101206,44 @@
 "valor_estimado": 159814.73,
 "vista": "2026-10-19"
 },
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20435059": {
+"actualizado": "2026-12-11T14:11:31.752+01:00",
+"cpv": [
+"34220000"
+],
+"estado": "ADJ",
+"expediente": "SU 355/26",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20435059",
+"motivo": "palabra «cabalgata»",
+"municipio": "Marbella",
+"nuts": "ES617",
+"organo": "Junta de Gobierno del Ayuntamiento de Marbella",
+"presupuesto_con_iva": 120998.79,
+"presupuesto_sin_iva": 99999.0,
+"procedimiento": "Abierto",
+"provincia": "Málaga",
+"publicada": "2026-09-16",
+"resultados": [
+{
+"fecha": "2026-12-11",
+"ganador": "PLANNING ORGANIZACION DE PROYECTOS, S.L.",
+"ganador_empresa": true,
+"importe_con_iva": 119790.0,
+"importe_sin_iva": 99000.0,
+"lote": null,
+"oferta_maxima": 99000.0,
+"oferta_minima": 99000.0,
+"ofertas": 1,
+"pyme": true,
+"resultado": "adjudicado"
+}
+],
+"titulo": "Contratación del Suministro en Régimen de Arrendamiento, de las Carrozas y Equipos de Sonido para la Cabalgata de Reyes Magos de Marbella y San Pedro Alcántara 2026-2027",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=b83PY26CLNBrhBlEHQFSKA%3D%3D",
+"valor_estimado": 99999.0,
+"vista": "2026-12-14"
+},
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20435097": {
 "actualizado": "2026-11-26T10:35:49.271+01:00",
 "cpv": [
@@ -103627,7 +104325,7 @@
 "vista": "2026-11-19"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20480619": {
-"actualizado": "2026-11-16T17:04:47.038+01:00",
+"actualizado": "2026-12-11T09:46:21.201+01:00",
 "cpv": [
 "32320000",
 "51310000",
@@ -103638,7 +104336,7 @@
 "32300000",
 "92360000"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "CMAYOR/2026/SPTD0/0025",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20480619",
@@ -103663,7 +104361,7 @@
 "oferta_minima": 196000.0,
 "ofertas": 1,
 "pyme": true,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Suministro mediante arrendamiento, montaje, operación y desmontaje de los sistemas de iluminación espectacular, sonido, efectos especiales e imagen (pantallas) del ocean live park para la celebración de Alicante 2027 Puerto de salida de la Vuelta al Mundo a Vela. The Ocean Race",
@@ -104081,6 +104779,44 @@
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=GhTjg7YD3bWS81gZFETWmA%3D%3D",
 "valor_estimado": 150166.76,
 "vista": "2026-10-14"
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20480797": {
+"actualizado": "2026-12-11T17:49:35.778+01:00",
+"cpv": [
+"92312000"
+],
+"estado": "RES",
+"expediente": "2026/000662-PeN",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20480797",
+"motivo": "CPV 92312000",
+"municipio": "Sevilla",
+"nuts": "ES618",
+"organo": "Presidencia de la Diputación Provincial de Sevilla",
+"presupuesto_con_iva": 21450.0,
+"presupuesto_sin_iva": 19500.0,
+"procedimiento": "Negociado sin publicidad",
+"provincia": null,
+"publicada": "2026-09-18",
+"resultados": [
+{
+"fecha": "2026-09-18",
+"ganador": "persona física",
+"ganador_empresa": false,
+"importe_con_iva": 21450.0,
+"importe_sin_iva": 19500.0,
+"lote": null,
+"oferta_maxima": null,
+"oferta_minima": null,
+"ofertas": 1,
+"pyme": false,
+"resultado": "adjudicado"
+}
+],
+"titulo": "Una intervención artística de pintura mural a cargo de la artista Johanna María Failer para el proyecto de Arte Urbano (PLAZES 2026).",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=8K31HPT4kK67JOCXkOhcDg%3D%3D",
+"valor_estimado": 19500.0,
+"vista": "2026-12-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20480821": {
 "actualizado": "2026-10-14T10:53:00.121+02:00",
@@ -110309,7 +111045,7 @@
 "vista": "2026-11-06"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20571474": {
-"actualizado": "2026-11-19T21:56:14.813+01:00",
+"actualizado": "2026-12-12T20:24:44.393+01:00",
 "cpv": [
 "44210000",
 "50340000",
@@ -110320,7 +111056,7 @@
 "45223800",
 "32322000"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "2026-020640",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20571474",
@@ -110345,7 +111081,7 @@
 "oferta_minima": null,
 "ofertas": 3,
 "pyme": false,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Contratación mixta del suministro y los servicios necesarios para la implantación y funcionamiento integral de un domo temporal tematizado con motivo de la campaña de Navidad 2026-2027",
@@ -112419,7 +113155,7 @@
 "vista": "2026-11-02"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20573016": {
-"actualizado": "2026-12-03T09:40:34.712+01:00",
+"actualizado": "2026-12-11T09:19:44.440+01:00",
 "cpv": [
 "92000000",
 "55410000",
@@ -112450,7 +113186,7 @@
 "oferta_minima": 6650.0,
 "ofertas": 2,
 "pyme": true,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 },
 {
 "fecha": "2026-11-25",
@@ -113197,11 +113933,11 @@
 "vista": "2026-10-15"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20585931": {
-"actualizado": "2026-12-10T14:32:32.050+01:00",
+"actualizado": "2026-12-11T10:07:39.826+01:00",
 "cpv": [
 "92000000"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "32433/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20585931",
@@ -113226,7 +113962,7 @@
 "oferta_minima": null,
 "ofertas": 2,
 "pyme": true,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Contrato de servicios de residencias flamencas infantiles",
@@ -119043,7 +119779,7 @@
 "vista": "2026-11-04"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20611662": {
-"actualizado": "2026-12-09T10:57:10.993+01:00",
+"actualizado": "2026-12-11T12:05:46.457+01:00",
 "cpv": [
 "79952100",
 "32342410",
@@ -119053,7 +119789,7 @@
 "15842310",
 "60170000"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "SRC/2026/168",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20611662",
@@ -119078,7 +119814,7 @@
 "oferta_minima": null,
 "ofertas": 3,
 "pyme": true,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 },
 {
 "fecha": "2026-12-09",
@@ -119091,7 +119827,7 @@
 "oferta_minima": null,
 "ofertas": 2,
 "pyme": true,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Servicio de organización de la cabalgata de Reyes de Sueca y la recepción oficial de los Reyes Magos",
@@ -120498,6 +121234,46 @@
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=yXco8XqxE7Kzz8fXU2i3eQ%3D%3D",
 "valor_estimado": 2500.0,
 "vista": "2026-11-11"
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20622755": {
+"actualizado": "2026-12-11T13:29:33.838+01:00",
+"cpv": [
+"79950000",
+"79952000",
+"79956000"
+],
+"estado": "ADJ",
+"expediente": "37/26-C BIS",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20622755",
+"motivo": "CPV 79950000",
+"municipio": "Sagunto",
+"nuts": "ES523",
+"organo": "Junta de Gobierno del Ayuntamiento de Sagunto",
+"presupuesto_con_iva": 35023.99,
+"presupuesto_sin_iva": 28945.45,
+"procedimiento": "Abierto simplificado",
+"provincia": "Valencia/València",
+"publicada": "2026-10-05",
+"resultados": [
+{
+"fecha": "2026-12-11",
+"ganador": "persona física",
+"ganador_empresa": false,
+"importe_con_iva": 34969.0,
+"importe_sin_iva": 28900.0,
+"lote": null,
+"oferta_maxima": 28900.0,
+"oferta_minima": 28900.0,
+"ofertas": 1,
+"pyme": false,
+"resultado": "adjudicado"
+}
+],
+"titulo": "Contrato de servicios de coordinación, realización y gestión de mercados navideños durante el periodo de fiestas navideñas 2026-2027",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=lKCnBvY2jvqP%2Bo96UAV7cQ%3D%3D",
+"valor_estimado": 90885.0,
+"vista": "2026-12-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20622762": {
 "actualizado": "2026-10-05T11:50:46.726+02:00",
@@ -122451,6 +123227,48 @@
 "valor_estimado": 49700.0,
 "vista": "2026-11-20"
 },
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20657501": {
+"actualizado": "2026-12-11T12:06:19.285+01:00",
+"cpv": [
+"31200000",
+"51100000",
+"31600000",
+"31500000",
+"09300000"
+],
+"estado": "ADJ",
+"expediente": "18/2026",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20657501",
+"motivo": "palabra «navidad»",
+"municipio": "Álora (Málaga)",
+"nuts": "ES617",
+"organo": "Alcaldía del Ayuntamiento de Álora",
+"presupuesto_con_iva": 67416.36,
+"presupuesto_sin_iva": 55716.0,
+"procedimiento": "Abierto",
+"provincia": "Málaga",
+"publicada": "2026-10-08",
+"resultados": [
+{
+"fecha": "2026-12-11",
+"ganador": "ILUMINACIONES CAMPOS SL",
+"ganador_empresa": true,
+"importe_con_iva": 32488.5,
+"importe_sin_iva": 26850.0,
+"lote": null,
+"oferta_maxima": 26850.0,
+"oferta_minima": 26850.0,
+"ofertas": 1,
+"pyme": true,
+"resultado": "adjudicado"
+}
+],
+"titulo": "El objeto del contrato es el suministro e instalación, mantenimiento y desmontaje del alumbrado de la navidad y carnavales",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=YziW4kis3AWKeVWTb9Scog%3D%3D",
+"valor_estimado": 111432.0,
+"vista": "2026-12-14"
+},
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20657521": {
 "actualizado": "2026-10-08T10:49:46.126+02:00",
 "cpv": [
@@ -123646,7 +124464,7 @@
 "vista": "2026-10-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20657918": {
-"actualizado": "2026-12-07T14:43:45.186+01:00",
+"actualizado": "2026-12-11T09:26:13.140+01:00",
 "cpv": [
 "15842310"
 ],
@@ -126728,6 +127546,45 @@
 "valor_estimado": 43735.0,
 "vista": "2026-12-11"
 },
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20670657": {
+"actualizado": "2026-12-11T14:05:59.014+01:00",
+"cpv": [
+"31527200",
+"45316100"
+],
+"estado": "ADJ",
+"expediente": "2026/C005/000003",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20670657",
+"motivo": "palabra «nadal»",
+"municipio": "A Laracha",
+"nuts": "ES111",
+"organo": "Junta de Gobierno Local del Ayuntamiento de A Laracha",
+"presupuesto_con_iva": 115500.0,
+"presupuesto_sin_iva": 95454.55,
+"procedimiento": "Abierto simplificado",
+"provincia": "A Coruña",
+"publicada": "2026-10-09",
+"resultados": [
+{
+"fecha": "2026-11-20",
+"ganador": "CABLISEÑA SL",
+"ganador_empresa": true,
+"importe_con_iva": 114937.9,
+"importe_sin_iva": 94990.0,
+"lote": null,
+"oferta_maxima": 94990.0,
+"oferta_minima": 94990.0,
+"ofertas": 1,
+"pyme": true,
+"resultado": "adjudicado"
+}
+],
+"titulo": "O obxecto do presente prego é a contratación da iluminación decorativa e demais elementos de iluminación e servizo necesarios para a realización dos actos das festas de entroido e nas festas de nadal no termo municipal de A Laracha.",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=4t%2Fbq2%2BaiY9eKgd8LfVV9g%3D%3D",
+"valor_estimado": 95454.55,
+"vista": "2026-12-14"
+},
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20670659": {
 "actualizado": "2026-12-04T21:09:37.098+01:00",
 "cpv": [
@@ -127182,14 +128039,14 @@
 "vista": "2026-10-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20670901": {
-"actualizado": "2026-12-09T11:18:55.728+01:00",
+"actualizado": "2026-12-11T14:27:05.233+01:00",
 "cpv": [
 "80521000",
 "79952000",
 "63510000",
 "72500000"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "21615/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20670901",
@@ -127227,7 +128084,7 @@
 "oferta_minima": 3312.83,
 "ofertas": 26,
 "pyme": true,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Servicios necesarios para la ejecución del Plan de Formación para los gestores y personal técnico de las RRBB de Canarias en el marco del encargo denominado Oficina Técnica de apoyo a la Red Canaria de Reservas de la Biosfera.",
@@ -129348,12 +130205,12 @@
 "vista": "2026-10-15"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20689380": {
-"actualizado": "2026-12-10T12:38:39.513+01:00",
+"actualizado": "2026-12-11T11:58:26.955+01:00",
 "cpv": [
 "79952000",
 "92331100"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "39014/2026 (051/2026)",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20689380",
@@ -129391,7 +130248,7 @@
 "oferta_minima": 30895.0,
 "ofertas": 1,
 "pyme": true,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Dinamización turística del Casco Histórico del Sardina del Sur y Zona Comercial Abierta",
@@ -133762,6 +134619,45 @@
 "valor_estimado": 82644.63,
 "vista": "2026-12-01"
 },
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20705451": {
+"actualizado": "2026-12-11T11:17:40.363+01:00",
+"cpv": [
+"79952000",
+"79954000"
+],
+"estado": "ADJ",
+"expediente": "04101/2026/144-SER",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20705451",
+"motivo": "CPV 79952000",
+"municipio": "València",
+"nuts": "ES523",
+"organo": "Concejalía Delegada de Contratación del Ajuntament de València",
+"presupuesto_con_iva": 76945.11,
+"presupuesto_sin_iva": 63591.0,
+"procedimiento": "Abierto simplificado",
+"provincia": "Valencia/València",
+"publicada": "2026-10-16",
+"resultados": [
+{
+"fecha": "2026-12-10",
+"ganador": "PRODUCCIONES Y ESPECTACULOS TS, S.L.U",
+"ganador_empresa": true,
+"importe_con_iva": 64633.36,
+"importe_sin_iva": 53416.0,
+"lote": null,
+"oferta_maxima": 62491.0,
+"oferta_minima": 46739.38,
+"ofertas": 4,
+"pyme": true,
+"resultado": "adjudicado"
+}
+],
+"titulo": "Servicio de instalación, montaje, mantenimiento, asistencia técnica y desmontaje de equipamientos de infraestructuras y otros servicios complementarios con ocasión de la fiesta de Fin de Año 2026 en la plaza del Ayuntamiento de la ciudad de València",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=J1kQWC2mUJPECtSnloz%2BZQ%3D%3D",
+"valor_estimado": 63591.0,
+"vista": "2026-12-14"
+},
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20705462": {
 "actualizado": "2026-12-07T14:04:25.328+01:00",
 "cpv": [
@@ -134195,11 +135091,11 @@
 "vista": "2026-10-19"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20705635": {
-"actualizado": "2026-10-16T13:04:03.115+02:00",
+"actualizado": "2026-12-11T13:50:10.986+01:00",
 "cpv": [
 "32342100"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "2026/AR40U/00002902E",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20705635",
@@ -134423,6 +135319,44 @@
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=iNtm%2FREb2JMl5NjlNci%2BtA%3D%3D",
 "valor_estimado": 100000.0,
 "vista": "2026-10-19"
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20705749": {
+"actualizado": "2026-12-11T11:24:50.589+01:00",
+"cpv": [
+"79952100"
+],
+"estado": "ADJ",
+"expediente": "04101/2026/221-SER",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20705749",
+"motivo": "CPV 79952100",
+"municipio": "València",
+"nuts": "ES523",
+"organo": "Concejalía Delegada de Contratación del Ajuntament de València",
+"presupuesto_con_iva": 90275.68,
+"presupuesto_sin_iva": 74608.0,
+"procedimiento": "Abierto simplificado",
+"provincia": "Valencia/València",
+"publicada": "2026-10-16",
+"resultados": [
+{
+"fecha": "2026-12-10",
+"ganador": "persona física",
+"ganador_empresa": false,
+"importe_con_iva": 59766.74,
+"importe_sin_iva": 49394.0,
+"lote": null,
+"oferta_maxima": 74500.0,
+"oferta_minima": 46390.0,
+"ofertas": 5,
+"pyme": true,
+"resultado": "adjudicado"
+}
+],
+"titulo": "Servicios de montaje, instalación, mantenimiento, asistencia técnica y desmontaje de infraestructuras de ornamentación, iluminación, sonido, audiovisuales y servicios complementarios con el despliegue técnico y humano necesario para los actos programados con motivo de la cabalgata de reyes 2027",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=sTFnRfpVp6aTylGzYmBF9Q%3D%3D",
+"valor_estimado": 74608.0,
+"vista": "2026-12-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20705798": {
 "actualizado": "2026-10-16T11:24:54.664+02:00",
@@ -139840,6 +140774,44 @@
 "valor_estimado": 139957.71,
 "vista": "2026-11-20"
 },
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20757375": {
+"actualizado": "2026-12-11T12:41:25.238+01:00",
+"cpv": [
+"34991000"
+],
+"estado": "RES",
+"expediente": "C.SU.6/26",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20757375",
+"motivo": "palabra «navidad»",
+"municipio": "Yecla (Murcia)",
+"nuts": "ES620",
+"organo": "Junta de Gobierno del Ayuntamiento de Yecla",
+"presupuesto_con_iva": 119777.9,
+"presupuesto_sin_iva": 98990.0,
+"procedimiento": "Abierto simplificado",
+"provincia": "Murcia",
+"publicada": "2026-10-22",
+"resultados": [
+{
+"fecha": "2026-11-10",
+"ganador": "INVEMAT LEVANTE SL",
+"ganador_empresa": true,
+"importe_con_iva": 119777.3,
+"importe_sin_iva": 98989.5,
+"lote": null,
+"oferta_maxima": 98989.5,
+"oferta_minima": 98989.5,
+"ofertas": 1,
+"pyme": true,
+"resultado": "formalizado"
+}
+],
+"titulo": "Contrato de Suministro e Instalación de alumbrado ornamental para las Fiestas Patronales de la Virgen y Fiestas de Navidad y Reyes de Yecla y Raspay (diciembre 2026 y enero 2027)",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=vyMHPYQpwv19PLkba5eRog%3D%3D",
+"valor_estimado": 98990.0,
+"vista": "2026-12-14"
+},
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20757389": {
 "actualizado": "2026-10-22T14:31:16.110+02:00",
 "cpv": [
@@ -140780,11 +141752,11 @@
 "vista": "2026-10-23"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20757872": {
-"actualizado": "2026-12-10T10:48:08.702+01:00",
+"actualizado": "2026-12-11T08:11:34.181+01:00",
 "cpv": [
 "45211360"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "01/OBR/2026 Mengabril",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20757872",
@@ -140809,7 +141781,7 @@
 "oferta_minima": 102577.75,
 "ofertas": 1,
 "pyme": false,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Construcción techado para verbena en Avda. Constitución nº 10. Plan Avanzamos Diputación de Badajoz",
@@ -141061,6 +142033,72 @@
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=FhvOb9DUKTNrhBlEHQFSKA%3D%3D",
 "valor_estimado": 90722.86,
 "vista": "2026-11-16"
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20767311": {
+"actualizado": "2026-12-11T10:37:54.771+01:00",
+"cpv": [
+"92000000",
+"85311300",
+"85320000"
+],
+"estado": "RES",
+"expediente": "6516/2026",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20767311",
+"motivo": "CPV 92000000",
+"municipio": "Puerto Lumbreras",
+"nuts": "ES620",
+"organo": "Alcaldía del Ayuntamiento de Puerto Lumbreras",
+"presupuesto_con_iva": 37800.0,
+"presupuesto_sin_iva": 33413.22,
+"procedimiento": "Abierto simplificado",
+"provincia": "Murcia",
+"publicada": "2026-10-23",
+"resultados": [
+{
+"fecha": "2026-12-04",
+"ganador": "INICIATIVAS LOCALES S.L.",
+"ganador_empresa": true,
+"importe_con_iva": 10406.0,
+"importe_sin_iva": 8600.0,
+"lote": "1",
+"oferta_maxima": 10500.0,
+"oferta_minima": 8504.13,
+"ofertas": 3,
+"pyme": true,
+"resultado": "formalizado"
+},
+{
+"fecha": "2026-12-04",
+"ganador": "Iniciativas El Gigante, Sociedad Limitada",
+"ganador_empresa": true,
+"importe_con_iva": 11960.0,
+"importe_sin_iva": 10872.73,
+"lote": "2",
+"oferta_maxima": 11007.5,
+"oferta_minima": 10872.73,
+"ofertas": 2,
+"pyme": true,
+"resultado": "formalizado"
+},
+{
+"fecha": "2026-12-04",
+"ganador": "INICIATIVAS LOCALES S.L.",
+"ganador_empresa": true,
+"importe_con_iva": 12078.69,
+"importe_sin_iva": 10980.63,
+"lote": "3",
+"oferta_maxima": 11236.36,
+"oferta_minima": 10980.63,
+"ofertas": 2,
+"pyme": true,
+"resultado": "formalizado"
+}
+],
+"titulo": "Contrato de Servicios, por lotes, de prestación de actividades que conforman el Plan de Desarrollo Gitano 2026 \"Raíces, Futuro y Convivencia\" del Ayuntamiento De Puerto Lumbreras, proced. abierto simplificado.",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=vHjyMOwLdN%2FgL1BHd3qjQA%3D%3D",
+"valor_estimado": 33413.22,
+"vista": "2026-12-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20767325": {
 "actualizado": "2026-10-23T15:24:10.816+02:00",
@@ -141574,6 +142612,44 @@
 "valor_estimado": 14750.0,
 "vista": "2026-10-26"
 },
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20767528": {
+"actualizado": "2026-12-11T13:45:19.634+01:00",
+"cpv": [
+"92312000"
+],
+"estado": "ADJ",
+"expediente": "2026/D15000/006-313/00001",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20767528",
+"motivo": "CPV 92312000",
+"municipio": "Almería",
+"nuts": "ES611",
+"organo": "Junta de Gobierno de la Diputación Provincial de Almería",
+"presupuesto_con_iva": 9000.0,
+"presupuesto_sin_iva": 7438.02,
+"procedimiento": "Abierto simplificado",
+"provincia": "Almería",
+"publicada": "2026-10-23",
+"resultados": [
+{
+"fecha": "2026-12-09",
+"ganador": "Asociación de Belenistas de Almería Maestro Antonio Miras Belmonte",
+"ganador_empresa": true,
+"importe_con_iva": 9000.0,
+"importe_sin_iva": 7438.02,
+"lote": null,
+"oferta_maxima": null,
+"oferta_minima": null,
+"ofertas": 1,
+"pyme": false,
+"resultado": "adjudicado"
+}
+],
+"titulo": "contratación de la instalación, exposición y retirada del tradicional belén de navidad en el patio de luces de la diputación de almería, mediante procedimiento abierto simplificado con varios criterios de adjudicación",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=y8%2BdhGzPRJ%2BKeVWTb9Scog%3D%3D",
+"valor_estimado": 29752.08,
+"vista": "2026-12-14"
+},
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20767560": {
 "actualizado": "2026-10-23T13:01:34.972+02:00",
 "cpv": [
@@ -142037,13 +143113,13 @@
 "vista": "2026-10-26"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20767749": {
-"actualizado": "2026-11-20T20:03:35.791+01:00",
+"actualizado": "2026-12-11T11:00:59.449+01:00",
 "cpv": [
 "92331210",
 "92000000",
 "79342200"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "56/2026-Servicios",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20767749",
@@ -142068,7 +143144,7 @@
 "oferta_minima": null,
 "ofertas": 1,
 "pyme": true,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Planificación, organización, coordinación, dinamización, producción y ejecución del programa \"ConViveFest\", promovido conjuntamente por la Concejalía de Servicios Sociales y la Concejalía de Turismo del Ilustre Ayuntamiento de la Villa de San Bartolomé de Tirajana...Ver apartado A del Anexo I",
@@ -144762,6 +145838,46 @@
 "valor_estimado": 30000.0,
 "vista": "2026-12-01"
 },
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20797902": {
+"actualizado": "2026-12-11T11:57:36.963+01:00",
+"cpv": [
+"34928200",
+"63100000",
+"34928310"
+],
+"estado": "ADJ",
+"expediente": "2026 CONT-00043",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20797902",
+"motivo": "palabra «cabalgata»",
+"municipio": "Alhaurín de la Torre",
+"nuts": "ES617",
+"organo": "Alcaldía del Ayuntamiento de Alhaurín de la Torre",
+"presupuesto_con_iva": 28556.0,
+"presupuesto_sin_iva": 23600.0,
+"procedimiento": "Abierto simplificado",
+"provincia": "Málaga",
+"publicada": "2026-10-28",
+"resultados": [
+{
+"fecha": "2026-12-11",
+"ganador": "DEPORTE INTERNACIONAL, S.A.",
+"ganador_empresa": true,
+"importe_con_iva": 27152.4,
+"importe_sin_iva": 22440.0,
+"lote": null,
+"oferta_maxima": 23200.0,
+"oferta_minima": 22440.0,
+"ofertas": 2,
+"pyme": true,
+"resultado": "adjudicado"
+}
+],
+"titulo": "Contrato mixto de suministros y servicios de vallas de seguridad para la cabalgata de Reyes 2027",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=MSZlD8J1TcXCfVQHDepjGQ%3D%3D",
+"valor_estimado": 23600.0,
+"vista": "2026-12-14"
+},
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20797910": {
 "actualizado": "2026-10-28T14:02:50.762+01:00",
 "cpv": [
@@ -145757,11 +146873,11 @@
 "vista": "2026-12-01"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20806534": {
-"actualizado": "2026-11-27T08:14:18.362+01:00",
+"actualizado": "2026-12-11T09:25:39.252+01:00",
 "cpv": [
 "60170000"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "CON-4763",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20806534",
@@ -145776,17 +146892,17 @@
 "publicada": "2026-10-29",
 "resultados": [
 {
-"fecha": "2026-11-26",
-"ganador": "diverpistas 2019, s.l",
-"ganador_empresa": true,
-"importe_con_iva": 16926.69,
-"importe_sin_iva": 13989.0,
+"fecha": "2026-11-11",
+"ganador": null,
+"ganador_empresa": null,
+"importe_con_iva": null,
+"importe_sin_iva": null,
 "lote": null,
 "oferta_maxima": 13989.0,
 "oferta_minima": 11898.5,
 "ofertas": 2,
-"pyme": true,
-"resultado": "adjudicado"
+"pyme": false,
+"resultado": "desierto"
 }
 ],
 "titulo": "Servicio de alquiler de tren turístico navideño con conductor, monitor y decoración para las Fiestas de Navidad y Reyes Magos 2026/2027.",
@@ -146066,6 +147182,46 @@
 "valor_estimado": 34500.0,
 "vista": "2026-12-11"
 },
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20806789": {
+"actualizado": "2026-12-11T09:18:21.762+01:00",
+"cpv": [
+"79952000",
+"79952100",
+"79956000"
+],
+"estado": "ADJ",
+"expediente": "9488/2026",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20806789",
+"motivo": "CPV 79952000",
+"municipio": "El Campello",
+"nuts": "ES521",
+"organo": "Alcaldía del Ayuntamiento de El Campello",
+"presupuesto_con_iva": 40000.0,
+"presupuesto_sin_iva": 33057.85,
+"procedimiento": "Abierto simplificado",
+"provincia": "Alicante/Alacant",
+"publicada": "2026-10-29",
+"resultados": [
+{
+"fecha": "2026-12-10",
+"ganador": "ANIMACIONES CELA SL",
+"ganador_empresa": true,
+"importe_con_iva": 36784.0,
+"importe_sin_iva": 30400.0,
+"lote": null,
+"oferta_maxima": 30400.0,
+"oferta_minima": 30400.0,
+"ofertas": 1,
+"pyme": true,
+"resultado": "adjudicado"
+}
+],
+"titulo": "Contrato de servicio de animación de la casita de Papá Noel y la Aldea Navideña en El Campello.",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=sh1HKDeth4BVq4S9zvaQpQ%3D%3D",
+"valor_estimado": 66115.7,
+"vista": "2026-12-14"
+},
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20806801": {
 "actualizado": "2026-11-23T08:02:03.304+01:00",
 "cpv": [
@@ -146104,6 +147260,44 @@
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ly56uZ5geON6nTs9LZ9RhQ%3D%3D",
 "valor_estimado": 24395.0,
 "vista": "2026-11-24"
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20806829": {
+"actualizado": "2026-12-11T11:22:18.256+01:00",
+"cpv": [
+"92000000"
+],
+"estado": "RES",
+"expediente": "04101/2026/165-SER",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20806829",
+"motivo": "CPV 92000000",
+"municipio": "València",
+"nuts": "ES523",
+"organo": "Concejalía Delegada de Contratación del Ajuntament de València",
+"presupuesto_con_iva": 54389.5,
+"presupuesto_sin_iva": 44950.0,
+"procedimiento": "Abierto simplificado",
+"provincia": "Valencia/València",
+"publicada": "2026-10-29",
+"resultados": [
+{
+"fecha": "2026-12-10",
+"ganador": "ESPECTACULOS Y PRODUCCIONES ARTISTICAS MAS, S.L.",
+"ganador_empresa": true,
+"importe_con_iva": 39446.0,
+"importe_sin_iva": 32600.0,
+"lote": null,
+"oferta_maxima": 43000.0,
+"oferta_minima": 32600.0,
+"ofertas": 5,
+"pyme": true,
+"resultado": "formalizado"
+}
+],
+"titulo": "Servicios de diseño, alquiler, transporte, montaje, decoración, personal y desmontaje de estand en varios puntos de la ciudad de València de el paje real con motivo de la campaña de navidad 2026-2027.",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=wxpi5hr1X1o7u6%2B%2FR7DUoA%3D%3D",
+"valor_estimado": 44950.0,
+"vista": "2026-12-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20806862": {
 "actualizado": "2026-12-04T10:36:29.604+01:00",
@@ -146637,6 +147831,72 @@
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=CokbBYYPV08mMOlAXxDEjw%3D%3D",
 "valor_estimado": 59942.4,
 "vista": "2026-12-11"
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20815603": {
+"actualizado": "2026-12-11T11:16:54.422+01:00",
+"cpv": [
+"79952000",
+"79952100",
+"79954000"
+],
+"estado": "ADJ",
+"expediente": "2026000230/AYTO/SERV/ABR_SP_SMPL",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20815603",
+"motivo": "CPV 79952000",
+"municipio": "Málaga",
+"nuts": "ES617",
+"organo": "Concejalía Delegada de la Presidencia de la Junta Municipal del Distrito nº 2, Este del Ayuntamiento de Málaga",
+"presupuesto_con_iva": 65220.72,
+"presupuesto_sin_iva": 53901.42,
+"procedimiento": "Abierto simplificado",
+"provincia": "Málaga",
+"publicada": "2026-10-30",
+"resultados": [
+{
+"fecha": "2026-12-10",
+"ganador": "BRINCOLANDIA IBERIA SL",
+"ganador_empresa": true,
+"importe_con_iva": 22638.28,
+"importe_sin_iva": 18709.32,
+"lote": "1",
+"oferta_maxima": 18709.32,
+"oferta_minima": 0.0,
+"ofertas": 1,
+"pyme": true,
+"resultado": "adjudicado"
+},
+{
+"fecha": "2026-12-10",
+"ganador": "BRINCOLANDIA IBERIA SL",
+"ganador_empresa": true,
+"importe_con_iva": 14693.64,
+"importe_sin_iva": 12143.5,
+"lote": "2",
+"oferta_maxima": 12143.5,
+"oferta_minima": 0.0,
+"ofertas": 2,
+"pyme": true,
+"resultado": "adjudicado"
+},
+{
+"fecha": "2026-12-10",
+"ganador": "BRINCOLANDIA IBERIA SL",
+"ganador_empresa": true,
+"importe_con_iva": 15822.98,
+"importe_sin_iva": 13076.84,
+"lote": "3",
+"oferta_maxima": 13076.84,
+"oferta_minima": 0.0,
+"ofertas": 1,
+"pyme": true,
+"resultado": "adjudicado"
+}
+],
+"titulo": "Contratación de Agencia de Espectáculos para el desarrollo y dinamización de las Fiestas Infantiles y Actividades incluidas en el programa de Navidad 2026/2027",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=r9CqQI5a0%2B8%2B1TMyIiZmzw%3D%3D",
+"valor_estimado": 53901.42,
+"vista": "2026-12-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20815626": {
 "actualizado": "2026-10-31T15:56:36.013+01:00",
@@ -147971,6 +149231,58 @@
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Eho60Fo0fTYwYTJJ03sHog%3D%3D",
 "valor_estimado": 372712.0,
 "vista": "2026-11-23"
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20816138": {
+"actualizado": "2026-12-11T14:35:17.975+01:00",
+"cpv": [
+"60182000",
+"63100000"
+],
+"estado": "RES",
+"expediente": "CONTR-2026000096",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20816138",
+"motivo": "palabra «cabalgata»",
+"municipio": "Fuengirola",
+"nuts": "ES617",
+"organo": "Junta de Gobierno del Ayuntamiento de Fuengirola",
+"presupuesto_con_iva": 57076.97,
+"presupuesto_sin_iva": 47171.05,
+"procedimiento": "Abierto simplificado",
+"provincia": "Málaga",
+"publicada": "2026-10-30",
+"resultados": [
+{
+"fecha": "2026-12-11",
+"ganador": null,
+"ganador_empresa": null,
+"importe_con_iva": null,
+"importe_sin_iva": null,
+"lote": "1",
+"oferta_maxima": 37813.91,
+"oferta_minima": 37813.91,
+"ofertas": 1,
+"pyme": false,
+"resultado": "desierto"
+},
+{
+"fecha": "2026-12-11",
+"ganador": null,
+"ganador_empresa": null,
+"importe_con_iva": null,
+"importe_sin_iva": null,
+"lote": "2",
+"oferta_maxima": 6791.13,
+"oferta_minima": 6791.13,
+"ofertas": 1,
+"pyme": false,
+"resultado": "desierto"
+}
+],
+"titulo": "Servicio de alquiler de tractores con conductor y de labores relacionadas con la carga de caramelos para la Cabalgata de Reyes Magos de Fuengirola",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=f4Gnd0LHJ9ZQFSeKCRun4Q%3D%3D",
+"valor_estimado": 94342.1,
+"vista": "2026-12-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20816174": {
 "actualizado": "2026-11-30T08:05:51.259+01:00",
@@ -149677,6 +150989,59 @@
 "valor_estimado": 43200.0,
 "vista": "2026-11-04"
 },
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20828272": {
+"actualizado": "2026-12-11T10:43:49.297+01:00",
+"cpv": [
+"34223000",
+"45223800",
+"39298900"
+],
+"estado": "ADJ",
+"expediente": "C.SU.7/26",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20828272",
+"motivo": "palabra «reyes magos»",
+"municipio": "Yecla (Murcia)",
+"nuts": "ES620",
+"organo": "Junta de Gobierno del Ayuntamiento de Yecla",
+"presupuesto_con_iva": 39869.5,
+"presupuesto_sin_iva": 32950.0,
+"procedimiento": "Abierto simplificado",
+"provincia": "Murcia",
+"publicada": "2026-11-03",
+"resultados": [
+{
+"fecha": "2026-12-01",
+"ganador": "persona física",
+"ganador_empresa": false,
+"importe_con_iva": 20509.5,
+"importe_sin_iva": 16950.0,
+"lote": "1",
+"oferta_maxima": 16950.0,
+"oferta_minima": 16950.0,
+"ofertas": 1,
+"pyme": false,
+"resultado": "adjudicado"
+},
+{
+"fecha": "2026-12-01",
+"ganador": "persona física",
+"ganador_empresa": false,
+"importe_con_iva": 16940.0,
+"importe_sin_iva": 14000.0,
+"lote": "2",
+"oferta_maxima": 14000.0,
+"oferta_minima": 14000.0,
+"ofertas": 1,
+"pyme": true,
+"resultado": "adjudicado"
+}
+],
+"titulo": "Contrato de suministro e instalación, en régimen de alquiler de la infraestructura necesaria para las Fiestas de Reyes Magos 2027",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=IX8rqJ36IN04NavIWzMcHA%3D%3D",
+"valor_estimado": 32950.0,
+"vista": "2026-12-14"
+},
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20828297": {
 "actualizado": "2026-11-27T09:22:43.294+01:00",
 "cpv": [
@@ -150493,11 +151858,11 @@
 "vista": "2026-11-05"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20836404": {
-"actualizado": "2026-12-04T10:54:51.090+01:00",
+"actualizado": "2026-12-11T10:52:08.939+01:00",
 "cpv": [
 "31527200"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "G0050/5710/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20836404",
@@ -150522,7 +151887,7 @@
 "oferta_minima": 50000.0,
 "ofertas": 1,
 "pyme": true,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Contrato de suministro mediante arrendamiento, instalación, mantenimiento y desmontaje del alumbrado ornamental de navidad 2026-2027 en El Casar, Guadalajara.",
@@ -150648,7 +152013,7 @@
 "vista": "2026-12-11"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20836441": {
-"actualizado": "2026-12-10T15:35:53.290+01:00",
+"actualizado": "2026-12-11T09:12:50.762+01:00",
 "cpv": [
 "79950000",
 "79952000",
@@ -151279,6 +152644,44 @@
 "valor_estimado": 79968.0,
 "vista": "2026-11-27"
 },
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20836834": {
+"actualizado": "2026-12-11T12:39:58.157+01:00",
+"cpv": [
+"79952100"
+],
+"estado": "RES",
+"expediente": "9753/2026",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20836834",
+"motivo": "CPV 79952100",
+"municipio": "Vinarós",
+"nuts": "ES52",
+"organo": "Junta de Gobierno del Ayuntamiento de Vinarós",
+"presupuesto_con_iva": 114345.0,
+"presupuesto_sin_iva": 94500.0,
+"procedimiento": "Abierto",
+"provincia": "Comunitat Valenciana",
+"publicada": "2026-11-04",
+"resultados": [
+{
+"fecha": "2026-12-01",
+"ganador": "GRUPO MAESTRAT CARPAS ESPECTACULOS Y EVENTOS SL",
+"ganador_empresa": true,
+"importe_con_iva": 113218.49,
+"importe_sin_iva": 93569.0,
+"lote": null,
+"oferta_maxima": 93569.0,
+"oferta_minima": 0.0,
+"ofertas": 2,
+"pyme": true,
+"resultado": "formalizado"
+}
+],
+"titulo": "Contratación del Servicio Integral de Organización, Producción y Ejecución de la Campaña Comercial de Navidad del Ayuntamiento de Vinaròs.",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=cJWMaXR9UBacTfjQf3USOg%3D%3D",
+"valor_estimado": 94500.0,
+"vista": "2026-12-14"
+},
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20836864": {
 "actualizado": "2026-12-10T10:06:45.055+01:00",
 "cpv": [
@@ -151787,7 +153190,7 @@
 "vista": "2026-11-05"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20837015": {
-"actualizado": "2026-11-30T13:53:21.274+01:00",
+"actualizado": "2026-12-11T14:49:52.994+01:00",
 "cpv": [
 "79953000",
 "32342410",
@@ -151801,7 +153204,7 @@
 "31500000",
 "71317200"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "4422/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20837015",
@@ -151827,6 +153230,19 @@
 "ofertas": 0,
 "pyme": false,
 "resultado": "desierto"
+},
+{
+"fecha": "2026-12-10",
+"ganador": "maraudio canarias s.l.",
+"ganador_empresa": true,
+"importe_con_iva": 17120.0,
+"importe_sin_iva": 16000.0,
+"lote": "2",
+"oferta_maxima": 16000.0,
+"oferta_minima": 16000.0,
+"ofertas": 1,
+"pyme": true,
+"resultado": "formalizado"
 }
 ],
 "titulo": "Organización, Gestión y Producción del encuentro y venta de Artesanía organizado por el Ayuntamiento de Antigua y la Fundación Colectivo Mafasca",
@@ -152932,6 +154348,44 @@
 "valor_estimado": 494091.39,
 "vista": "2026-12-01"
 },
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20846193": {
+"actualizado": "2026-12-11T11:31:22.745+01:00",
+"cpv": [
+"92300000"
+],
+"estado": "ADJ",
+"expediente": "10953/2026",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20846193",
+"motivo": "CPV 92300000",
+"municipio": "Mejorada del Campo (Madrid)",
+"nuts": "ES300",
+"organo": "Junta de Gobierno del Ayuntamiento de Mejorada del Campo",
+"presupuesto_con_iva": 42350.0,
+"presupuesto_sin_iva": 35000.0,
+"procedimiento": "Abierto simplificado",
+"provincia": "Madrid",
+"publicada": "2026-11-05",
+"resultados": [
+{
+"fecha": "2026-12-04",
+"ganador": "AGENCIA DE ESPECTÁCULOS TEMPLO SL",
+"ganador_empresa": true,
+"importe_con_iva": 40528.95,
+"importe_sin_iva": 33495.0,
+"lote": null,
+"oferta_maxima": null,
+"oferta_minima": null,
+"ofertas": 1,
+"pyme": true,
+"resultado": "adjudicado"
+}
+],
+"titulo": "Procedimiento abierto simplificado sumario de tramitación anticipada servicio denominado \"Fiesta infantil de Reyes y Cabalgata de Reyes 2027 de Mejorada del Campo (MADRID)",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=R0cs1Fg1PrzXOjazN1Dw9Q%3D%3D",
+"valor_estimado": 35000.0,
+"vista": "2026-12-14"
+},
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20846204": {
 "actualizado": "2026-11-05T09:49:39.200+01:00",
 "cpv": [
@@ -153412,6 +154866,48 @@
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=IRACoGsqno47%2B9FIQYNjeQ%3D%3D",
 "valor_estimado": 1000.0,
 "vista": "2026-11-09"
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20854000": {
+"actualizado": "2026-12-11T09:23:20.406+01:00",
+"cpv": [
+"79952100",
+"92312000",
+"92130000",
+"79954000",
+"79952000"
+],
+"estado": "ADJ",
+"expediente": "6081/2026",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20854000",
+"motivo": "CPV 79952100",
+"municipio": "Vegas del Genil",
+"nuts": "ES614",
+"organo": "Alcaldía del Ayuntamiento de Vegas del Genil",
+"presupuesto_con_iva": 212234.0,
+"presupuesto_sin_iva": 175400.0,
+"procedimiento": "Abierto",
+"provincia": "Granada",
+"publicada": "2026-11-06",
+"resultados": [
+{
+"fecha": "2026-12-04",
+"ganador": "Ciclica, Servicios Publicitarios, ocio y formación s.l.",
+"ganador_empresa": true,
+"importe_con_iva": 211750.0,
+"importe_sin_iva": 175000.0,
+"lote": null,
+"oferta_maxima": 175000.0,
+"oferta_minima": 175000.0,
+"ofertas": 1,
+"pyme": true,
+"resultado": "adjudicado"
+}
+],
+"titulo": "Organización y gestión de las  actividades y eventos incluidos en la programación de Navidad 2026, realizada por el Ayuntamiento de Vegas del Genil",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=MqQ4U8KAjoM3vLk2DU2Ddg%3D%3D",
+"valor_estimado": 175400.0,
+"vista": "2026-12-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20854013": {
 "actualizado": "2026-12-10T08:19:43.962+01:00",
@@ -155455,7 +156951,7 @@
 "vista": "2026-12-11"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20867334": {
-"actualizado": "2026-12-10T11:16:56.452+01:00",
+"actualizado": "2026-12-10T20:20:55.374+01:00",
 "cpv": [
 "79340000",
 "79341400",
@@ -155723,6 +157219,45 @@
 "valor_estimado": 24793.39,
 "vista": "2026-12-01"
 },
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20867522": {
+"actualizado": "2026-12-11T16:51:23.213+01:00",
+"cpv": [
+"79341400",
+"79342000"
+],
+"estado": "ADJ",
+"expediente": "2026/042334",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20867522",
+"motivo": "palabra «navidad»",
+"municipio": "Toledo",
+"nuts": "ES",
+"organo": "Consejera Delegada de la Empresa Pública de Promoción del Turismo y la Artesanía de Castilla-La Mancha (ETURIA), S.A.",
+"presupuesto_con_iva": 30000.0,
+"presupuesto_sin_iva": 24793.39,
+"procedimiento": "Abierto simplificado",
+"provincia": "España",
+"publicada": "2026-11-09",
+"resultados": [
+{
+"fecha": "2026-12-11",
+"ganador": "GOOD NEWS TELEVISION SL",
+"ganador_empresa": true,
+"importe_con_iva": 18029.0,
+"importe_sin_iva": 14900.0,
+"lote": null,
+"oferta_maxima": 23880.0,
+"oferta_minima": 0.0,
+"ofertas": 8,
+"pyme": true,
+"resultado": "adjudicado"
+}
+],
+"titulo": "Comunicación y difusión de la artesanía de Castilla-La Mancha en la campaña de Navidad 2026 a través de celebrities y/o influencers",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=oo8Z%2FtDNC3Ps%2BnLj3vAg5A%3D%3D",
+"valor_estimado": 24793.39,
+"vista": "2026-12-14"
+},
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20867557": {
 "actualizado": "2026-11-27T13:14:41.311+01:00",
 "cpv": [
@@ -155760,6 +157295,48 @@
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=M%2B7A1kn2SZKHCIsjvJ3rhQ%3D%3D",
 "valor_estimado": 20000.0,
 "vista": "2026-11-30"
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20867570": {
+"actualizado": "2026-12-11T08:36:42.365+01:00",
+"cpv": [
+"79341000",
+"79342000",
+"79341400",
+"79341100",
+"79341200"
+],
+"estado": "ADJ",
+"expediente": "31/2026",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20867570",
+"motivo": "palabra «navidad»",
+"municipio": "Santa Cruz de Tenerife",
+"nuts": "ES709",
+"organo": "Gestión de Medio Rural de Canarias S.A.U. (GMR Canarias)",
+"presupuesto_con_iva": 51360.0,
+"presupuesto_sin_iva": 48000.0,
+"procedimiento": "Abierto",
+"provincia": "Tenerife",
+"publicada": "2026-11-09",
+"resultados": [
+{
+"fecha": "2026-12-10",
+"ganador": "BC Exclusivas de Publicidad, S.L.",
+"ganador_empresa": true,
+"importe_con_iva": 0.0,
+"importe_sin_iva": 0.0,
+"lote": null,
+"oferta_maxima": 0.0,
+"oferta_minima": 0.0,
+"ofertas": 5,
+"pyme": true,
+"resultado": "adjudicado"
+}
+],
+"titulo": "Servicio de planificación y contratación de espacios publicitarios en radio para la ejecución de una campaña de fomento del consumo del producto local durante la navidad 2026 para Gestión del Medio Rural de Canarias S.A.U",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=eBSCd%2FqMroOP66GS%2BONYvQ%3D%3D",
+"valor_estimado": 48000.0,
+"vista": "2026-12-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20867629": {
 "actualizado": "2026-11-09T09:08:12.688+01:00",
@@ -156864,6 +158441,86 @@
 "valor_estimado": 50.0,
 "vista": "2026-12-11"
 },
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20877382": {
+"actualizado": "2026-12-11T14:09:34.269+01:00",
+"cpv": [
+"30192000",
+"37451700",
+"32342410",
+"37400000",
+"39712000",
+"37520000",
+"22110000",
+"32342100",
+"33700000",
+"37510000",
+"37524600",
+"37527200",
+"33711000",
+"39225700",
+"30237280",
+"18931100",
+"30192700"
+],
+"estado": "ADJ",
+"expediente": "2026/13328A",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20877382",
+"motivo": "CPV 32342410",
+"municipio": "Agüimes",
+"nuts": "ES705",
+"organo": "Alcaldía del Ayuntamiento de Agüimes",
+"presupuesto_con_iva": 18781.93,
+"presupuesto_sin_iva": 17553.2,
+"procedimiento": "Abierto simplificado",
+"provincia": "Gran Canaria",
+"publicada": "2026-11-10",
+"resultados": [
+{
+"fecha": "2026-12-11",
+"ganador": "persona física",
+"ganador_empresa": false,
+"importe_con_iva": 4388.3,
+"importe_sin_iva": 4388.3,
+"lote": "1",
+"oferta_maxima": 4388.3,
+"oferta_minima": 4208.15,
+"ofertas": 2,
+"pyme": true,
+"resultado": "adjudicado"
+},
+{
+"fecha": "2026-12-11",
+"ganador": "persona física",
+"ganador_empresa": false,
+"importe_con_iva": 5829.95,
+"importe_sin_iva": 5829.95,
+"lote": "2",
+"oferta_maxima": 5829.95,
+"oferta_minima": 5655.05,
+"ofertas": 2,
+"pyme": true,
+"resultado": "adjudicado"
+},
+{
+"fecha": "2026-12-11",
+"ganador": "persona física",
+"ganador_empresa": false,
+"importe_con_iva": 7334.97,
+"importe_sin_iva": 7334.97,
+"lote": "3",
+"oferta_maxima": 7334.97,
+"oferta_minima": 7114.92,
+"ofertas": 2,
+"pyme": true,
+"resultado": "adjudicado"
+}
+],
+"titulo": "Artículos destinados a la Campaña de Navidad para menores en situación de vulnerabilidad social",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=pk0MPjxVj4f9pbnDwlaUlg%3D%3D",
+"valor_estimado": 39983.1,
+"vista": "2026-12-14"
+},
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20877398": {
 "actualizado": "2026-11-10T10:50:27.774+01:00",
 "cpv": [
@@ -157412,14 +159069,14 @@
 "vista": "2026-11-12"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20886812": {
-"actualizado": "2026-11-11T16:49:56.105+01:00",
+"actualizado": "2026-12-13T14:59:08.607+01:00",
 "cpv": [
 "79952000",
 "79950000",
 "72224000",
 "79956000"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "J26.041.10",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20886812",
@@ -157444,7 +159101,7 @@
 "oferta_minima": 1151446.65,
 "ofertas": 2,
 "pyme": true,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Servicio integral de organización, gestión, difusión y ejecución de la participación de España como país invitado en la Feria Internacional Hannover Messe 2027",
@@ -159372,6 +161029,46 @@
 "valor_estimado": 25625.32,
 "vista": "2026-11-13"
 },
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20897163": {
+"actualizado": "2026-12-11T09:06:10.874+01:00",
+"cpv": [
+"03451000",
+"77310000",
+"03451100"
+],
+"estado": "RES",
+"expediente": "18364/2026",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20897163",
+"motivo": "palabra «navidena»",
+"municipio": "ARRECIFE",
+"nuts": "ES708",
+"organo": "Consejería del Área de Hacienda y Contratación del Cabildo Insular de Lanzarote y La Graciosa",
+"presupuesto_con_iva": 89426.79,
+"presupuesto_sin_iva": 83576.44,
+"procedimiento": "Abierto simplificado",
+"provincia": "Lanzarote",
+"publicada": "2026-11-12",
+"resultados": [
+{
+"fecha": "2026-12-10",
+"ganador": null,
+"ganador_empresa": null,
+"importe_con_iva": null,
+"importe_sin_iva": null,
+"lote": null,
+"oferta_maxima": 0.0,
+"oferta_minima": 0.0,
+"ofertas": 0,
+"pyme": false,
+"resultado": "desierto"
+}
+],
+"titulo": "Suministro, instalación, mantenimiento y retirada de Flores de Pascua para la decoración navideña 2026 en rotondas del Cabildo Insular de Lanzarote y La Graciosa.",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=PEjF0Es1LN970UvEyYJSGw%3D%3D",
+"valor_estimado": 83576.44,
+"vista": "2026-12-14"
+},
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20897177": {
 "actualizado": "2026-11-12T10:16:18.601+01:00",
 "cpv": [
@@ -159652,6 +161349,44 @@
 "valor_estimado": 913.82,
 "vista": "2026-11-13"
 },
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20897315": {
+"actualizado": "2026-12-11T09:55:38.751+01:00",
+"cpv": [
+"79952100"
+],
+"estado": "ADJ",
+"expediente": "2026000071",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20897315",
+"motivo": "CPV 79952100",
+"municipio": "Granadilla de Abona",
+"nuts": "ES709",
+"organo": "Alcaldia del Ayuntamiento de Granadilla de Abona",
+"presupuesto_con_iva": 13268.0,
+"presupuesto_sin_iva": 12400.0,
+"procedimiento": "Abierto simplificado",
+"provincia": "Tenerife",
+"publicada": "2026-11-12",
+"resultados": [
+{
+"fecha": "2026-12-10",
+"ganador": "persona física",
+"ganador_empresa": false,
+"importe_con_iva": 11547.53,
+"importe_sin_iva": 10792.08,
+"lote": null,
+"oferta_maxima": null,
+"oferta_minima": null,
+"ofertas": 5,
+"pyme": true,
+"resultado": "adjudicado"
+}
+],
+"titulo": "Gestión y difusión del evento VII Certamen Isabel Medina 2027",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=72rcRvnzzq%2FVGIpKDxgsAQ%3D%3D",
+"valor_estimado": 12400.0,
+"vista": "2026-12-14"
+},
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20897317": {
 "actualizado": "2026-11-12T09:09:53.741+01:00",
 "cpv": [
@@ -159846,6 +161581,46 @@
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=tieiHDJLttCGCFcHcNGIlQ%3D%3D",
 "valor_estimado": 57000.0,
 "vista": "2026-12-10"
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20904453": {
+"actualizado": "2026-12-12T00:40:34.336+01:00",
+"cpv": [
+"79000000",
+"79341400",
+"79341000"
+],
+"estado": "ADJ",
+"expediente": "31008/2026",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20904453",
+"motivo": "palabra «navidad»",
+"municipio": "Arrecife",
+"nuts": "ES708",
+"organo": "Alcaldía del Ayuntamiento de Arrecife",
+"presupuesto_con_iva": 96300.0,
+"presupuesto_sin_iva": 90000.0,
+"procedimiento": "Abierto",
+"provincia": "Lanzarote",
+"publicada": "2026-11-13",
+"resultados": [
+{
+"fecha": "2026-12-11",
+"ganador": "ASCOMUNICACION Y PUBLICIDAD,S.L.",
+"ganador_empresa": true,
+"importe_con_iva": 35149.5,
+"importe_sin_iva": 32850.0,
+"lote": null,
+"oferta_maxima": 65700.0,
+"oferta_minima": 0.0,
+"ofertas": 4,
+"pyme": true,
+"resultado": "adjudicado"
+}
+],
+"titulo": "Servicio integral de planificación, negociación, compra de espacios publicitarios y control de campañas institucionales de \r\ncomunicación de Navidad y de Carnaval, del Área de Fiestas",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=NpFhi%2BFEWLiHCIsjvJ3rhQ%3D%3D",
+"valor_estimado": 90000.0,
+"vista": "2026-12-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20905915": {
 "actualizado": "2026-12-09T13:18:05.385+01:00",
@@ -160314,6 +162089,57 @@
 "valor_estimado": 24921.98,
 "vista": "2026-11-16"
 },
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20906076": {
+"actualizado": "2026-12-11T07:36:20.957+01:00",
+"cpv": [
+"79954000"
+],
+"estado": "ADJ",
+"expediente": "1366322W",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20906076",
+"motivo": "CPV 79954000",
+"municipio": "Jumilla",
+"nuts": "ES620",
+"organo": "Junta de Gobierno Local del Ayuntamiento de Jumilla",
+"presupuesto_con_iva": 43076.0,
+"presupuesto_sin_iva": 35600.0,
+"procedimiento": "Abierto simplificado",
+"provincia": "Murcia",
+"publicada": "2026-11-13",
+"resultados": [
+{
+"fecha": "2026-12-10",
+"ganador": "persona física",
+"ganador_empresa": false,
+"importe_con_iva": 12100.0,
+"importe_sin_iva": 10000.0,
+"lote": "001",
+"oferta_maxima": 10000.0,
+"oferta_minima": 0.0,
+"ofertas": 2,
+"pyme": true,
+"resultado": "adjudicado"
+},
+{
+"fecha": "2026-12-10",
+"ganador": "persona física",
+"ganador_empresa": false,
+"importe_con_iva": 29161.0,
+"importe_sin_iva": 24100.0,
+"lote": "002",
+"oferta_maxima": 24100.0,
+"oferta_minima": 0.0,
+"ofertas": 2,
+"pyme": true,
+"resultado": "adjudicado"
+}
+],
+"titulo": "CON/56/26 - Servicios Producción técnica de actividades y eventos de Navidad 2026",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=2tCTQDcz3bkwYTJJ03sHog%3D%3D",
+"valor_estimado": 35600.0,
+"vista": "2026-12-14"
+},
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20906087": {
 "actualizado": "2026-11-13T13:38:48.037+01:00",
 "cpv": [
@@ -160735,6 +162561,121 @@
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ezkTxGUvD00kJPJS%2BPS9vg%3D%3D",
 "valor_estimado": 31670.0,
 "vista": "2026-11-16"
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20906271": {
+"actualizado": "2026-12-11T08:23:55.899+01:00",
+"cpv": [
+"79952100"
+],
+"estado": "ADJ",
+"expediente": "50/2026/CONTRATA",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20906271",
+"motivo": "CPV 79952100",
+"municipio": "Pilar de la Horadada",
+"nuts": "ES521",
+"organo": "Junta de Gobierno del Ayuntamiento de Pilar de la Horadada",
+"presupuesto_con_iva": 57777.5,
+"presupuesto_sin_iva": 47750.0,
+"procedimiento": "Abierto simplificado",
+"provincia": "Alicante/Alacant",
+"publicada": "2026-11-13",
+"resultados": [
+{
+"fecha": "2026-12-09",
+"ganador": "INVERSIONES DE OCIO NAVARRO S.L.",
+"ganador_empresa": true,
+"importe_con_iva": 2904.0,
+"importe_sin_iva": 2400.0,
+"lote": "1",
+"oferta_maxima": 2400.0,
+"oferta_minima": 2400.0,
+"ofertas": 1,
+"pyme": false,
+"resultado": "adjudicado"
+},
+{
+"fecha": "2026-12-09",
+"ganador": "INVERSIONES DE OCIO NAVARRO S.L.",
+"ganador_empresa": true,
+"importe_con_iva": 12922.8,
+"importe_sin_iva": 10680.0,
+"lote": "2",
+"oferta_maxima": 10680.0,
+"oferta_minima": 10680.0,
+"ofertas": 1,
+"pyme": false,
+"resultado": "adjudicado"
+},
+{
+"fecha": "2026-12-09",
+"ganador": "INVERSIONES DE OCIO NAVARRO S.L.",
+"ganador_empresa": true,
+"importe_con_iva": 23474.0,
+"importe_sin_iva": 19400.0,
+"lote": "3",
+"oferta_maxima": 19400.0,
+"oferta_minima": 19400.0,
+"ofertas": 1,
+"pyme": false,
+"resultado": "adjudicado"
+},
+{
+"fecha": "2026-12-09",
+"ganador": "INVERSIONES DE OCIO NAVARRO S.L.",
+"ganador_empresa": true,
+"importe_con_iva": 18150.0,
+"importe_sin_iva": 15000.0,
+"lote": "4",
+"oferta_maxima": 15000.0,
+"oferta_minima": 15000.0,
+"ofertas": 1,
+"pyme": false,
+"resultado": "adjudicado"
+}
+],
+"titulo": "Organización y ejecución de la visita de Papá Noel y la Cabalgata de Reyes Magos en Pilar de la Horadada",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2F5sqydPCw%2BCKeVWTb9Scog%3D%3D",
+"valor_estimado": 47750.0,
+"vista": "2026-12-14"
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20906275": {
+"actualizado": "2026-12-11T11:30:04.133+01:00",
+"cpv": [
+"55300000"
+],
+"estado": "ADJ",
+"expediente": "2026/7314",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20906275",
+"motivo": "palabra «navideno»",
+"municipio": "La Villa de Teguise",
+"nuts": "ES70",
+"organo": "Alcaldía del Ayuntamiento de Teguise",
+"presupuesto_con_iva": 64135.8,
+"presupuesto_sin_iva": 59940.0,
+"procedimiento": "Abierto simplificado",
+"provincia": "Canarias",
+"publicada": "2026-11-13",
+"resultados": [
+{
+"fecha": "2026-12-11",
+"ganador": "EVENCHAR SOCIEDAD LIMTADA",
+"ganador_empresa": true,
+"importe_con_iva": 0.0,
+"importe_sin_iva": 0.0,
+"lote": null,
+"oferta_maxima": 0.0,
+"oferta_minima": 0.0,
+"ofertas": 1,
+"pyme": true,
+"resultado": "adjudicado"
+}
+],
+"titulo": "Servicio de encuentro navideño de los mayores de Teguise 2026",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=eLbajndcpBuHCIsjvJ3rhQ%3D%3D",
+"valor_estimado": 59940.0,
+"vista": "2026-12-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20906287": {
 "actualizado": "2026-12-04T14:04:57.356+01:00",
@@ -161425,7 +163366,7 @@
 "vista": "2026-12-10"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20906691": {
-"actualizado": "2026-12-04T08:29:35.303+01:00",
+"actualizado": "2026-12-11T14:35:34.574+01:00",
 "cpv": [
 "79713000",
 "85141000",
@@ -161633,6 +163574,42 @@
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2BN4%2BQt8NmshxseVhcqrkhw%3D%3D",
 "valor_estimado": 1100.0,
 "vista": "2026-11-18"
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20934393": {
+"actualizado": "2026-12-11T10:46:23.574+01:00",
+"cpv": [],
+"estado": "ADJ",
+"expediente": "17866/2026",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20934393",
+"motivo": "palabra «navidad»",
+"municipio": "Motril",
+"nuts": "ES614",
+"organo": "Alcaldia del Ayuntamiento de Motril",
+"presupuesto_con_iva": 133.92,
+"presupuesto_sin_iva": 133.92,
+"procedimiento": "Abierto",
+"provincia": "Granada",
+"publicada": "2026-11-17",
+"resultados": [
+{
+"fecha": "2026-12-10",
+"ganador": "Jarana Producciones & Marketing s.l.u.",
+"ganador_empresa": true,
+"importe_con_iva": 133.92,
+"importe_sin_iva": 133.92,
+"lote": null,
+"oferta_maxima": 601.0,
+"oferta_minima": 601.0,
+"ofertas": 1,
+"pyme": true,
+"resultado": "adjudicado"
+}
+],
+"titulo": "Licencia de uso común especial del dominio público destinada a la instalación y explotación de una barra en la Plaza de España durante la celebración de las actuaciones musicales previstas en la Programación de Navidad 2026, los días 12, 16, 23 y 26 de diciembre",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=cf1bJbnUJYucCF8sV%2BqtYA%3D%3D",
+"valor_estimado": 133.92,
+"vista": "2026-12-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20934463": {
 "actualizado": "2026-11-17T13:58:24.463+01:00",
@@ -162291,12 +164268,12 @@
 "vista": "2026-11-18"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20934991": {
-"actualizado": "2026-12-09T13:02:14.330+01:00",
+"actualizado": "2026-12-11T11:53:52.099+01:00",
 "cpv": [
 "51313000",
 "92370000"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "35/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20934991",
@@ -162321,7 +164298,7 @@
 "oferta_minima": 3250.0,
 "ofertas": 1,
 "pyme": true,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Procedimiento puesto en marcha  para la realización  de los servicios de sonido, iluminación y producción técnica de diversas actuaciones municipales a celebrar en distintos espacios públicos por el Excmo. Ayuntamiento de Puente Genil durante la Navidad de 2026.",
@@ -162559,6 +164536,44 @@
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=GyoT%2ByTshdwzjChw4z%2FXvw%3D%3D",
 "valor_estimado": 805867.77,
 "vista": "2026-11-18"
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20935193": {
+"actualizado": "2026-12-11T12:03:13.896+01:00",
+"cpv": [
+"34223310"
+],
+"estado": "ADJ",
+"expediente": "125/2026/CON",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20935193",
+"motivo": "palabra «cabalgata»",
+"municipio": "Talavera de la Reina",
+"nuts": "ES425",
+"organo": "Alcaldía del Ayuntamiento de Talavera de la Reina",
+"presupuesto_con_iva": 90750.0,
+"presupuesto_sin_iva": 75000.0,
+"procedimiento": "Abierto",
+"provincia": "Toledo",
+"publicada": "2026-11-16",
+"resultados": [
+{
+"fecha": "2026-12-09",
+"ganador": "Francis-2 Construcción y Montaje de Carrozas, S.L.",
+"ganador_empresa": true,
+"importe_con_iva": 89540.0,
+"importe_sin_iva": 74000.0,
+"lote": null,
+"oferta_maxima": null,
+"oferta_minima": null,
+"ofertas": 2,
+"pyme": true,
+"resultado": "adjudicado"
+}
+],
+"titulo": "Contrato de Suministro, en régimen de alquiler, de seis (6) carrozas de temática navideño-infantil para la celebración de la tradicional cabalgata de reyes del año 2027 y del año 2028.",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=QPtAY28jArjs%2BnLj3vAg5A%3D%3D",
+"valor_estimado": 75000.0,
+"vista": "2026-12-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20935245": {
 "actualizado": "2026-11-16T14:05:57.209+01:00",
@@ -163330,6 +165345,44 @@
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=7R93RWEmLhRxseVhcqrkhw%3D%3D",
 "valor_estimado": 60000.0,
 "vista": "2026-11-20"
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20957077": {
+"actualizado": "2026-12-11T12:42:07.737+01:00",
+"cpv": [
+"18530000"
+],
+"estado": "RES",
+"expediente": "2026/SAS/001187",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20957077",
+"motivo": "palabra «navidenas»",
+"municipio": "Sevilla",
+"nuts": "ES618",
+"organo": "Órganos Directivos del Ayuntamiento de Sevilla",
+"presupuesto_con_iva": 3773.14,
+"presupuesto_sin_iva": 3193.3,
+"procedimiento": "Abierto simplificado",
+"provincia": "Sevilla",
+"publicada": "2026-11-19",
+"resultados": [
+{
+"fecha": "2026-12-11",
+"ganador": "SGDGLOBAL SL",
+"ganador_empresa": true,
+"importe_con_iva": 2450.25,
+"importe_sin_iva": 2073.5,
+"lote": null,
+"oferta_maxima": 2522.71,
+"oferta_minima": 1117.65,
+"ofertas": 3,
+"pyme": true,
+"resultado": "formalizado"
+}
+],
+"titulo": "Suministro de material de regalo para las diversas actividades participativas organizadas por el Distrito Triana con motivo de las fiestas navideñas de 2026",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=04sGk%2BQ%2BcKotm4eBPtV6eQ%3D%3D",
+"valor_estimado": 3193.3,
+"vista": "2026-12-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20957111": {
 "actualizado": "2026-11-19T16:04:24.826+01:00",
@@ -165065,6 +167118,46 @@
 "valor_estimado": 42134.96,
 "vista": "2026-11-20"
 },
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20958221": {
+"actualizado": "2026-12-11T11:56:32.037+01:00",
+"cpv": [
+"15800000",
+"55523000",
+"55321000"
+],
+"estado": "RES",
+"expediente": "121C/2026",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20958221",
+"motivo": "palabra «cabalgata»",
+"municipio": "Ciempozuelos",
+"nuts": "ES300",
+"organo": "Alcaldía del Ayuntamiento de Ciempozuelos",
+"presupuesto_con_iva": 26400.0,
+"presupuesto_sin_iva": 24000.0,
+"procedimiento": "Abierto simplificado",
+"provincia": "Madrid",
+"publicada": "2026-11-18",
+"resultados": [
+{
+"fecha": "2026-12-10",
+"ganador": "AGENCIA DE ESPECTÁCULOS TEMPLO SL",
+"ganador_empresa": true,
+"importe_con_iva": 23100.0,
+"importe_sin_iva": 21000.0,
+"lote": null,
+"oferta_maxima": 22490.0,
+"oferta_minima": 21000.0,
+"ofertas": 4,
+"pyme": true,
+"resultado": "formalizado"
+}
+],
+"titulo": "Suministro de alimentos para las preuvas y la cabalgata de reyes magos",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=IE60IK2oO%2Bv%2B3JAijKO%2Bkg%3D%3D",
+"valor_estimado": 24000.0,
+"vista": "2026-12-14"
+},
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20958345": {
 "actualizado": "2026-12-04T14:25:59.477+01:00",
 "cpv": [
@@ -166644,6 +168737,44 @@
 "valor_estimado": 21000.0,
 "vista": "2026-11-24"
 },
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20983129": {
+"actualizado": "2026-12-13T19:20:46.253+01:00",
+"cpv": [
+"79954000"
+],
+"estado": "ADJ",
+"expediente": "4253/2026",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20983129",
+"motivo": "CPV 79954000",
+"municipio": "Villa de Otura",
+"nuts": "ES614",
+"organo": "Junta de Gobierno Local del Ayuntamiento de la Villa de Otura",
+"presupuesto_con_iva": 2000.0,
+"presupuesto_sin_iva": 2000.0,
+"procedimiento": "Abierto",
+"provincia": "Granada",
+"publicada": "2026-11-23",
+"resultados": [
+{
+"fecha": "2026-12-11",
+"ganador": "VELGAR SERVICIOS DE RESTAURACIÓN Y HOSTELERÍA, S.L.",
+"ganador_empresa": true,
+"importe_con_iva": 2087.6,
+"importe_sin_iva": 2087.6,
+"lote": null,
+"oferta_maxima": 2087.6,
+"oferta_minima": 2087.6,
+"ofertas": 1,
+"pyme": true,
+"resultado": "adjudicado"
+}
+],
+"titulo": "Licencia para uso común especial de bien de dominio público por procedimiento de subasta a la llana de la pista central del Pabellón Polideportivo \"El Deyre\" para las navidades 2026-2027",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=oQDXy3IF1dxSYrkJkLlFdw%3D%3D",
+"valor_estimado": 2000.0,
+"vista": "2026-12-14"
+},
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20983169": {
 "actualizado": "2026-11-23T12:02:12.399+01:00",
 "cpv": [
@@ -167241,11 +169372,11 @@
 "vista": "2026-11-27"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008032": {
-"actualizado": "2026-11-26T14:13:01.976+01:00",
+"actualizado": "2026-12-11T10:08:18.357+01:00",
 "cpv": [
 "92312000"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "PR26-0199.1",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008032",
@@ -167270,7 +169401,7 @@
 "oferta_minima": 35000.0,
 "ofertas": 1,
 "pyme": true,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Contratación de la representación de diez funciones de la obra de teatro \"Belvedere\" a prestar por Elenartescenicas S.L., dentro de la temporada 2026/27 del centro Contemporánea CondeDuque por Madrid Destino Cultura Turismo y Negocio S.A",
@@ -167484,11 +169615,11 @@
 "vista": "2026-11-27"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008085": {
-"actualizado": "2026-11-26T13:52:30.173+01:00",
+"actualizado": "2026-12-11T10:09:47.663+01:00",
 "cpv": [
 "92312000"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "PR26-0170.17",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008085",
@@ -167513,7 +169644,7 @@
 "oferta_minima": 34613.89,
 "ofertas": 1,
 "pyme": true,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Servicio de actuación artística única de la Cía. Les Grandes Personnes con la representación del espectáculo FAMILIA DE ANIMALES y de la Cía. París Bénarês con la representación del espectáculo OISÔH en el Desfile de la Cabalgata de Reyes 2027 el día 5 de enero de 2027 dentro de la actividad cultural CABALGATA 2027 y a adjudicar mediante procedimiento negociado sin publicidad.",
@@ -167864,6 +169995,44 @@
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=E3MohuVpyqKkU02jNGj1Fw%3D%3D",
 "valor_estimado": 30000.0,
 "vista": "2026-11-27"
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008623": {
+"actualizado": "2026-12-10T22:38:38.891+01:00",
+"cpv": [
+"79954000"
+],
+"estado": "RES",
+"expediente": "5120/2026",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008623",
+"motivo": "CPV 79954000",
+"municipio": "Antigua",
+"nuts": "ES704",
+"organo": "Alcaldía del Ayuntamiento de Antigua",
+"presupuesto_con_iva": 120000.0,
+"presupuesto_sin_iva": 112149.53,
+"procedimiento": "Abierto simplificado",
+"provincia": "Fuerteventura",
+"publicada": "2026-11-25",
+"resultados": [
+{
+"fecha": "2026-12-10",
+"ganador": null,
+"ganador_empresa": null,
+"importe_con_iva": null,
+"importe_sin_iva": null,
+"lote": null,
+"oferta_maxima": null,
+"oferta_minima": null,
+"ofertas": null,
+"pyme": false,
+"resultado": "desistimiento"
+}
+],
+"titulo": "Servicio de organización, gestión y producción de la Cabalgata de Reyes Magos de Caleta de Fuste y Antigua 2027",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=5N5NULzOmMP%2Fa9DgO%2BoYKQ%3D%3D",
+"valor_estimado": 112149.53,
+"vista": "2026-12-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008628": {
 "actualizado": "2026-12-09T12:38:59.179+01:00",
@@ -170538,6 +172707,42 @@
 "valor_estimado": 29000.0,
 "vista": "2026-12-01"
 },
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21027491": {
+"actualizado": "2026-12-11T13:32:49.742+01:00",
+"cpv": [],
+"estado": "RES",
+"expediente": "GEX 13899/2026",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21027491",
+"motivo": "palabra «navidad»",
+"municipio": "Posadas (Córdoba)",
+"nuts": "ES613",
+"organo": "Junta de Gobierno del Ayuntamiento de Posadas",
+"presupuesto_con_iva": 0.0,
+"presupuesto_sin_iva": 0.0,
+"procedimiento": "Abierto",
+"provincia": "Córdoba",
+"publicada": "2026-11-30",
+"resultados": [
+{
+"fecha": "2026-12-11",
+"ganador": null,
+"ganador_empresa": null,
+"importe_con_iva": null,
+"importe_sin_iva": null,
+"lote": null,
+"oferta_maxima": 0.0,
+"oferta_minima": 0.0,
+"ofertas": 0,
+"pyme": false,
+"resultado": "desierto"
+}
+],
+"titulo": "Contrato de autorización para explotación de la barra del Auditorio Municipal durante la Navidad 2026/2027.",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=dfbqmK3s%2Fw1VkTabT%2FRM8A%3D%3D",
+"valor_estimado": 0.0,
+"vista": "2026-12-14"
+},
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21035145": {
 "actualizado": "2026-12-03T11:22:20.967+01:00",
 "cpv": [
@@ -171195,6 +173400,44 @@
 "valor_estimado": 61200.0,
 "vista": "2026-12-10"
 },
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21061996": {
+"actualizado": "2026-12-11T10:37:14.926+01:00",
+"cpv": [
+"92312240"
+],
+"estado": "ADJ",
+"expediente": "00837/2026/CUL",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21061996",
+"motivo": "CPV 92312240",
+"municipio": "Talavera de la Reina",
+"nuts": "ES425",
+"organo": "Presidencia del Organismo Autónomo Local de Cultura de Talavera de la Reina",
+"presupuesto_con_iva": 18000.0,
+"presupuesto_sin_iva": 14876.03,
+"procedimiento": "Negociado sin publicidad",
+"provincia": "Toledo",
+"publicada": "2026-12-04",
+"resultados": [
+{
+"fecha": "2026-12-09",
+"ganador": "Tatiana Solovieva Producciones SL",
+"ganador_empresa": true,
+"importe_con_iva": 18000.0,
+"importe_sin_iva": 14876.03,
+"lote": null,
+"oferta_maxima": null,
+"oferta_minima": null,
+"ofertas": 1,
+"pyme": true,
+"resultado": "adjudicado"
+}
+],
+"titulo": "Interpretación del ballet El Cascanueces de Tchaikovsky",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=u%2BRUtraKiZdrhBlEHQFSKA%3D%3D",
+"valor_estimado": 14876.03,
+"vista": "2026-12-14"
+},
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21062002": {
 "actualizado": "2026-12-04T11:18:00.870+01:00",
 "cpv": [
@@ -171348,6 +173591,42 @@
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=kxVdA4knMwcUqXM96WStVA%3D%3D",
 "valor_estimado": 99100.0,
 "vista": "2026-12-10"
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21062456": {
+"actualizado": "2026-12-11T12:24:03.182+01:00",
+"cpv": [],
+"estado": "ADJ",
+"expediente": "639_2026",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21062456",
+"motivo": "palabra «carnavales»",
+"municipio": "Cobeña",
+"nuts": "ES30",
+"organo": "Alcaldía del Ayuntamiento de Cobeña",
+"presupuesto_con_iva": 650.0,
+"presupuesto_sin_iva": 650.0,
+"procedimiento": "Abierto",
+"provincia": "Comunidad de Madrid",
+"publicada": "2026-12-03",
+"resultados": [
+{
+"fecha": "2026-12-11",
+"ganador": "THE JUNGLE COBEÑA S.L.",
+"ganador_empresa": true,
+"importe_con_iva": 905.0,
+"importe_sin_iva": 905.0,
+"lote": null,
+"oferta_maxima": 905.0,
+"oferta_minima": null,
+"ofertas": 1,
+"pyme": true,
+"resultado": "adjudicado"
+}
+],
+"titulo": "Adjudicación de licencia de uso común especial para la instalación provisional  y explotación de una barra de bar desmontable en la cancha Deportiva de la Calle de la Fuente nº 17 durante las navidades 2026-2027, Carnavales 2027 y \"Día de la Tortilla 2027\",",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=sCFmlmWf12oXhk1FZxEyvw%3D%3D",
+"valor_estimado": 650.0,
+"vista": "2026-12-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21062525": {
 "actualizado": "2026-12-03T14:11:26.569+01:00",
@@ -172692,7 +174971,7 @@
 "vista": "2026-12-11"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21087643": {
-"actualizado": "2026-12-10T15:11:35.782+01:00",
+"actualizado": "2026-12-11T13:06:03.173+01:00",
 "cpv": [
 "50116000",
 "92000000"
@@ -172722,7 +175001,7 @@
 "oferta_minima": 48741.0,
 "ofertas": 1,
 "pyme": true,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Servicio de alquiler de carrozas para la Cabalgata de los Reyes Magos 2027 en Collado Villalba",
@@ -172769,11 +175048,11 @@
 "vista": "2026-12-11"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21087665": {
-"actualizado": "2026-12-10T14:53:57.769+01:00",
+"actualizado": "2026-12-11T09:30:13.886+01:00",
 "cpv": [
 "92312240"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "CON 68/2026 NE EX",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21087665",
@@ -172798,7 +175077,7 @@
 "oferta_minima": 37200.0,
 "ofertas": 1,
 "pyme": true,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Contratación de la actuación del grupo musical Siempre Así en las fiestas de Navidad 2026",
@@ -173467,6 +175746,44 @@
 "valor_estimado": 14990.0,
 "vista": "2026-12-11"
 },
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21088158": {
+"actualizado": "2026-12-11T16:35:22.407+01:00",
+"cpv": [
+"79952000"
+],
+"estado": "ADJ",
+"expediente": "SE-56/2026",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21088158",
+"motivo": "CPV 79952000",
+"municipio": "Granada",
+"nuts": "ES614",
+"organo": "Presidencia de la Diputación Provincial de Granada",
+"presupuesto_con_iva": 55464.31,
+"presupuesto_sin_iva": 45838.27,
+"procedimiento": "14",
+"provincia": "Granada",
+"publicada": "2026-11-20",
+"resultados": [
+{
+"fecha": "2026-12-11",
+"ganador": "CALERO AGUILERA SERVICIOS SL",
+"ganador_empresa": true,
+"importe_con_iva": 55453.21,
+"importe_sin_iva": 45829.1,
+"lote": null,
+"oferta_maxima": 45829.1,
+"oferta_minima": 45829.1,
+"ofertas": 1,
+"pyme": true,
+"resultado": "adjudicado"
+}
+],
+"titulo": "Servicio de montaje, instalación, puesta en funcionamiento, atención y desmontaje del espacio denominado \"Pasillo de la Felicidad\", promovido por la Diputación de Granada 2026",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=XGDb81bU7%2FkIYE3ZiZ%2BxmQ%3D%3D",
+"valor_estimado": 45838.27,
+"vista": "2026-12-14"
+},
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21088200": {
 "actualizado": "2026-12-10T09:57:19.231+01:00",
 "cpv": [
@@ -173853,11 +176170,11 @@
 "vista": "2026-12-11"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21088600": {
-"actualizado": "2026-12-09T13:44:21.983+01:00",
+"actualizado": "2026-12-11T11:30:55.102+01:00",
 "cpv": [
 "92312000"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "17790/2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21088600",
@@ -173882,7 +176199,7 @@
 "oferta_minima": 33000.0,
 "ofertas": 1,
 "pyme": false,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Servicio de producción de las actuaciones musicales programadas dentro del Festival Navidad Rock 2026, el día 12 de diciembre, incluida dentro de la programación cultural de 2026, organizado por la Concejalía de Cultura del Excmo. Ayuntamiento de Huelva..",
@@ -173891,11 +176208,11 @@
 "vista": "2026-12-11"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21088611": {
-"actualizado": "2026-12-09T13:37:42.451+01:00",
+"actualizado": "2026-12-11T07:37:32.709+01:00",
 "cpv": [
 "15800000"
 ],
-"estado": "ADJ",
+"estado": "RES",
 "expediente": "NS4S-186-2026",
 "fuente": "PLACSP",
 "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21088611",
@@ -173920,7 +176237,7 @@
 "oferta_minima": 59888.56,
 "ofertas": 3,
 "pyme": true,
-"resultado": "adjudicado"
+"resultado": "formalizado"
 }
 ],
 "titulo": "Suministro de lotes para el obsequio navideño del año 2026",
@@ -174042,6 +176359,45 @@
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ByyXjrqLvwpJ8Trn0ZPzLw%3D%3D",
 "valor_estimado": 11300.0,
 "vista": "2026-12-11"
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21088695": {
+"actualizado": "2026-12-11T12:24:12.769+01:00",
+"cpv": [
+"37000000",
+"45451000"
+],
+"estado": "RES",
+"expediente": "2121/2026",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21088695",
+"motivo": "palabra «carnaval»",
+"municipio": "Puerto Real",
+"nuts": "ES612",
+"organo": "Alcaldía del Ayuntamiento de Puerto Real",
+"presupuesto_con_iva": 11132.0,
+"presupuesto_sin_iva": 9200.0,
+"procedimiento": "14",
+"provincia": "Cádiz",
+"publicada": "2026-11-20",
+"resultados": [
+{
+"fecha": "2026-12-11",
+"ganador": null,
+"ganador_empresa": null,
+"importe_con_iva": null,
+"importe_sin_iva": null,
+"lote": null,
+"oferta_maxima": 0.0,
+"oferta_minima": 0.0,
+"ofertas": 0,
+"pyme": false,
+"resultado": "desierto"
+}
+],
+"titulo": "C/015/2026: Suministro de una figura alegórica representativa del carnaval denominada \"Jartible\", durante  dos años prorrogables por otros dos.",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=p07PlWq3wbzzAq95uGTrDQ%3D%3D",
+"valor_estimado": 18400.0,
+"vista": "2026-12-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21088727": {
 "actualizado": "2026-12-09T12:03:03.576+01:00",
@@ -174201,6 +176557,45 @@
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=abxPl%2B%2F8269%2FP7lJ7Fu0SA%3D%3D",
 "valor_estimado": 55301.4,
 "vista": "2026-12-11"
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21088741": {
+"actualizado": "2026-12-11T12:41:10.793+01:00",
+"cpv": [
+"92312100",
+"92312200"
+],
+"estado": "RES",
+"expediente": "12126/2026",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21088741",
+"motivo": "CPV 92312100",
+"municipio": "San Bartolomé",
+"nuts": "ES70",
+"organo": "Alcaldía del Ayuntamiento de San Bartolomé de Lanzarote",
+"presupuesto_con_iva": 2865.52,
+"presupuesto_sin_iva": 2865.52,
+"procedimiento": "Abierto",
+"provincia": "Canarias",
+"publicada": "2026-12-09",
+"resultados": [
+{
+"fecha": "2026-12-11",
+"ganador": "ESTUDIOS MULTITRACK, S.L.",
+"ganador_empresa": true,
+"importe_con_iva": 3007.26,
+"importe_sin_iva": 2810.52,
+"lote": null,
+"oferta_maxima": 2865.53,
+"oferta_minima": 2810.52,
+"ofertas": 6,
+"pyme": true,
+"resultado": "adjudicado"
+}
+],
+"titulo": "Espectáculo musical en el Almuerzo de Navidad de los Mayores del municipio, 2026, en el Término Municipal de San Bartolomé (Lanzarote).",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=7mkGA5B8YTwUqXM96WStVA%3D%3D",
+"valor_estimado": 2865.52,
+"vista": "2026-12-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21088789": {
 "actualizado": "2026-12-09T11:00:37.911+01:00",
@@ -174392,6 +176787,1144 @@
 "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=R%2B9jE7bp1AiOUi78BmzhOQ%3D%3D",
 "valor_estimado": 10713.4,
 "vista": "2026-12-11"
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21097746": {
+"actualizado": "2026-12-11T17:49:15.062+01:00",
+"cpv": [
+"92312000"
+],
+"estado": "ADJ",
+"expediente": "2026/000884-PeN",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21097746",
+"motivo": "CPV 92312000",
+"municipio": "Sevilla",
+"nuts": "ES618",
+"organo": "Presidencia de la Diputación Provincial de Sevilla",
+"presupuesto_con_iva": 52000.0,
+"presupuesto_sin_iva": 42975.21,
+"procedimiento": "Negociado sin publicidad",
+"provincia": null,
+"publicada": "2026-12-11",
+"resultados": [
+{
+"fecha": "2026-12-11",
+"ganador": "ASOCIACIÓN TINA",
+"ganador_empresa": true,
+"importe_con_iva": 52000.0,
+"importe_sin_iva": 42975.21,
+"lote": null,
+"oferta_maxima": null,
+"oferta_minima": null,
+"ofertas": 1,
+"pyme": true,
+"resultado": "adjudicado"
+}
+],
+"titulo": "Dos actuaciones artísticas de la Cía -Tanzensemble Pfalztheater Kaiserslautern- para el El Festival Internacional de Danza de Itálica  2027,",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=4gKf9nPY%2BhE2wEhQbcAqug%3D%3D",
+"valor_estimado": 42975.21,
+"vista": "2026-12-14"
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21097762": {
+"actualizado": "2026-12-11T15:51:22.145+01:00",
+"cpv": [
+"92312000"
+],
+"estado": "ADJ",
+"expediente": "202600000150",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21097762",
+"motivo": "CPV 92312000",
+"municipio": "Madrid",
+"nuts": "ES300",
+"organo": "Dirección del Museo Nacional Centro de Arte Reina Sofía",
+"presupuesto_con_iva": 29040.0,
+"presupuesto_sin_iva": 24000.0,
+"procedimiento": "Negociado sin publicidad",
+"provincia": "Madrid",
+"publicada": "2026-12-11",
+"resultados": [
+{
+"fecha": "2026-12-11",
+"ganador": "persona física",
+"ganador_empresa": false,
+"importe_con_iva": 29040.0,
+"importe_sin_iva": 29040.0,
+"lote": null,
+"oferta_maxima": 29040.0,
+"oferta_minima": 29040.0,
+"ofertas": 1,
+"pyme": false,
+"resultado": "adjudicado"
+}
+],
+"titulo": "Contratación de los servicios de creación artística para el comisariado especializado en prácticas audiovisuales, arquitectura y diseño y diseñador de montaje museográfico de la exposición UNA FOTO MOVIDA DEL PRESENTE",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=CAzY8cBRipZ70UvEyYJSGw%3D%3D",
+"valor_estimado": 24000.0,
+"vista": "2026-12-14"
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21097764": {
+"actualizado": "2026-12-11T15:31:06.774+01:00",
+"cpv": [
+"92310000"
+],
+"estado": "ADJ",
+"expediente": "511/2026/35824",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21097764",
+"motivo": "CPV 92310000",
+"municipio": "Madrid",
+"nuts": "ES300",
+"organo": "Área de Gobierno de Cultura, Turismo y Deporte",
+"presupuesto_con_iva": 40782.46,
+"presupuesto_sin_iva": 33704.52,
+"procedimiento": "Negociado sin publicidad",
+"provincia": "Madrid",
+"publicada": "2026-12-11",
+"resultados": [
+{
+"fecha": "2026-12-04",
+"ganador": "persona física",
+"ganador_empresa": false,
+"importe_con_iva": 40782.46,
+"importe_sin_iva": 33704.52,
+"lote": null,
+"oferta_maxima": 33704.52,
+"oferta_minima": 33704.52,
+"ofertas": 1,
+"pyme": false,
+"resultado": "adjudicado"
+}
+],
+"titulo": "Contrato privado de realización de mural de arte kené en la fachada del CEIP Perú (Antonio Leyva) en el distrito de Carabanchel, en el marco de los presupuestos participativos 2024.",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=QZqUKMte%2BfuExvMJXBMHHQ%3D%3D",
+"valor_estimado": 33704.52,
+"vista": "2026-12-14"
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21097799": {
+"actualizado": "2026-12-11T14:38:48.432+01:00",
+"cpv": [
+"92312000"
+],
+"estado": "RES",
+"expediente": "557/2026",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21097799",
+"motivo": "CPV 92312000",
+"municipio": "Barlovento",
+"nuts": "ES70",
+"organo": "Alcaldía del Ayuntamiento de Barlovento",
+"presupuesto_con_iva": 23892.03,
+"presupuesto_sin_iva": 22329.0,
+"procedimiento": "Negociado sin publicidad",
+"provincia": "Canarias",
+"publicada": "2026-12-11",
+"resultados": [
+{
+"fecha": "2026-12-10",
+"ganador": "Barreto Crown Supreme Service 2022 S.L.",
+"ganador_empresa": true,
+"importe_con_iva": 23892.03,
+"importe_sin_iva": 22329.0,
+"lote": null,
+"oferta_maxima": null,
+"oferta_minima": null,
+"ofertas": 1,
+"pyme": true,
+"resultado": "formalizado"
+}
+],
+"titulo": "Contrato privado de servicio de organización y celebración de actuaciones artísticas en las fiestas de Navidad 2026/2027 (días 13 y 26 de diciembre de 2026 y 1 de enero de 2027)",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=HdYjN3ePv3uFlFRHfEzEaw%3D%3D",
+"valor_estimado": 22329.0,
+"vista": "2026-12-14"
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21097809": {
+"actualizado": "2026-12-11T14:30:45.059+01:00",
+"cpv": [
+"92312000"
+],
+"estado": "ADJ",
+"expediente": "CON21-2026/0419",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21097809",
+"motivo": "CPV 92312000",
+"municipio": "Logroño",
+"nuts": "ES230",
+"organo": "Junta de Gobierno del Ayuntamiento de Logroño",
+"presupuesto_con_iva": 9992.18,
+"presupuesto_sin_iva": 9308.0,
+"procedimiento": "Negociado sin publicidad",
+"provincia": "La Rioja",
+"publicada": "2026-12-11",
+"resultados": [
+{
+"fecha": "2026-12-11",
+"ganador": "Asociación Coro Gospel y Música Moderna de Logroño",
+"ganador_empresa": true,
+"importe_con_iva": 847.0,
+"importe_sin_iva": 700.0,
+"lote": "1",
+"oferta_maxima": null,
+"oferta_minima": null,
+"ofertas": 1,
+"pyme": false,
+"resultado": "adjudicado"
+},
+{
+"fecha": "2026-12-11",
+"ganador": "Escuela de Música Píccolo y Saxo, S.L.",
+"ganador_empresa": true,
+"importe_con_iva": 600.0,
+"importe_sin_iva": 600.0,
+"lote": "2",
+"oferta_maxima": null,
+"oferta_minima": null,
+"ofertas": 1,
+"pyme": false,
+"resultado": "adjudicado"
+},
+{
+"fecha": "2026-12-11",
+"ganador": "Asociación Coro de Jóvenes de Logroño",
+"ganador_empresa": true,
+"importe_con_iva": 800.0,
+"importe_sin_iva": 800.0,
+"lote": "3",
+"oferta_maxima": null,
+"oferta_minima": null,
+"ofertas": 1,
+"pyme": false,
+"resultado": "adjudicado"
+},
+{
+"fecha": "2026-12-11",
+"ganador": "Asociación Coral Cantemos",
+"ganador_empresa": true,
+"importe_con_iva": 800.0,
+"importe_sin_iva": 800.0,
+"lote": "4",
+"oferta_maxima": null,
+"oferta_minima": null,
+"ofertas": 1,
+"pyme": false,
+"resultado": "adjudicado"
+},
+{
+"fecha": "2026-12-11",
+"ganador": "Asociación Juvenil En_Kanto Vocal",
+"ganador_empresa": true,
+"importe_con_iva": 850.0,
+"importe_sin_iva": 850.0,
+"lote": "5",
+"oferta_maxima": null,
+"oferta_minima": null,
+"ofertas": 1,
+"pyme": false,
+"resultado": "adjudicado"
+},
+{
+"fecha": "2026-12-11",
+"ganador": "Orfeón Logroñés",
+"ganador_empresa": true,
+"importe_con_iva": 1200.0,
+"importe_sin_iva": 1200.0,
+"lote": "6",
+"oferta_maxima": null,
+"oferta_minima": null,
+"ofertas": 1,
+"pyme": false,
+"resultado": "adjudicado"
+},
+{
+"fecha": "2026-12-11",
+"ganador": "persona física",
+"ganador_empresa": false,
+"importe_con_iva": 1800.0,
+"importe_sin_iva": 1800.0,
+"lote": "7",
+"oferta_maxima": null,
+"oferta_minima": null,
+"ofertas": 1,
+"pyme": false,
+"resultado": "adjudicado"
+},
+{
+"fecha": "2026-12-11",
+"ganador": "Servicios Enoturísticos Riojatrek, S.L.",
+"ganador_empresa": true,
+"importe_con_iva": 3095.18,
+"importe_sin_iva": 2558.0,
+"lote": "8",
+"oferta_maxima": null,
+"oferta_minima": null,
+"ofertas": 1,
+"pyme": false,
+"resultado": "adjudicado"
+}
+],
+"titulo": "Contrataciones artísticas de las actividades de Navidad de 2026 que se celebrarán en el Centro de la Cultura del Rioja.",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=iyuf2B7%2F5RCFQ%2FlhRK79lA%3D%3D",
+"valor_estimado": 9308.0,
+"vista": "2026-12-14"
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21097819": {
+"actualizado": "2026-12-11T14:19:21.919+01:00",
+"cpv": [
+"92312000"
+],
+"estado": "RES",
+"expediente": "2026/9/1002-0099",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21097819",
+"motivo": "CPV 92312000",
+"municipio": "Oviedo",
+"nuts": "ES120",
+"organo": "Junta de Gobierno del Ayuntamiento de Oviedo",
+"presupuesto_con_iva": 25410.0,
+"presupuesto_sin_iva": 21000.0,
+"procedimiento": "Negociado sin publicidad",
+"provincia": "Asturias",
+"publicada": "2026-12-11",
+"resultados": [
+{
+"fecha": "2026-03-05",
+"ganador": "Dolphin audiovisual & multimedia S.C.",
+"ganador_empresa": true,
+"importe_con_iva": 25410.0,
+"importe_sin_iva": 21000.0,
+"lote": null,
+"oferta_maxima": null,
+"oferta_minima": null,
+"ofertas": 1,
+"pyme": true,
+"resultado": "formalizado"
+}
+],
+"titulo": "Contrato para la creación y realización de una obra audiovisual artística para la presentación y defensa del proyecto de candidatura de Oviedo a Capital Europea de la Cultura 2031",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=pGx3%2B9MjsAcXhk1FZxEyvw%3D%3D",
+"valor_estimado": 21000.0,
+"vista": "2026-12-14"
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21097846": {
+"actualizado": "2026-12-11T14:06:37.298+01:00",
+"cpv": [
+"92312000"
+],
+"estado": "RES",
+"expediente": "2026/0105",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21097846",
+"motivo": "CPV 92312000",
+"municipio": "Cádiz",
+"nuts": "ES612",
+"organo": "Fundación Municipal de Cultura del Excmo. Ayuntamiento de Cádiz",
+"presupuesto_con_iva": 2000.0,
+"presupuesto_sin_iva": 2000.0,
+"procedimiento": "Negociado sin publicidad",
+"provincia": "Cádiz",
+"publicada": "2026-12-11",
+"resultados": [
+{
+"fecha": "2026-09-13",
+"ganador": "persona física",
+"ganador_empresa": false,
+"importe_con_iva": 2000.0,
+"importe_sin_iva": 2000.0,
+"lote": null,
+"oferta_maxima": 2000.0,
+"oferta_minima": 2000.0,
+"ofertas": 1,
+"pyme": false,
+"resultado": "formalizado"
+}
+],
+"titulo": "Contratación de creación artística ex profeso -producción propia consistente en la realización de ocho ilustraciones originales para su exposición en la fachada del ayuntamiento de Cádiz, en el marco del programa Cádiz, orgullosos de nuestra historia. Cádiz, emporio del orbe 2026",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=X71mucILGp7L1rX3q%2FMAPA%3D%3D",
+"valor_estimado": 2000.0,
+"vista": "2026-12-14"
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21097863": {
+"actualizado": "2026-12-11T13:52:29.701+01:00",
+"cpv": [
+"92312100",
+"92312000"
+],
+"estado": "ADJ",
+"expediente": "2026071758",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21097863",
+"motivo": "CPV 92312100",
+"municipio": "San Cristóbal de la Laguna",
+"nuts": "ES709",
+"organo": "Presidencia del Organismo Autónomo de Actividades Musicales del Ayuntamiento de San Cristóbal de la Laguna",
+"presupuesto_con_iva": 160500.0,
+"presupuesto_sin_iva": 150000.0,
+"procedimiento": "Negociado sin publicidad",
+"provincia": "Tenerife",
+"publicada": "2026-12-11",
+"resultados": [
+{
+"fecha": "2026-12-11",
+"ganador": "BBBWORDL57 S.L.U",
+"ganador_empresa": true,
+"importe_con_iva": 160500.0,
+"importe_sin_iva": 150000.0,
+"lote": null,
+"oferta_maxima": 150000.0,
+"oferta_minima": 150000.0,
+"ofertas": 1,
+"pyme": true,
+"resultado": "adjudicado"
+}
+],
+"titulo": "Contrato privado relativo a la contratación del concierto de la Orquesta Sinfónica de La Laguna a celebrar el día 18 de diciembre en la Plaza del Cristo de La Laguna, con motivo de la Navidad 2026 de La Laguna.",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=T3n5pqkm8H0zjChw4z%2FXvw%3D%3D",
+"valor_estimado": 150000.0,
+"vista": "2026-12-14"
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21097905": {
+"actualizado": "2026-12-11T13:36:31.274+01:00",
+"cpv": [
+"92312000"
+],
+"estado": "RES",
+"expediente": "2026/EXP/037",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21097905",
+"motivo": "CPV 92312000",
+"municipio": "Salamanca",
+"nuts": "ES415",
+"organo": "Presidencia de la Fundación Salamanca Ciudad de Cultura y Saberes",
+"presupuesto_con_iva": 52151.0,
+"presupuesto_sin_iva": 43100.0,
+"procedimiento": "Negociado sin publicidad",
+"provincia": "Salamanca",
+"publicada": "2026-12-11",
+"resultados": [
+{
+"fecha": "2026-11-06",
+"ganador": "Musical Sport S. L.",
+"ganador_empresa": true,
+"importe_con_iva": 52151.0,
+"importe_sin_iva": 43100.0,
+"lote": null,
+"oferta_maxima": 43100.0,
+"oferta_minima": 43100.0,
+"ofertas": 1,
+"pyme": true,
+"resultado": "formalizado"
+}
+],
+"titulo": "Contrato privado de interpretación artística de una instalación artística y escenográfica de ambientación navideña al aire libre denominada LA ALDEA MÁGICA DE BELÉN.",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=sxWTFn46JaJQFSeKCRun4Q%3D%3D",
+"valor_estimado": 43100.0,
+"vista": "2026-12-14"
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21097955": {
+"actualizado": "2026-12-11T13:18:05.764+01:00",
+"cpv": [
+"79952100",
+"92312000"
+],
+"estado": "RES",
+"expediente": "2026000117",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21097955",
+"motivo": "CPV 79952100",
+"municipio": "Getafe",
+"nuts": "ES300",
+"organo": "Junta de Gobierno del Ayuntamiento de Getafe",
+"presupuesto_con_iva": 59895.0,
+"presupuesto_sin_iva": 49500.0,
+"procedimiento": "Negociado sin publicidad",
+"provincia": "Madrid",
+"publicada": "2026-12-11",
+"resultados": [
+{
+"fecha": "2026-12-02",
+"ganador": "persona física",
+"ganador_empresa": false,
+"importe_con_iva": 59895.0,
+"importe_sin_iva": 49500.0,
+"lote": null,
+"oferta_maxima": 49500.0,
+"oferta_minima": 49500.0,
+"ofertas": 1,
+"pyme": true,
+"resultado": "formalizado"
+}
+],
+"titulo": "Contratación de la producción, dirección artística, suministro técnico y ejecución técnica del espectáculo audiovisual de videomapping monumental y dramatizado titulado EL VUELO MÁGICO",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=CvlzTUuosr170UvEyYJSGw%3D%3D",
+"valor_estimado": 49500.0,
+"vista": "2026-12-14"
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21098013": {
+"actualizado": "2026-12-11T12:54:09.617+01:00",
+"cpv": [
+"50116000",
+"92000000"
+],
+"estado": "RES",
+"expediente": "44SDA/2026",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21098013",
+"motivo": "CPV 92000000",
+"municipio": "Collado Villalba (Madrid)",
+"nuts": "ES300",
+"organo": "Alcaldía del Ayuntamiento de Collado Villalba",
+"presupuesto_con_iva": 4840.0,
+"presupuesto_sin_iva": 4000.0,
+"procedimiento": "Restringido",
+"provincia": "Madrid",
+"publicada": "2026-12-11",
+"resultados": [
+{
+"fecha": "2026-12-10",
+"ganador": "Dinamo Educacion Deportes y Viajes S.L",
+"ganador_empresa": true,
+"importe_con_iva": 4404.4,
+"importe_sin_iva": 3640.0,
+"lote": "1",
+"oferta_maxima": 3640.0,
+"oferta_minima": 3640.0,
+"ofertas": 1,
+"pyme": true,
+"resultado": "formalizado"
+}
+],
+"titulo": "Servicio de personal de apoyo y seguimiento para la Cabalgata de Reyes 2027",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=t2Bu1sDEcB%2BP66GS%2BONYvQ%3D%3D",
+"valor_estimado": 4000.0,
+"vista": "2026-12-14"
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21098055": {
+"actualizado": "2026-12-11T12:36:50.501+01:00",
+"cpv": [
+"92312000"
+],
+"estado": "ADJ",
+"expediente": "SC 132/2026",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21098055",
+"motivo": "CPV 92312000",
+"municipio": "San Fernando",
+"nuts": "ES612",
+"organo": "Alcaldia del Ayuntamiento de San Fernando",
+"presupuesto_con_iva": 26620.0,
+"presupuesto_sin_iva": 22000.0,
+"procedimiento": "Negociado sin publicidad",
+"provincia": "Cádiz",
+"publicada": "2026-12-11",
+"resultados": [
+{
+"fecha": "2026-12-10",
+"ganador": "LUISMI PRODUCCIONES S.L.U.",
+"ganador_empresa": true,
+"importe_con_iva": 26620.0,
+"importe_sin_iva": 22000.0,
+"lote": null,
+"oferta_maxima": 22000.0,
+"oferta_minima": 22000.0,
+"ofertas": 1,
+"pyme": true,
+"resultado": "adjudicado"
+}
+],
+"titulo": "Servicio de concierto de Argentina con motivo de la programación de otoño del Real Teatro de las Cortes.",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Ned2kzULA61VYjgxA4nMUw%3D%3D",
+"valor_estimado": 22000.0,
+"vista": "2026-12-14"
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21098085": {
+"actualizado": "2026-12-11T12:23:40.255+01:00",
+"cpv": [
+"92312000"
+],
+"estado": "RES",
+"expediente": "2026/6/1002-0099",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21098085",
+"motivo": "CPV 92312000",
+"municipio": "Oviedo",
+"nuts": "ES120",
+"organo": "Junta de Gobierno del Ayuntamiento de Oviedo",
+"presupuesto_con_iva": 60500.0,
+"presupuesto_sin_iva": 50000.0,
+"procedimiento": "Negociado sin publicidad",
+"provincia": "Asturias",
+"publicada": "2026-12-11",
+"resultados": [
+{
+"fecha": "2026-03-19",
+"ganador": "ESTUDIO LOS PATOS, S.L.",
+"ganador_empresa": true,
+"importe_con_iva": 60500.0,
+"importe_sin_iva": 50000.0,
+"lote": null,
+"oferta_maxima": null,
+"oferta_minima": null,
+"ofertas": 1,
+"pyme": true,
+"resultado": "formalizado"
+}
+],
+"titulo": "Servicios profesionales de carácter artístico e intelectual para el diseño, desarrollo y acompañamiento de la identidad visual, narrativa y artística del proyecto Oviedo 2031",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Cfa4823PUP4IYE3ZiZ%2BxmQ%3D%3D",
+"valor_estimado": 250000.0,
+"vista": "2026-12-14"
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21098110": {
+"actualizado": "2026-12-11T12:11:40.500+01:00",
+"cpv": [
+"92312000"
+],
+"estado": "RES",
+"expediente": "2026/104",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21098110",
+"motivo": "CPV 92312000",
+"municipio": "Cádiz",
+"nuts": "ES612",
+"organo": "Fundación Municipal de Cultura del Excmo. Ayuntamiento de Cádiz",
+"presupuesto_con_iva": 6292.0,
+"presupuesto_sin_iva": 5200.0,
+"procedimiento": "Negociado sin publicidad",
+"provincia": "Cádiz",
+"publicada": "2026-12-11",
+"resultados": [
+{
+"fecha": "2026-09-17",
+"ganador": "persona física",
+"ganador_empresa": false,
+"importe_con_iva": 6292.0,
+"importe_sin_iva": 5200.0,
+"lote": null,
+"oferta_maxima": 6292.0,
+"oferta_minima": 6292.0,
+"ofertas": 1,
+"pyme": false,
+"resultado": "formalizado"
+}
+],
+"titulo": "Contrato artístico para la actuación del grupo ministriles hispalensis en el marco del programa Cádiz, orgullosos de nuestra historia. Cádiz emporio del orbe 2026",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=RXaYkVh%2FKSpVkTabT%2FRM8A%3D%3D",
+"valor_estimado": 5200.0,
+"vista": "2026-12-14"
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21098166": {
+"actualizado": "2026-12-11T11:38:35.395+01:00",
+"cpv": [
+"92312130"
+],
+"estado": "RES",
+"expediente": "2026/0139",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21098166",
+"motivo": "CPV 92312130",
+"municipio": "Cádiz",
+"nuts": "ES612",
+"organo": "Fundación Municipal de Cultura del Excmo. Ayuntamiento de Cádiz",
+"presupuesto_con_iva": 35000.0,
+"presupuesto_sin_iva": 35000.0,
+"procedimiento": "Negociado sin publicidad",
+"provincia": "Cádiz",
+"publicada": "2026-12-11",
+"resultados": [
+{
+"fecha": "2026-11-27",
+"ganador": "Asociación Músico- Cultural Ciudad de Cádiz",
+"ganador_empresa": true,
+"importe_con_iva": 7000.0,
+"importe_sin_iva": 7000.0,
+"lote": "1",
+"oferta_maxima": 7000.0,
+"oferta_minima": 7000.0,
+"ofertas": 1,
+"pyme": false,
+"resultado": "formalizado"
+},
+{
+"fecha": "2026-11-27",
+"ganador": "Asociación Grupo Cultural Amanecer, Música y Arte",
+"ganador_empresa": true,
+"importe_con_iva": 7000.0,
+"importe_sin_iva": 7000.0,
+"lote": "2",
+"oferta_maxima": 7000.0,
+"oferta_minima": 7000.0,
+"ofertas": 1,
+"pyme": false,
+"resultado": "formalizado"
+},
+{
+"fecha": "2026-11-27",
+"ganador": "Asociación Músico-Cultural y Recreativa II Centenario",
+"ganador_empresa": true,
+"importe_con_iva": 7000.0,
+"importe_sin_iva": 7000.0,
+"lote": "3",
+"oferta_maxima": 7000.0,
+"oferta_minima": 7000.0,
+"ofertas": 1,
+"pyme": false,
+"resultado": "formalizado"
+},
+{
+"fecha": "2026-11-27",
+"ganador": "Asociación Musical Juvenil Nuestra Señora del Rosario",
+"ganador_empresa": true,
+"importe_con_iva": 7000.0,
+"importe_sin_iva": 7000.0,
+"lote": "4",
+"oferta_maxima": 7000.0,
+"oferta_minima": 7000.0,
+"ofertas": 1,
+"pyme": false,
+"resultado": "formalizado"
+},
+{
+"fecha": "2026-11-27",
+"ganador": "Agrupación Musical Salud y Esperanza",
+"ganador_empresa": true,
+"importe_con_iva": 7000.0,
+"importe_sin_iva": 7000.0,
+"lote": "5",
+"oferta_maxima": 7000.0,
+"oferta_minima": 7000.0,
+"ofertas": 1,
+"pyme": false,
+"resultado": "formalizado"
+}
+],
+"titulo": "Contrato para el IV Encuentro de Bandas de Música Cofrade.",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=QgR7uhRrguk%2FbjW6njtWLw%3D%3D",
+"valor_estimado": 35000.0,
+"vista": "2026-12-14"
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21098224": {
+"actualizado": "2026-12-11T11:01:53.995+01:00",
+"cpv": [
+"55000000"
+],
+"estado": "RES",
+"expediente": "TFS-98/2026",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21098224",
+"motivo": "palabra «navidad»",
+"municipio": "Granadilla de Abona",
+"nuts": "ES709",
+"organo": "Aena. Dirección del Aeropuerto de Tenerife Sur",
+"presupuesto_con_iva": 2300.0,
+"presupuesto_sin_iva": 2300.0,
+"procedimiento": "Normas internas",
+"provincia": "Tenerife",
+"publicada": "2026-12-11",
+"resultados": [
+{
+"fecha": "2026-12-09",
+"ganador": "GOMERALIA CATERING",
+"ganador_empresa": true,
+"importe_con_iva": 2461.0,
+"importe_sin_iva": 2300.0,
+"lote": null,
+"oferta_maxima": null,
+"oferta_minima": null,
+"ofertas": 1,
+"pyme": true,
+"resultado": "formalizado"
+}
+],
+"titulo": "Acto Celebración Copa De Navidad 2026 (17-12-2026)",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=eGXjiyocYYZ%2BF6L2uCfUWg%3D%3D",
+"valor_estimado": 2300.0,
+"vista": "2026-12-14"
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21098238": {
+"actualizado": "2026-12-11T10:54:39.146+01:00",
+"cpv": [
+"92000000"
+],
+"estado": "ADJ",
+"expediente": "eAJ-0158/2026",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21098238",
+"motivo": "CPV 92000000",
+"municipio": "Las Palmas de Gran Canaria",
+"nuts": "ES70",
+"organo": "Promotur Turismo Canarias S.A.",
+"presupuesto_con_iva": 40375.0,
+"presupuesto_sin_iva": 37733.64,
+"procedimiento": "Negociado sin publicidad",
+"provincia": null,
+"publicada": "2026-12-11",
+"resultados": [
+{
+"fecha": "2026-12-11",
+"ganador": "Atlantic Jazz Lab AIE",
+"ganador_empresa": true,
+"importe_con_iva": 40375.0,
+"importe_sin_iva": 37733.64,
+"lote": null,
+"oferta_maxima": null,
+"oferta_minima": null,
+"ofertas": 1,
+"pyme": false,
+"resultado": "adjudicado"
+}
+],
+"titulo": "Patrocinio del evento No Winter Music Fest",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=YNUXRgTI0JnIGlsa0Wad%2Bw%3D%3D",
+"valor_estimado": 37733.64,
+"vista": "2026-12-14"
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21098239": {
+"actualizado": "2026-12-11T10:54:36.160+01:00",
+"cpv": [
+"92000000"
+],
+"estado": "ADJ",
+"expediente": "eAJ-0165/2026",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21098239",
+"motivo": "CPV 92000000",
+"municipio": "Las Palmas de Gran Canaria",
+"nuts": "ES70",
+"organo": "Promotur Turismo Canarias S.A.",
+"presupuesto_con_iva": 36566.25,
+"presupuesto_sin_iva": 34174.07,
+"procedimiento": "Negociado sin publicidad",
+"provincia": null,
+"publicada": "2026-12-11",
+"resultados": [
+{
+"fecha": "2026-12-11",
+"ganador": "SANDS BEACH ACTIVE S.L.",
+"ganador_empresa": true,
+"importe_con_iva": 36566.25,
+"importe_sin_iva": 34174.07,
+"lote": null,
+"oferta_maxima": null,
+"oferta_minima": null,
+"ofertas": 1,
+"pyme": false,
+"resultado": "adjudicado"
+}
+],
+"titulo": "Patrocinio del evento Font Vella Lanzarote International Marathon",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=36uOqSJHQcgtm4eBPtV6eQ%3D%3D",
+"valor_estimado": 34174.07,
+"vista": "2026-12-14"
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21098308": {
+"actualizado": "2026-12-11T10:22:15.955+01:00",
+"cpv": [
+"92312240"
+],
+"estado": "RES",
+"expediente": "2026/10650Q",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21098308",
+"motivo": "CPV 92312240",
+"municipio": "Burjassot (Valencia)",
+"nuts": "ES523",
+"organo": "Junta de Gobierno del Ayuntamiento de Burjassot",
+"presupuesto_con_iva": 58140.5,
+"presupuesto_sin_iva": 48050.0,
+"procedimiento": "Negociado sin publicidad",
+"provincia": "Valencia/València",
+"publicada": "2026-12-11",
+"resultados": [
+{
+"fecha": "2026-08-03",
+"ganador": "Fórmula Producciones y Eventos SL",
+"ganador_empresa": true,
+"importe_con_iva": 58140.5,
+"importe_sin_iva": 48050.0,
+"lote": null,
+"oferta_maxima": 48050.0,
+"oferta_minima": 48050.0,
+"ofertas": 1,
+"pyme": true,
+"resultado": "formalizado"
+}
+],
+"titulo": "Actuación del artista Maldita Nerea",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2F%2BZ34TuJ5WI36J9Lctlsuw%3D%3D",
+"valor_estimado": 48050.0,
+"vista": "2026-12-14"
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21098338": {
+"actualizado": "2026-12-11T10:14:40.495+01:00",
+"cpv": [
+"92312240"
+],
+"estado": "RES",
+"expediente": "2026/10670J",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21098338",
+"motivo": "CPV 92312240",
+"municipio": "Burjassot (Valencia)",
+"nuts": "ES523",
+"organo": "Junta de Gobierno del Ayuntamiento de Burjassot",
+"presupuesto_con_iva": 22385.0,
+"presupuesto_sin_iva": 18500.0,
+"procedimiento": "Negociado sin publicidad",
+"provincia": "Valencia/València",
+"publicada": "2026-12-11",
+"resultados": [
+{
+"fecha": "2026-08-03",
+"ganador": "Excelsior Producciones SL",
+"ganador_empresa": true,
+"importe_con_iva": 22385.0,
+"importe_sin_iva": 18500.0,
+"lote": null,
+"oferta_maxima": 18500.0,
+"oferta_minima": 18500.0,
+"ofertas": 1,
+"pyme": true,
+"resultado": "formalizado"
+}
+],
+"titulo": "Actuación del espectáculo Mágicos 90, el musical.",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=zrs%2BYhI5BiT5Rey58Yagpg%3D%3D",
+"valor_estimado": 18500.0,
+"vista": "2026-12-14"
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21098383": {
+"actualizado": "2026-12-11T09:54:02.398+01:00",
+"cpv": [
+"92312000"
+],
+"estado": "RES",
+"expediente": "2026/37/CON",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21098383",
+"motivo": "CPV 92312000",
+"municipio": "Tres Cantos",
+"nuts": "ES300",
+"organo": "Junta de Gobierno Local del Ayuntamiento de Tres Cantos",
+"presupuesto_con_iva": 240000.0,
+"presupuesto_sin_iva": 200000.0,
+"procedimiento": "Negociado sin publicidad",
+"provincia": "Madrid",
+"publicada": "2026-12-11",
+"resultados": [
+{
+"fecha": "2026-11-16",
+"ganador": "EVENTOS TUNIVAN SL",
+"ganador_empresa": true,
+"importe_con_iva": 241395.0,
+"importe_sin_iva": 199500.0,
+"lote": null,
+"oferta_maxima": null,
+"oferta_minima": null,
+"ofertas": 1,
+"pyme": true,
+"resultado": "formalizado"
+}
+],
+"titulo": "prestación de las actuaciones precisas para la realización del espectáculo exclusivo de iluminación navideña artística al aire libre denominado EL JARDÍN DE LA ILUSIÓN.",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=SAuSdmorUvzN3k3tjedSGw%3D%3D",
+"valor_estimado": 200000.0,
+"vista": "2026-12-14"
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21098396": {
+"actualizado": "2026-12-11T09:47:14.012+01:00",
+"cpv": [
+"92312000"
+],
+"estado": "ADJ",
+"expediente": "PR26-0170.16",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21098396",
+"motivo": "CPV 92312000",
+"municipio": "Madrid",
+"nuts": "ES300",
+"organo": "Madrid Destino Cultura Turismo y Negocio, S.A.",
+"presupuesto_con_iva": 37042.71,
+"presupuesto_sin_iva": 30613.81,
+"procedimiento": "Negociado sin publicidad",
+"provincia": "Madrid",
+"publicada": "2026-12-11",
+"resultados": [
+{
+"fecha": "2026-12-10",
+"ganador": "ASS CIE L´HOMME DEBOUT",
+"ganador_empresa": true,
+"importe_con_iva": 30613.81,
+"importe_sin_iva": 30613.81,
+"lote": null,
+"oferta_maxima": 30613.81,
+"oferta_minima": 30613.81,
+"ofertas": 1,
+"pyme": true,
+"resultado": "adjudicado"
+}
+],
+"titulo": "Servicios de actuación artística única de la COMPAÑÍA L´HOMME DEBOUT con la representación del espectáculo MO Y EL REGALO  el día 5 de 2027 en el desfile de la Cabalgata de Reyes 2027 en el marco de la actividad cultural  CABALGATA 2027  a adjudicar mediante procedimiento negociado sin publicidad.",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=RFKKVF6hjIa9Hd5zqvq9cg%3D%3D",
+"valor_estimado": 30613.81,
+"vista": "2026-12-14"
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21098488": {
+"actualizado": "2026-12-11T09:05:29.263+01:00",
+"cpv": [
+"92311000"
+],
+"estado": "RES",
+"expediente": "202600000475",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21098488",
+"motivo": "CPV 92311000",
+"municipio": "Madrid",
+"nuts": "ES300",
+"organo": "Dirección del Museo Nacional Centro de Arte Reina Sofía",
+"presupuesto_con_iva": 95000.0,
+"presupuesto_sin_iva": 95000.0,
+"procedimiento": "Negociado sin publicidad",
+"provincia": "Madrid",
+"publicada": "2026-12-11",
+"resultados": [
+{
+"fecha": "2026-12-09",
+"ganador": "persona física",
+"ganador_empresa": false,
+"importe_con_iva": 95000.0,
+"importe_sin_iva": 95000.0,
+"lote": null,
+"oferta_maxima": 95000.0,
+"oferta_minima": 95000.0,
+"ofertas": 1,
+"pyme": true,
+"resultado": "formalizado"
+}
+],
+"titulo": "Adquisición de la obra Maqueta para un fotolibro no publicado, año 1956, de Ramón Masats para la colección del MNCARS",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=HFHEd7cGizv%2B3JAijKO%2Bkg%3D%3D",
+"valor_estimado": 95000.0,
+"vista": "2026-12-14"
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21098537": {
+"actualizado": "2026-12-11T08:18:13.895+01:00",
+"cpv": [
+"15812000",
+"79415200",
+"79822500"
+],
+"estado": "RES",
+"expediente": "Contrato de Suministros 24/2026",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21098537",
+"motivo": "palabra «navidad»",
+"municipio": "Palos de la Frontera",
+"nuts": "ES615",
+"organo": "Alcaldia del Ayuntamiento de Palos de la Frontera",
+"presupuesto_con_iva": 59400.0,
+"presupuesto_sin_iva": 54000.0,
+"procedimiento": "Negociado sin publicidad",
+"provincia": "Huelva",
+"publicada": "2026-11-25",
+"resultados": [
+{
+"fecha": "2026-12-01",
+"ganador": "JOSE MIRANDA ZAFRA, S.L.",
+"ganador_empresa": true,
+"importe_con_iva": 52948.5,
+"importe_sin_iva": 48135.0,
+"lote": null,
+"oferta_maxima": null,
+"oferta_minima": null,
+"ofertas": 1,
+"pyme": true,
+"resultado": "formalizado"
+}
+],
+"titulo": "Contrato de suministro de latas de Navidad de edición exclusiva con contenido premium de \"El Patriarca\", T.M. Palos de la Frontera.",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Nm94q2wABy6qb7rCcv76BA%3D%3D",
+"valor_estimado": 54000.0,
+"vista": "2026-12-14"
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21098555": {
+"actualizado": "2026-12-11T07:20:56.274+01:00",
+"cpv": [
+"92310000",
+"92312000"
+],
+"estado": "ADJ",
+"expediente": "PR26-0146.1",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21098555",
+"motivo": "CPV 92310000",
+"municipio": "Madrid",
+"nuts": "ES300",
+"organo": "Madrid Destino Cultura Turismo y Negocio, S.A.",
+"presupuesto_con_iva": 19360.0,
+"presupuesto_sin_iva": 16000.0,
+"procedimiento": "Negociado sin publicidad",
+"provincia": "Madrid",
+"publicada": "2026-12-11",
+"resultados": [
+{
+"fecha": "2026-12-10",
+"ganador": "persona física",
+"ganador_empresa": false,
+"importe_con_iva": 19360.0,
+"importe_sin_iva": 16000.0,
+"lote": null,
+"oferta_maxima": null,
+"oferta_minima": null,
+"ofertas": 1,
+"pyme": false,
+"resultado": "adjudicado"
+}
+],
+"titulo": "Dirección de escena del espectáculo teatral único 27 GENERATION TOUR, en la Sala Max Aub de Nave 10 Matadero, del 13 al 24 de enero de 2027",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=CWYTxlyfT%2BnIGlsa0Wad%2Bw%3D%3D",
+"valor_estimado": 16000.0,
+"vista": "2026-12-14"
+},
+"https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21098557": {
+"actualizado": "2026-12-11T07:11:57.867+01:00",
+"cpv": [
+"92310000",
+"92312000"
+],
+"estado": "ADJ",
+"expediente": "PR26-0129.2",
+"fuente": "PLACSP",
+"id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21098557",
+"motivo": "CPV 92310000",
+"municipio": "Madrid",
+"nuts": "ES300",
+"organo": "Madrid Destino Cultura Turismo y Negocio, S.A.",
+"presupuesto_con_iva": 21780.0,
+"presupuesto_sin_iva": 18000.0,
+"procedimiento": "Negociado sin publicidad",
+"provincia": "Madrid",
+"publicada": "2026-12-11",
+"resultados": [
+{
+"fecha": "2026-12-10",
+"ganador": "persona física",
+"ganador_empresa": false,
+"importe_con_iva": 21780.0,
+"importe_sin_iva": 18000.0,
+"lote": null,
+"oferta_maxima": null,
+"oferta_minima": null,
+"ofertas": 1,
+"pyme": false,
+"resultado": "adjudicado"
+}
+],
+"titulo": "Dirección de escena del espectáculo teatral único La Mujer del tiempo, en la Sala Max Aub de Nave 10 Matadero, del 4 al 28 de febrero de 2027.",
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=8Tmeh9iRwNdQFSeKCRun4Q%3D%3D",
+"valor_estimado": 18000.0,
+"vista": "2026-12-14"
 },
 "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/3959428": {
 "actualizado": "2026-11-06T11:41:02.377+01:00",
